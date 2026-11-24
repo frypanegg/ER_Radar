@@ -2,6 +2,50 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-11-24T16:25:47.640Z",
+      "kstDate": "2026-11-25",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-11-25",
+      "primarySource": "google",
+      "consideredArticles": 860,
+      "appliedCount": 2,
+      "skippedCount": 858,
+      "applied": [
+        {
+          "companyId": "seoul-metro",
+          "companyLegalName": "서울교통공사",
+          "previousStage": "S4",
+          "previousEventDate": "2026-11-21",
+          "nextStage": "S4",
+          "nextEventDate": "2026-11-24",
+          "sourceUrl": "https://m-i.kr/news/articleView.html?idxno=2022459",
+          "sourceName": "매일일보",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        },
+        {
+          "companyId": "hd-hyundai-heavy-industries",
+          "companyLegalName": "HD현대중공업 주식회사",
+          "previousStage": "S7",
+          "previousEventDate": "2026-10-28",
+          "nextStage": "S7",
+          "nextEventDate": "2026-10-29",
+          "sourceUrl": "http://ulsanilbo.co.kr/news/articleView.html?idxno=121080",
+          "sourceName": "울산일보",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        }
+      ],
+      "skippedReasonCounts": {
+        "not_eligible_for_status_aggregation": 415,
+        "scope_excluded": 234,
+        "retain_main_state": 8,
+        "not_newer_than_recorded_event": 197,
+        "settled_record_needs_equal_grade_evidence": 3,
+        "stage_downgrade_without_explicit_evidence": 1
+      }
+    },
+    {
       "runAt": "2026-11-24T03:33:22.886Z",
       "kstDate": "2026-11-24",
       "ruleVersion": "1.2.0",
@@ -1734,25 +1778,6 @@
         "not_newer_than_recorded_event": 180,
         "stage_downgrade_without_explicit_evidence": 1,
         "settled_record_needs_equal_grade_evidence": 1
-      }
-    },
-    {
-      "runAt": "2026-09-26T21:35:27.862Z",
-      "kstDate": "2026-09-27",
-      "ruleVersion": "1.1.0",
-      "batchKstDate": "2026-09-27",
-      "primarySource": "google",
-      "consideredArticles": 629,
-      "appliedCount": 0,
-      "skippedCount": 629,
-      "applied": [],
-      "skippedReasonCounts": {
-        "scope_excluded": 203,
-        "not_eligible_for_status_aggregation": 225,
-        "stage_unknown": 15,
-        "retain_main_state": 5,
-        "not_newer_than_recorded_event": 179,
-        "settled_record_needs_equal_grade_evidence": 2
       }
     }
   ]
