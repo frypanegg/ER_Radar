@@ -87,22 +87,22 @@
       "companyLegalName": "SK하이닉스 주식회사",
       "bargainingYear": 2026,
       "agreementType": "INTEGRATED",
-      "stage": "S5",
-      "eventDate": "2026-09-10",
-      "title": "[속보] SK하이닉스 노사, 수정 잠정합의안 마련...성과급 주식 선택권 강화",
-      "factSummary": "테크월드 보도 제목 기준 잠정합의 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "stage": "S6",
+      "eventDate": "2026-09-16",
+      "title": "SK하이닉스 임단협 수정안 가결…성과급 현금 50%·주식 50%(종합)",
+      "factSummary": "연합뉴스 제목 기준 인준·서명 대기 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "SK하이닉스 복수노조(기술사무직·청주노동조합·이천노동조합; 4차 교섭의 개별 참여 노조명은 원문 미제시)",
       "directEmployerId": "sk-hynix",
       "coveredWorkerRelation": "DIRECT",
       "directEmploymentEvidence": "SK하이닉스 발행 공시문서는 회사에 3개 노동조합이 있고 모두 회사와 단체협약을 맺었으며, 두 최대 노조의 조합원이 회사 직원 15,079명이라고 명시한다. 2026년 회사 뉴스룸도 기술사무직지회·청주노동조합·이천노동조합 대표를 SK하이닉스 임원과 함께 식별한다.",
       "scopeEvidenceUrl": "https://links.sgx.com/FileOpen/SK%20hynix%20Inc._2025%20-%20Final%20Offering%20Circular%20%289.4.25%29.ashx?App=Prospectus&FileID=67332",
-      "sourceUrl": "https://epnc.co.kr/news/articleView.html?idxno=406789",
-      "sourceName": "테크월드",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20260916051000003",
+      "sourceName": "연합뉴스",
       "sourceTier": "B",
-      "confidence": 0.8,
+      "confidence": 0.84,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "includeInPrimaryDashboard": true,
-      "annotation": "2026-09-15 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
+      "annotation": "2026-11-24 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
       "flowEvents": [
         {
           "date": "2026-06-17",
@@ -138,14 +138,33 @@
           "label": "잠정합의",
           "summary": "테크월드 보도 제목 기준 확인: [속보] SK하이닉스 노사, 수정 잠정합의안 마련...성과급 주식 선택권 강화",
           "sourceUrl": "https://epnc.co.kr/news/articleView.html?idxno=406789"
+        },
+        {
+          "date": "2026-09-16",
+          "stage": "S6",
+          "label": "인준·서명 대기",
+          "summary": "연합뉴스 보도 제목 기준 확인: SK하이닉스 임단협 수정안 가결…성과급 현금 50%·주식 50%(종합)",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20260916051000003",
+          "transitionEvidence": {
+            "statusBasis": "subject_predicate_evidence",
+            "eventType": "stage_update",
+            "sourceVerified": true
+          }
         }
       ],
       "id": "sk-hynix:2026:INTEGRATED:2026-08-25",
       "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://epnc.co.kr/news/articleView.html?idxno=406789",
+      "originalUrl": "https://www.yna.co.kr/view/AKR20260916051000003",
       "agreementTypeEvidence": "SK하이닉스 노사가 2026년 임금·단체협약 잠정합의안을 마련했고 성과급 지급 방식을 두고 조합원 투표가 갈렸다고 보도됐다.",
-      "autoUpdatedAt": "2026-09-15T04:11:51.147Z"
+      "autoUpdatedAt": "2026-11-24T03:33:22.885Z",
+      "sourcePublishedAt": "2026-09-16T00:49:00Z",
+      "stageEvidence": {
+        "companyId": "sk-hynix",
+        "text": "SK하이닉스 임단협 수정안 가결",
+        "topic": "agreement_ratified",
+        "basis": "title_subject_predicate"
+      }
     },
     {
       "companyId": "kia",
@@ -153,21 +172,21 @@
       "bargainingYear": 2026,
       "agreementType": "INTEGRATED",
       "stage": "S6",
-      "eventDate": "2026-08-29",
-      "title": "[천지일보 이슈종합] 네팔 홍수·청년 정책 43조·모두의 AI·제주 실종사건 장동혁·조희대 불출석·제주 실종사건 경찰·코로나19 연체채권 채무조정·SK하닉 생산거점·기아노조 임단협 잠정합의안 가결",
-      "factSummary": "천지일보 보도 제목 기준 인준·서명 대기 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "eventDate": "2026-08-30",
+      "title": "기본급 10만 원·성과급 ‘300%+400만 원’...기아 노사, 올해 임단협 최종 타결",
+      "factSummary": "광주타임즈 본문 회사별 행위 근거 기준 인준·서명 대기 확인 · 원문 URL 검증 완료",
       "unionName": "전국금속노동조합 기아자동차지부",
       "directEmployerId": "kia",
       "coveredWorkerRelation": "DIRECT",
       "directEmploymentEvidence": "기아자동차지부 판매지회의 공식 운영규칙은 조합원 자격을 '기아(주)에 입사와 동시에 자동으로 가입'하는 자로 규정한다. 최신 사건 원문은 같은 전국금속노조 기아자동차지부가 전 조합원을 대상으로 2026년 임단협 쟁의행위 투표를 실시했다고 명시한다.",
       "scopeEvidenceUrl": "https://kmpan.com/home/intro/rules/2th/",
-      "sourceUrl": "https://newscj.com/news/articleView.html?idxno=3428586",
-      "sourceName": "천지일보",
+      "sourceUrl": "https://gjtnews.com/news/articleView.html?idxno=431497",
+      "sourceName": "광주타임즈",
       "sourceTier": "B",
-      "confidence": 0.8,
+      "confidence": 0.84,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "includeInPrimaryDashboard": true,
-      "annotation": "2026-09-23 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
+      "annotation": "2026-11-24 자동 수집 반영 · 본문 회사별 행위 기반 분류 · 사람 검증 전 단계",
       "flowEvents": [
         {
           "date": "2026-07-15",
@@ -224,14 +243,34 @@
           "label": "인준·서명 대기",
           "summary": "천지일보 보도 제목 기준 확인: [천지일보 이슈종합] 네팔 홍수·청년 정책 43조·모두의 AI·제주 실종사건 장동혁·조희대 불출석·제주 실종사건 경찰·코로나19 연체채권 채무조정·SK하닉 생산거점·기아노조 임단협 잠정합의안 가결",
           "sourceUrl": "https://newscj.com/news/articleView.html?idxno=3428586"
+        },
+        {
+          "date": "2026-08-30",
+          "stage": "S6",
+          "label": "인준·서명 대기",
+          "summary": "광주타임즈 본문의 해당 회사 문맥 기준 인준·서명 대기 확인: 기아 노조는 지난 28일 총원 2만4710명 중 2만2479명이 참여한 조합원 투표 결과 잠정합의안이 가결됐다고 밝혔다",
+          "sourceUrl": "https://gjtnews.com/news/articleView.html?idxno=431497",
+          "transitionEvidence": {
+            "statusBasis": "subject_predicate_evidence",
+            "eventType": "stage_update",
+            "sourceVerified": true
+          }
         }
       ],
       "id": "kia:2026:INTEGRATED:2026-07-24",
       "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://newscj.com/news/articleView.html?idxno=3428586",
+      "originalUrl": "https://gjtnews.com/news/articleView.html?idxno=431497",
       "agreementTypeEvidence": "기아 2026년 임금·단체협약 쟁의행위 찬반투표 가결 전국금속노조 기아자동차지부의 2026년 임금·단체협약 쟁의행위 찬반투표가 7월 23일 실시돼 투표자 기준 92.5% 찬성으로 가결됐다고 보도됐다. 7월 15일까지 6차례 본교섭을 했으나 핵심 요구안의 견해차를 좁히지 못했다.",
-      "autoUpdatedAt": "2026-09-22T21:35:13.274Z"
+      "autoUpdatedAt": "2026-11-24T03:33:22.885Z",
+      "sourcePublishedAt": "2026-08-30T07:00:00.000Z",
+      "stageEvidence": {
+        "companyId": "kia",
+        "text": "기아 노조는 지난 28일 총원 2만4710명 중 2만2479명이 참여한 조합원 투표 결과 잠정합의안이 가결됐다고 밝혔다",
+        "topic": "agreement_ratified",
+        "scopeContext": "기아 노조는 지난 28일 총원 2만4710명 중 2만2479명이 참여한 조합원 투표 결과 잠정합의안이 가결됐다고 밝혔다",
+        "basis": "publisher_body_subject_predicate"
+      }
     },
     {
       "companyId": "kumho-tire",
@@ -240,19 +279,19 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2026,
       "agreementType": "INTEGRATED",
-      "stage": "S5",
-      "eventDate": "2026-09-17",
-      "title": "금호타이어 임단협, 부결 20여일 만에 '두 번째 잠정합의'",
-      "factSummary": "뉴스핌 보도 제목 기준 잠정합의 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "stage": "S7",
+      "eventDate": "2026-09-22",
+      "title": "금호타이어 노사, 2026년 임단협 최종 타결",
+      "factSummary": "연합뉴스 본문 회사별 행위 근거 기준 최종 체결·발효 확인 · 원문 URL 검증 완료",
       "unionName": "전국금속노동조합 광주전남지부 금호타이어지회",
       "directEmploymentEvidence": "원문은 금호타이어와 금속노조 금호타이어지회를 잠정합의안의 교섭 당사자로 적시한다.",
-      "sourceUrl": "https://newspim.com/news/view/20260917000378",
-      "sourceName": "뉴스핌",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20260922146200054",
+      "sourceName": "연합뉴스",
       "sourceTier": "B",
-      "confidence": 0.91,
+      "confidence": 0.84,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "includeInPrimaryDashboard": true,
-      "annotation": "2026-09-17 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
+      "annotation": "2026-11-24 자동 수집 반영 · 본문 회사별 행위 기반 분류 · 사람 검증 전 단계",
       "flowEvents": [
         {
           "date": "2026-08-10",
@@ -281,14 +320,34 @@
           "label": "잠정합의",
           "summary": "뉴스핌 보도 제목 기준 확인: 금호타이어 임단협, 부결 20여일 만에 '두 번째 잠정합의'",
           "sourceUrl": "https://newspim.com/news/view/20260917000378"
+        },
+        {
+          "date": "2026-09-22",
+          "stage": "S7",
+          "label": "최종 체결·발효",
+          "summary": "연합뉴스 본문의 해당 회사 문맥 기준 최종 체결·발효 확인: 노사는 22일 정일택 대표이사를 비롯해 박근서 금속노조 광주전남지부장과 회사 측 대표위원인 황호길 안전생산혁신본부장, 노조 측 정종오 대표지회장 등이 참석한 가운데 임단협 조인식을 가졌다",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20260922146200054",
+          "transitionEvidence": {
+            "statusBasis": "subject_predicate_evidence",
+            "eventType": "stage_update",
+            "sourceVerified": true
+          }
         }
       ],
       "id": "kumho-tire:2026:INTEGRATED:2026-08-21",
       "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://newspim.com/news/view/20260917000378",
+      "originalUrl": "https://www.yna.co.kr/view/AKR20260922146200054",
       "agreementTypeEvidence": "금호타이어 2026년 임금 및 단체협약 잠정합의 기본급 3% 인상과 경영성과 격려금 550만원 등을 담은 잠정합의안을 노사가 마련했다고 보도됐다. 조합원 찬반투표는 8월 23~24일로 예고됐다.",
-      "autoUpdatedAt": "2026-09-17T13:56:17.327Z"
+      "autoUpdatedAt": "2026-11-24T03:33:22.885Z",
+      "sourcePublishedAt": "2026-09-22T06:43:00Z",
+      "stageEvidence": {
+        "companyId": "kumho-tire",
+        "text": "노사는 22일 정일택 대표이사를 비롯해 박근서 금속노조 광주전남지부장과 회사 측 대표위원인 황호길 안전생산혁신본부장, 노조 측 정종오 대표지회장 등이 참석한 가운데 임단협 조인식을 가졌다",
+        "topic": "agreement_signing",
+        "scopeContext": "(전남광주=연합뉴스) 전승현 기자 = 금호타이어 노사는 '2026년 임금 및 단체협약'을 최종 타결했다 노사는 22일 정일택 대표이사를 비롯해 박근서 금속노조 광주전남지부장과 회사 측 대표위원인 황호길 안전생산혁신본부장, 노조 측 정종오 대표지회장 등이 참석한 가운데 임단협 조인식을 가졌다",
+        "basis": "publisher_body_subject_predicate"
+      }
     },
     {
       "companyId": "kb-kookmin-bank",
@@ -640,21 +699,21 @@
       "bargainingYear": 2026,
       "agreementType": "INTEGRATED",
       "stage": "S6",
-      "eventDate": "2026-07-28",
-      "title": "한국지엠 2026년 임금·단체협약 잠정합의안 조합원 가결",
-      "factSummary": "한국지엠 주식회사 노사가 도출한 2026년 임금·단체협약 잠정합의안은 7월 27~28일 조합원 찬반투표에서 총 6,193명 중 3,500명(56.5%) 찬성으로 가결됐다. 보도된 주요 내용은 기본급 9만2천원 인상과 타결 일시금·2025년 경영성과급 등을 합한 1천500만원이다.",
+      "eventDate": "2026-07-30",
+      "title": "[완성차 교섭] 현대차·르노 ‘파업 중’ 한국지엠은 ‘타결’",
+      "factSummary": "매일노동뉴스 본문 회사별 행위 근거 기준 인준·서명 대기 확인 · 원문 URL 검증 완료",
       "unionName": "전국금속노동조합 한국지엠지부",
       "directEmployerId": "gm-korea",
       "coveredWorkerRelation": "DIRECT",
       "directEmploymentEvidence": "한국지엠지부의 2026년 공식 요구안은 생산 현장에서 일하는 ‘정규직 조합원’을 본 교섭의 조합원으로 서술하고, 간접고용·사내하청 노동자 관련 요구는 별도 요구안으로 구분한다. 가결 원문도 한국지엠 주식회사와 그 조합원의 임단협 투표를 명시한다.",
       "scopeEvidenceUrl": "https://kmwu.kr/bbs/board.php?bo_table=ce_B12&wr_id=220518",
-      "sourceUrl": "https://www.motoya.co.kr/news/articleView.html?idxno=46979",
-      "sourceName": "모토야",
+      "sourceUrl": "https://labortoday.co.kr/news/articleView.html?idxno=235988",
+      "sourceName": "매일노동뉴스",
       "sourceTier": "B",
-      "confidence": 0.92,
+      "confidence": 0.84,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "includeInPrimaryDashboard": true,
-      "annotation": "기사 제목의 ‘교섭 타결’ 표현과 달리, 이 패스에서 확인된 최종 절차는 조합원 가결이다. 조인식·서명 또는 효력발생 원문을 확보하기 전까지 S7로 승격하지 않는다.",
+      "annotation": "2026-11-24 자동 수집 반영 · 본문 회사별 행위 기반 분류 · 사람 검증 전 단계",
       "flowEvents": [
         {
           "date": "2026-04-28",
@@ -683,12 +742,46 @@
           "label": "조합원 찬반투표 가결",
           "summary": "7월 27~28일 투표에서 잠정합의안이 찬성 56.5%로 최종 가결됐다.",
           "sourceUrl": "https://www.motoya.co.kr/news/articleView.html?idxno=46979"
+        },
+        {
+          "date": "2026-07-29",
+          "stage": "S6",
+          "label": "인준·서명 대기",
+          "summary": "뉴시안 보도 제목 기준 확인: 한국GM 노사, 임단협 최종 가결...성과급 1500만원 확정",
+          "sourceUrl": "https://newsian.co.kr/news/articleView.html?idxno=92914",
+          "transitionEvidence": {
+            "statusBasis": "subject_predicate_evidence",
+            "eventType": "stage_update",
+            "sourceVerified": true
+          }
+        },
+        {
+          "date": "2026-07-30",
+          "stage": "S6",
+          "label": "인준·서명 대기",
+          "summary": "매일노동뉴스 본문의 해당 회사 문맥 기준 인준·서명 대기 확인: 한국지엠 노사는 금속노조 한국지엠지부가 27~28일 양일간 잠정합의안을 두고 조합원 찬반투표를 실시한 결과 찬성율 56.5%로 가결함에 따라 교섭을 마무리했다",
+          "sourceUrl": "https://labortoday.co.kr/news/articleView.html?idxno=235988",
+          "transitionEvidence": {
+            "statusBasis": "subject_predicate_evidence",
+            "eventType": "stage_update",
+            "sourceVerified": true
+          }
         }
       ],
       "id": "gm-korea:2026:INTEGRATED:2026-07-28",
-      "factualStatus": "VERIFIED_SOURCE",
+      "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://www.motoya.co.kr/news/articleView.html?idxno=46979"
+      "originalUrl": "https://labortoday.co.kr/news/articleView.html?idxno=235988",
+      "sourcePublishedAt": "2026-07-30T07:00:00.000Z",
+      "agreementTypeEvidence": "한국지엠 2026년 임금·단체협약 잠정합의안 조합원 가결 한국지엠 주식회사 노사가 도출한 2026년 임금·단체협약 잠정합의안은 7월 27~28일 조합원 찬반투표에서 총 6,193명 중 3,500명(56.5%) 찬성으로 가결됐다. 보도된 주요 내용은 기본급 9만2천원 인상과 타결 일시금·2025년 경영성과급 등을 합한 1천500만원이다.",
+      "stageEvidence": {
+        "companyId": "gm-korea",
+        "text": "한국지엠 노사는 금속노조 한국지엠지부가 27~28일 양일간 잠정합의안을 두고 조합원 찬반투표를 실시한 결과 찬성율 56.5%로 가결함에 따라 교섭을 마무리했다",
+        "topic": "agreement_ratified",
+        "scopeContext": "한국지엠 노사는 금속노조 한국지엠지부가 27~28일 양일간 잠정합의안을 두고 조합원 찬반투표를 실시한 결과 찬성율 56.5%로 가결함에 따라 교섭을 마무리했다",
+        "basis": "publisher_body_subject_predicate"
+      },
+      "autoUpdatedAt": "2026-11-24T03:33:22.886Z"
     },
     {
       "companyId": "posco",
@@ -696,16 +789,16 @@
       "bargainingYear": 2026,
       "agreementType": "WAGE",
       "stage": "S5",
-      "eventDate": "2026-11-21",
-      "title": "포스코 노사, 임금교섭 잠정합의안 재도출...기본급 2.6% 인상",
-      "factSummary": "우먼타임스 제목 기준 잠정합의 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "eventDate": "2026-11-22",
+      "title": "포스코 노사, 임금교섭 잠정합의안 재도출...기존보다 지원 확대",
+      "factSummary": "PRESS9 제목 기준 잠정합의 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "한국노총 전국금속노동조합연맹 포스코노동조합",
       "directEmployerId": "posco",
       "coveredWorkerRelation": "DIRECT",
       "directEmploymentEvidence": "포스코 공식 ESG 페이지는 포스코노동조합이 교섭창구 단일화 절차를 거쳐 단체교섭권을 행사하고, 포스코가 매년 임금교섭 및 2년 주기 단체교섭을 한다고 명시한다. 해당 설명은 포스코의 임직원·근로조건 문맥에서 제공된다.",
       "scopeEvidenceUrl": "https://sustainability.posco.co.kr/S91/S91F10/kor/cmspage.do?cmspreview=T&mmcd=1745995965009574",
-      "sourceUrl": "https://womentimes.co.kr/news/articleView.html?idxno=108133",
-      "sourceName": "우먼타임스",
+      "sourceUrl": "https://press9.kr/news/articleView.html?idxno=86776",
+      "sourceName": "PRESS9",
       "sourceTier": "B",
       "confidence": 0.91,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
@@ -899,42 +992,55 @@
             "eventType": "tentative_reagreed",
             "sourceVerified": true
           }
+        },
+        {
+          "date": "2026-11-22",
+          "stage": "S5",
+          "label": "잠정합의",
+          "summary": "PRESS9 보도 제목 기준 확인: 포스코 노사, 임금교섭 잠정합의안 재도출...기존보다 지원 확대",
+          "sourceUrl": "https://press9.kr/news/articleView.html?idxno=86776",
+          "transitionEvidence": {
+            "statusBasis": "stage_mapping",
+            "eventType": "tentative_reagreed",
+            "sourceVerified": true
+          }
         }
       ],
       "id": "posco:2026:WAGE:2026-07-27",
       "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://womentimes.co.kr/news/articleView.html?idxno=108133",
+      "originalUrl": "https://press9.kr/news/articleView.html?idxno=86776",
       "agreementTypeEvidence": "포스코 2026년 임금협상 중노위 조정 신청 포스코노동조합은 7월 23일 본교섭 결렬 뒤 7월 27일 중앙노동위원회에 노동쟁의 조정을 신청했다. 기사상 미합의 쟁점은 임금·복지와 현장 안전, 인력·설비 문제이며, 조정 기간에도 교섭을 이어갈 수 있다고 밝혔다.",
-      "autoUpdatedAt": "2026-11-23T16:36:23.139Z",
+      "autoUpdatedAt": "2026-11-24T03:33:22.884Z",
       "stageEvidence": {
         "companyId": "posco",
-        "text": "포스코 노사, 임금교섭 잠정합의안 재도출...기본급 2.6% 인상",
+        "text": "포스코 노사, 임금교섭 잠정합의안 재도출...기존보다 지원 확대",
         "topic": null,
         "basis": "title_signals"
-      }
+      },
+      "sourcePublishedAt": "2026-11-22T00:13:56.000Z"
     },
     {
       "companyId": "hanwha-ocean",
       "companyLegalName": "한화오션 주식회사",
       "bargainingYear": 2026,
       "agreementType": "INTEGRATED",
-      "stage": "S5",
-      "eventDate": "2026-10-28",
-      "title": "한화오션 노사, 임단협 잠정 합의...내일 찬반투표",
-      "factSummary": "KBS 뉴스 제목 기준 잠정합의 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "stage": "S6",
+      "eventDate": "2026-10-30",
+      "title": "한화오션 임단협 ‘턱걸이 가결’...조선 3사 교섭 마무리",
+      "factSummary": "시사저널 제목 기준 인준·서명 대기 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국금속노동조합 경남지부 한화오션지회",
       "directEmployerId": "hanwha-ocean",
       "coveredWorkerRelation": "DIRECT",
       "directEmploymentEvidence": "한화오션지회 공식 규칙 제6조는 지회를 한화오션(주) 노동자 중 생산직·기타직·4급·5급 사원으로 구성한다고 명시하고, 생산직·별정직은 입사와 동시에 조합원이 된다고 규정한다.",
       "scopeEvidenceUrl": "https://howu.or.kr/38/?bmode=view&idx=160524153",
-      "sourceUrl": "https://news.kbs.co.kr/news/view.do?ncd=8698082",
-      "sourceName": "KBS 뉴스",
+      "sourceUrl": "https://sisajournal.com/news/articleView.html?idxno=392376",
+      "sourceName": "시사저널",
       "sourceTier": "B",
-      "confidence": 0.8,
+      "confidence": 0.84,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "includeInPrimaryDashboard": true,
-      "annotation": "2026-11-04 정정 · 찬반투표 예정과 실제 인준을 구분하여 기사 당시 잠정합의(S5)로 수정",
+      "annotation": "2026-11-24 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
       "flowEvents": [
         {
           "date": "2026-04-12",
@@ -991,20 +1097,45 @@
           "label": "잠정합의",
           "summary": "KBS 뉴스 보도 제목 기준 확인: 한화오션 노사, 임단협 잠정 합의...내일 찬반투표",
           "sourceUrl": "https://news.kbs.co.kr/news/view.do?ncd=8698082"
+        },
+        {
+          "date": "2026-10-29",
+          "stage": "S6",
+          "label": "인준·서명 대기",
+          "summary": "연합뉴스 본문의 해당 회사 문맥 기준 인준·서명 대기 확인: 투표 결과 참여 조합원 4천422명(투표율 93.95％) 가운데 2천212명(50.02％)이 찬성해 임단협 잠정합의안이 가결됐다",
+          "sourceUrl": "https://yna.co.kr/view/AKR20261029171951052",
+          "transitionEvidence": {
+            "statusBasis": "subject_predicate_evidence",
+            "eventType": "stage_update",
+            "sourceVerified": true
+          }
+        },
+        {
+          "date": "2026-10-30",
+          "stage": "S6",
+          "label": "인준·서명 대기",
+          "summary": "시사저널 보도 제목 기준 확인: 한화오션 임단협 ‘턱걸이 가결’...조선 3사 교섭 마무리",
+          "sourceUrl": "https://sisajournal.com/news/articleView.html?idxno=392376",
+          "transitionEvidence": {
+            "statusBasis": "subject_predicate_evidence",
+            "eventType": "stage_update",
+            "sourceVerified": true
+          }
         }
       ],
       "id": "hanwha-ocean:2026:INTEGRATED:2026-07-24",
       "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://news.kbs.co.kr/news/view.do?ncd=8698082",
+      "originalUrl": "https://sisajournal.com/news/articleView.html?idxno=392376",
       "agreementTypeEvidence": "한화오션 2026년 본조합 임단협 본교섭 지연 7월 24일 보도는 한화오션 본조합의 2026년 임금·단체협약 본교섭 자체가 지연됐다고 전했다. 앞선 보도에서 노조는 기본급 정액 인상, 성과급 기준, 정년·임금피크제, 복지 및 채용 확대를 포함한 요구안을 전달한 것으로 확인된다.",
-      "autoUpdatedAt": "2026-11-04T07:08:07.799Z",
+      "autoUpdatedAt": "2026-11-24T03:33:22.885Z",
       "stageEvidence": {
         "companyId": "hanwha-ocean",
-        "text": "한화오션 노사, 임단협 잠정 합의...내일 찬반투표",
-        "topic": null,
-        "basis": "title_signals"
-      }
+        "text": "한화오션 임단협 ‘턱걸이 가결’",
+        "topic": "agreement_ratified",
+        "basis": "title_subject_predicate"
+      },
+      "sourcePublishedAt": "2026-10-30T07:00:00.000Z"
     },
     {
       "companyLegalName": "서울교통공사",

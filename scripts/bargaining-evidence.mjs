@@ -31,6 +31,24 @@ export function delayedTopic(text) {
   return fact;
 }
 
+// Require a completed predicate attached to the agreement, not a strike vote or forecast.
+export function agreementOutcome(text) {
+  if (/지난해|작년|당시|앞서|당초|지난\s*\d+\s*(?:년|월)/u.test(text)) return null;
+  const clauses=text.split(/[…;]|\.{2,}/u);
+  for (const clause of clauses) {
+    const agreement=/(?:임단협|임금\s*[·ㆍ및]*\s*단체협약|임금협약|단체협약|잠정\s*합의안|수정\s*(?:잠정\s*)?합의안|재합의안)/u.test(clause);
+    if (!agreement) continue;
+    const signing=/(?:조인식.{0,45}(?:개최했|열었|가졌|진행했)|(?:협약|합의안|약정서).{0,35}서명했)/u.test(clause);
+    if (signing && !/예정|계획|전망|조율|하기로/u.test(clause)) return {topic:'agreement_signing',stage:'final_agreement',status:'S7',text:clause};
+    const vote=/(?:합의안|협약|임단협|수정안|재합의안).{0,65}(?:가결|통과|인준\s*완료)/u.exec(clause);
+    if (vote && !/파업|쟁의|노조\s*분리|상급단체|가입|부결/u.test(vote[0]) &&
+        !/(?:가결|통과).{0,10}(?:예정|전망|예상|추진|위한|촉구|필요|목표|가능|기대|여부|될|되면|된다면|하면|못|않|아니|불발|실패)|가결\s*시/u.test(clause)) {
+      return {topic:'agreement_ratified',stage:'tentative_agreement',status:'S6',text:clause};
+    }
+  }
+  return null;
+}
+
 const compact = (value) => value.normalize('NFKC').replace(/\s+/gu, '').toLowerCase();
 const mentions = (text, company) => employerAliases(company).some((alias) => compact(text).includes(compact(alias)));
 
@@ -53,12 +71,19 @@ export function employerBodyEvidence(body, company, companies) {
     const foreign = named.some((c) => c.id !== company.id);
     if (foreign || /지난해|작년|당시/u.test(sentence)) { active = false; continue; }
     if (target) { active = true; scopeContext = sentence; }
-    else if (!/^(?:노사|노조|회사\s*측|사측|다만\s*노사|\d{1,2}일\s*교섭|협상)/u.test(sentence)) active = false;
+    else if (!/^(?:노사|노조|회사\s*측|사측|다만\s*노사|투표\s*결과|이\s*합의안|잠정합의안|합의안|\d{1,2}일\s*교섭|협상)/u.test(sentence)) active = false;
     if (active) {
       if (/^(?:노사|노조|다만\s*노사)/u.test(sentence)) scopeContext += ` ${sentence}`;
       owned.push({ sentence, scopeContext });
     }
   }
+  // A completed employer-owned result supersedes general descriptions of negotiations.
+  const outcomes = owned.flatMap(({sentence, scopeContext}) => {
+    const outcome=agreementOutcome(sentence);
+    return outcome ? [{...outcome,text:sentence,scopeContext,basis:'publisher_body_subject_predicate'}] : [];
+  });
+  const completed = outcomes.find(o=>o.status==='S7') ?? outcomes[0];
+  if (completed) return completed;
   // Prefer an explicit current activity over commentary such as "지지부진".
   for (const { sentence, scopeContext } of owned) {
     const delay = delayedTopic(sentence);
@@ -93,7 +118,7 @@ export function extractArticleBody(html) {
       if (body) return body.slice(0, 60000);
     } catch { /* Fall back to a known article container. */ }
   }
-  const opening = /<(div)\b[^>]*\bid=["']view-text["'][^>]*>/i.exec(html) ?? /<(div|section)\b[^>]*\b(?:id|class)=["'](?:article-view-content-div|articleBodyContents|articleBody|newsct_article|dic_area|news-contents)["'][^>]*>/i.exec(html);
+  const opening = /<(div)\b[^>]*\bclass=["']story-news article["'][^>]*>/i.exec(html) ?? /<(div)\b[^>]*\bid=["']view-text["'][^>]*>/i.exec(html) ?? /<(div|section|article)\b[^>]*\b(?:id|class)=["'](?:article-view-content-div|articleBodyContents|articleBody|newsct_article|dic_area|news-contents)["'][^>]*>/i.exec(html);
   if (!opening) return '';
   const start = opening.index + opening[0].length;
   const tags = new RegExp(`<\\/?${opening[1]}\\b[^>]*>`, 'gi');
@@ -104,7 +129,7 @@ export function extractArticleBody(html) {
     if (depth === 0) { end = match.index; break; }
   }
   return html.slice(start, end)
-    .replace(/<(script|style|figure)\b[^>]*>[\s\S]*?<\/\1>/gi, '')
+    .replace(/<(script|style|figure|aside)\b[^>]*>[\s\S]*?<\/\1>/gi, '')
     .replace(/<\/(?:p|div)>|<br\s*\/?>/gi, '\n')
     .replace(/<[^>]*>/g, '')
     .replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&')

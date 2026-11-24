@@ -10,6 +10,7 @@
 
 import { readFile, writeFile } from "node:fs/promises";
 import { createHmac } from "node:crypto";
+import { agreementFollowUps } from "./agreement-follow-up.mjs";
 import { evaluateFreshness } from "./check-collection-freshness.mjs";
 
 const root = new URL("../", import.meta.url);
@@ -55,6 +56,7 @@ export function buildReport({
   siteUrl = null,
   freshnessProblems = [],
   pendingReviews = [],
+  currentRecords = [],
 }) {
   const lines = [];
   const run = audit?.runs?.[0] ?? null;
@@ -126,6 +128,12 @@ export function buildReport({
     lines.push(`  주 수집원: ${run.primarySource ?? "확인 불가"}`);
   } else {
     lines.push("  감사 기록이 없습니다. 수집이 시작되지 못했을 수 있습니다.");
+  }
+
+  const followUps = agreementFollowUps(currentRecords, todayKstDate).filter(t=>t.overdue);
+  if (followUps.length) {
+    lines.push("", "■ 잠정합의·인준 후속 확인 필요 (7일 이상)");
+    for (const target of followUps) lines.push(`  · ${target.companyName}: ${target.stage} · ${target.days}일 경과 · 투표 결과·조인 근거 추적 중`);
   }
 
   // 발사대는 이중화라 한쪽이 죽어도 수집은 계속된다. 그래서 매일 눈에 보이게 적는다.
@@ -359,6 +367,7 @@ async function main() {
     siteUrl,
     freshnessProblems: problems ? problems.split("\n").filter(Boolean) : [],
     pendingReviews,
+    currentRecords: (await readJsonIfPresent("data/current-2026-fact-seed.json"))?.records ?? [],
   });
   const html = buildHtmlReport({ text, pendingReviews });
 

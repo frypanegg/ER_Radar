@@ -17,8 +17,10 @@ import {
   resolveGoogleNewsUrl,
 } from "./resolve-google-news.mjs";
 
-import { confirmedAgreementRejection, ratificationEvent, plannedBargainingResumption, delayedTopic, employerBodyEvidence, needsBodyEvidence, employerAliases, employerHeadline } from "./bargaining-evidence.mjs";
+import { agreementOutcome, confirmedAgreementRejection, ratificationEvent, plannedBargainingResumption, delayedTopic, employerBodyEvidence, needsBodyEvidence, employerAliases, employerHeadline } from "./bargaining-evidence.mjs";
 import { verifyPublisherPage } from "./resolve-google-news.mjs";
+
+import { agreementFollowUps, followUpQueries, prioritizeFollowUps } from "./agreement-follow-up.mjs";
 
 const SCRIPT_PATH = fileURLToPath(import.meta.url);
 const SCRIPT_DIRECTORY = dirname(SCRIPT_PATH);
@@ -614,7 +616,7 @@ function nodeText(value) {
 async function fetchGoogleNews(query, maxItems, year, config) {
   const source = config.sources.googleNews;
   const url = new URL(source.endpoint);
-  const datedQuery = `${query} after:${year}-01-01 before:${year + 1}-01-01`;
+  const datedQuery = `${query}${/after:/.test(query) ? "" : ` after:${year}-01-01`} before:${year + 1}-01-01`;
   url.searchParams.set("q", datedQuery);
   url.searchParams.set("hl", source.language);
   url.searchParams.set("gl", source.country);
@@ -1858,10 +1860,11 @@ function classifyArticle(
     : null;
   const headline = employerHeadline(record.title, targetCompany, config.companies);
   const evidenceTitle = headline.text;
-  const titleTopic = delayedTopic(evidenceTitle);
   const localStage = classifyStage(evidenceTitle, config.taxonomy);
-  const needsLocalBody = !["tentative_agreement", "final_agreement"].includes(localStage.stage.code) &&
-    (headline.multipleEmployers || needsBodyEvidence(evidenceTitle));
+  const titleTopic = (localStage.stage.code === "final_agreement" ? null : agreementOutcome(evidenceTitle)) ?? delayedTopic(evidenceTitle);
+  const needsLocalBody = !["tentative_rejected", "rejected_then_action_resumed", "bargaining_resumed"].includes(localStage.eventType) &&
+    !["tentative_agreement", "final_agreement"].includes(localStage.stage.code) &&
+    (headline.multipleEmployers || needsBodyEvidence(evidenceTitle) || /타결|가결|조인|인준/u.test(evidenceTitle));
   const bodyTopic = !titleTopic && needsLocalBody
     ? employerBodyEvidence(record.articleBody, targetCompany, config.companies)
     : null;
@@ -1908,6 +1911,11 @@ function classifyArticle(
       statusBasis: "subject_predicate_evidence", retainMainState: false,
       eventState: "occurred", eventStateCode: "OCCURRED", needsReview: false,
     });
+    if (["S6", "S7"].includes(subjectEvidence.status)) {
+      derivedFrameworkClassification.parallelStates.agreement = {
+        code: subjectEvidence.status === "S7" ? "SIGNED" : "RATIFIED", label: subjectEvidence.status === "S7" ? "서명 완료" : "인준 완료", eventState: "occurred", eventStateCode: "OCCURRED",
+      };
+    }
     if (["S1", "S2", "S3"].includes(subjectEvidence.status)) {
       derivedFrameworkClassification.parallelStates.agreement = {
         code: "NONE", label: "없음", eventState: "occurred", eventStateCode: "OCCURRED",
@@ -2091,6 +2099,7 @@ function classifyArticle(
         companyId: targetCompany?.id ?? null,
         text: subjectEvidence?.text ?? evidenceTitle,
         topic: subjectEvidence?.topic ?? null,
+        ...(subjectEvidence?.scopeContext ? { scopeContext: subjectEvidence.scopeContext } : {}),
         basis: subjectEvidence?.basis ?? "title_signals",
       },
       scopeClassification,
@@ -2186,7 +2195,7 @@ async function resolveOriginalUrls(preliminary, config, options) {
     });
   const limit = options.maxResolutions ?? config.collectionPolicy.maxUrlResolutions ?? 60;
 
-  for (const entry of pending.slice(0, limit)) {
+  for (const entry of prioritizeFollowUps(pending, options.followUpTargets ?? [], limit)) {
     stats.attempted += 1;
     const verification = await resolveGoogleNewsUrl(entry.record.url, entry.record.title, {
       canonicalize: canonicalizeUrl,
@@ -2232,6 +2241,9 @@ async function collectCandidates(config, options, year, now) {
       ? "google"
       : "naver";
   const stats = createCollectionStats();
+  const seed = await readJson(new URL("../data/current-2026-fact-seed.json", import.meta.url));
+  options.followUpTargets = agreementFollowUps(seed.records.filter(r=>r.bargainingYear===year), kstDateKey(now));
+  stats.agreementFollowUps = options.followUpTargets;
   const records = [];
   const targetStart = Date.parse(`${year}-01-01T00:00:00+09:00`);
   const targetEnd = Date.parse(`${year + 1}-01-01T00:00:00+09:00`);
@@ -2246,7 +2258,7 @@ async function collectCandidates(config, options, year, now) {
 
   for (const company of config.companies) {
     let companyCandidateCount = 0;
-    for (const query of company.queries) {
+    for (const query of [...followUpQueries(company, options.followUpTargets.find(t=>t.companyId===company.id)), ...company.queries]) {
       stats.totalQueries += 1;
       let items = [];
       let querySucceeded = false;
@@ -2336,7 +2348,7 @@ async function collectCandidates(config, options, year, now) {
   if (options.resolveOriginalUrls !== false) {
     const pendingBodies = preliminary.filter(({ record }) =>
       record.originalUrl && !record.articleBody && (
-        needsBodyEvidence(record.title) || config.companies.filter((company) =>
+        needsBodyEvidence(record.title) || /타결|가결|조인|인준/u.test(record.title) || config.companies.filter((company) =>
           matchingAliases(record.title, employerAliases(company)).length > 0).length > 1
       ),
     ).slice(0, options.maxResolutions ?? config.collectionPolicy.maxUrlResolutions ?? 60);

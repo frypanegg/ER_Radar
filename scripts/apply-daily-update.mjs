@@ -178,6 +178,10 @@ function selectCandidate(article, sourceConfig = null) {
     const checked = classifyArticle({
       ...article,
       originCompanyIds: [companyId],
+      // Recheck the short, verified employer-owned evidence retained by the collector.
+      articleBody: classification.stageEvidence?.basis === "publisher_body_subject_predicate" &&
+        classification.stageEvidence.companyId === companyId && article.sourceVerification?.status === "RESOLVED_AND_REACHABLE"
+        ? `${sourceConfig.companies.find(c=>c.id===companyId)?.name ?? ""} ${classification.stageEvidence.scopeContext ?? ""}\n${classification.stageEvidence.text}` : undefined,
       collectionSources: classification.collectionSources ?? [],
     }, sourceConfig, new Date(article.publishedAt), Number(article.publishedAt.slice(0, 4)), companyId).classification;
     if (checked.statusCode !== classification.statusCode || checked.retainMainState) {
@@ -191,10 +195,15 @@ function selectCandidate(article, sourceConfig = null) {
 function recordGateReason(record, article, ranks) {
   // 추적 목록에 없는 법인은 사람이 범위 검토를 거쳐 추가해야 한다.
   if (!record) return "company_not_tracked";
-  if (article.publishedAt.slice(0, 10) <= record.eventDate) {
+  const nextStage = article.classification.statusCode;
+  const sameDayCompletion = article.publishedAt.slice(0, 10) === record.eventDate &&
+    ["S5", "S6"].includes(record.stage) && ["S6", "S7"].includes(nextStage) &&
+    ranks.get(nextStage) > ranks.get(record.stage) && article.classification.eventState === "occurred" &&
+    !article.classification.retainMainState && !article.classification.requiresSourceVerification &&
+    Boolean(article.originalUrl) && (!record.sourcePublishedAt || article.publishedAt > record.sourcePublishedAt);
+  if (article.publishedAt.slice(0, 10) <= record.eventDate && !sameDayCompletion) {
     return "not_newer_than_recorded_event";
   }
-  const nextStage = article.classification.statusCode;
   if (!ranks.has(nextStage)) return "unknown_stage_code";
   if (blocksSettledRecord(record, nextStage)) {
     return "settled_record_needs_equal_grade_evidence";
@@ -252,6 +261,7 @@ function applyArticleToRecord(record, article, eventDate) {
     ...(keepsSettlementTerms ? { settlementTerms } : {}),
     stage: nextStage,
     eventDate,
+    sourcePublishedAt: article.publishedAt,
     // 협약유형을 정한 근거는 덮어쓰기 전 문장에 있다. 아래에서 title·factSummary를
     // 새 기사로 갈아치우면 그 근거가 사라지고, "임금협상" 레코드에 "교섭 재개" 같은
     // 진행 제목만 남아 유형이 근거 없는 상태가 된다. 처음 자동 갱신되는 순간 원래
