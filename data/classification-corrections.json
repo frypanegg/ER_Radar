@@ -70,6 +70,64 @@
         "topic": null,
         "basis": "title_signals"
       }
+    },
+    {
+      "correctedAt": "2026-11-25T00:22:37.575071+00:00",
+      "companyId": "lg-chem",
+      "sourceUrl": "https://daily.hankooki.com/news/articleView.html?idxno=1422441",
+      "previousStage": "S5",
+      "correctedStage": "S3",
+      "reason": "대산·여수공장 잠정합의를 청주지회에 적용한 사업장 귀속 오류. 청주지회 마지막 확인 경과를 복원하고 다른 사업장 근거는 별도 보존.",
+      "previousRecord": {
+        "companyId": "lg-chem",
+        "companyLegalName": "주식회사 엘지화학",
+        "directEmployerId": "lg-chem",
+        "coveredWorkerRelation": "DIRECT",
+        "bargainingYear": 2026,
+        "agreementType": "INTEGRATED",
+        "stage": "S5",
+        "eventDate": "2026-11-06",
+        "title": "[단독] LG화학, 호봉 외 2만원 인상...임단협 잠정합의",
+        "factSummary": "데일리한국 제목 기준 잠정합의 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+        "unionName": "전국화학섬유식품산업노동조합 대전충북지부 LG화학 청주지회",
+        "directEmploymentEvidence": "노동조합 공식 홈페이지의 지회 공고는 LG화학 청주사업장 소속 조합원으로 구성된 청주지회를 회사와의 임단협 교섭 당사자로 적시한다.",
+        "sourceUrl": "https://daily.hankooki.com/news/articleView.html?idxno=1422441",
+        "sourceName": "데일리한국",
+        "sourceTier": "B",
+        "confidence": 0.8,
+        "scopeClassification": "PRIMARY_DIRECT_UNION",
+        "includeInPrimaryDashboard": true,
+        "annotation": "2026-11-07 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
+        "flowEvents": [
+          {
+            "date": "2026-08-13",
+            "stage": "S3",
+            "label": "12차 교섭·천막농성",
+            "summary": "12차 교섭 개최 공고와 천막농성 돌입 투쟁지침이 같은 날 공고됐다.",
+            "sourceUrl": "https://www.lgchemnodongcj.or.kr/post/4227"
+          },
+          {
+            "date": "2026-11-06",
+            "stage": "S5",
+            "label": "잠정합의",
+            "summary": "데일리한국 보도 제목 기준 확인: [단독] LG화학, 호봉 외 2만원 인상...임단협 잠정합의",
+            "sourceUrl": "https://daily.hankooki.com/news/articleView.html?idxno=1422441"
+          }
+        ],
+        "id": "lg-chem:2026:INTEGRATED:2026-08-13",
+        "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
+        "scopeRuleVersion": "1.1.0",
+        "originalUrl": "https://daily.hankooki.com/news/articleView.html?idxno=1422441",
+        "agreementTypeEvidence": "LG화학 2026년 임금 및 단체협약 12차 교섭 지회 공고에 2026년 임금 및 단체협약 12차 교섭 개최가 올라왔고, 같은 날 천막농성 돌입 투쟁지침이 함께 공고됐다.",
+        "stageEvidence": {
+          "companyId": "lg-chem",
+          "text": "[단독] LG화학, 호봉 외 2만원 인상...임단협 잠정합의",
+          "topic": null,
+          "basis": "title_signals"
+        },
+        "autoUpdatedAt": "2026-11-06T21:33:53.417Z"
+      },
+      "scopeEvidenceUrl": "https://www.lgchemnodongcj.or.kr/document/rule4"
     }
   ]
 }

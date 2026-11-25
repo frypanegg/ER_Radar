@@ -12,6 +12,7 @@ import { readFile, rename, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { classifyArticle, validateConfiguration } from "./collect-news.mjs";
+import { recordKey, historicalWithUpdates, belongsToBargainingYear } from "../lib/record-identity.mjs";
 
 const SCRIPT_DIRECTORY = dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = resolve(SCRIPT_DIRECTORY, "..");
@@ -136,6 +137,7 @@ function blocksStageDowngrade(existing, article, ranks) {
   const nextRank = ranks.get(nextStage);
   if (typeof currentRank !== "number" || typeof nextRank !== "number") return false;
   if (nextRank >= currentRank) return false;
+  if (["S5","S6"].includes(existing.stage) && nextStage === "S3" && article.classification.statusBasis !== "exception_transition") return true;
 
   const explicitDowngradeBasis = new Set([
     "exception_transition",
@@ -179,12 +181,12 @@ function selectCandidate(article, sourceConfig = null) {
       ...article,
       originCompanyIds: [companyId],
       // Recheck the short, verified employer-owned evidence retained by the collector.
-      articleBody: classification.stageEvidence?.basis === "publisher_body_subject_predicate" &&
+      articleBody: classification.unitEvidence ?? (classification.stageEvidence?.basis === "publisher_body_subject_predicate" &&
         classification.stageEvidence.companyId === companyId && article.sourceVerification?.status === "RESOLVED_AND_REACHABLE"
-        ? `${sourceConfig.companies.find(c=>c.id===companyId)?.name ?? ""} ${classification.stageEvidence.scopeContext ?? ""}\n${classification.stageEvidence.text}` : undefined,
+        ? `${sourceConfig.companies.find(c=>c.id===companyId)?.name ?? ""} ${classification.stageEvidence.scopeContext ?? ""}\n${classification.stageEvidence.text}` : undefined),
       collectionSources: classification.collectionSources ?? [],
-    }, sourceConfig, new Date(article.publishedAt), Number(article.publishedAt.slice(0, 4)), companyId).classification;
-    if (checked.statusCode !== classification.statusCode || checked.retainMainState) {
+    }, sourceConfig, new Date(article.publishedAt), article.followUpTarget?.bargainingYear ?? Number(article.publishedAt.slice(0, 4)), companyId).classification;
+    if (checked.statusCode !== classification.statusCode || checked.retainMainState || !checked.eligibleForStatusAggregation) {
       return { ok: false, reason: "employer_stage_evidence_mismatch" };
     }
   }
@@ -195,7 +197,9 @@ function selectCandidate(article, sourceConfig = null) {
 function recordGateReason(record, article, ranks) {
   // 추적 목록에 없는 법인은 사람이 범위 검토를 거쳐 추가해야 한다.
   if (!record) return "company_not_tracked";
+  if (article.followUpTarget && (article.followUpTarget.recordId !== recordKey(record) || !belongsToBargainingYear({...article,articleBody:article.classification.stageEvidence?.text},record))) return "different_bargaining_cycle";
   const nextStage = article.classification.statusCode;
+  if (record.sourceUrl === article.originalUrl && record.stage === nextStage && record.sourcePublishedAt === article.publishedAt) return "not_newer_than_recorded_event";
   const sameDayCompletion = article.publishedAt.slice(0, 10) === record.eventDate &&
     ["S5", "S6"].includes(record.stage) && ["S6", "S7"].includes(nextStage) &&
     ranks.get(nextStage) > ranks.get(record.stage) && article.classification.eventState === "occurred" &&
@@ -236,6 +240,9 @@ function buildFlowEvent(article, eventDate) {
 
 function applyArticleToRecord(record, article, eventDate) {
   const flowEvents = [...(record.flowEvents ?? [])];
+  if (!flowEvents.length && record.eventDate && record.stage) {
+    flowEvents.push({date:record.eventDate,stage:record.stage,label:"기존 확인 경과",summary:record.factSummary ?? record.title ?? "",sourceUrl:record.sourceUrl});
+  }
   // 같은 날 같은 단계를 전하는 기사가 여럿이면 경과에는 하나만 남긴다. 하루치 배치를
   // 날짜순으로 모두 적용하므로, 이것이 없으면 한 사건의 후속 보도가 경과를 채운다.
   const nextStage = article.classification.statusCode;
@@ -315,9 +322,10 @@ async function main() {
   }
 
   const ranks = stageRanks(framework);
-  const recordsByCompany = new Map(
-    seed.records.map((record) => [record.companyId, record]),
-  );
+  const historySeed = await readJson(resolve(PROJECT_ROOT,"data/historical-fact-seed.json"));
+  const historicRecords = historicalWithUpdates(historySeed,seed);
+  const allRecords = [...seed.records,...historicRecords];
+  const recordsByCompany = new Map(allRecords.map(record=>[recordKey(record),record]));
   const applied = [];
   const skipped = [];
 
@@ -338,9 +346,14 @@ async function main() {
       });
       continue;
     }
-    const list = candidatesByCompany.get(selection.companyId) ?? [];
+    const target = article.followUpTarget
+      ? allRecords.find(r=>recordKey(r)===article.followUpTarget.recordId && r.companyId===selection.companyId)
+      : seed.records.find(r=>r.companyId===selection.companyId && r.bargainingYear===(article.classification.annotations?.agreementType?.bargainingYear ?? candidates.batch.targetYear ?? Number(article.publishedAt.slice(0,4))));
+    if(!target){skipped.push({reason:"bargaining_cycle_not_tracked",title:article.title});continue;}
+    const key=recordKey(target);
+    const list = candidatesByCompany.get(key) ?? [];
     list.push(article);
-    candidatesByCompany.set(selection.companyId, list);
+    candidatesByCompany.set(key, list);
   }
 
   for (const [companyId, articles] of candidatesByCompany) {
@@ -371,7 +384,8 @@ async function main() {
 
     recordsByCompany.set(companyId, record);
     applied.push({
-      companyId,
+      companyId:original.companyId,
+      bargainingYear:original.bargainingYear,
       companyLegalName: original.companyLegalName,
       previousStage: original.stage,
       previousEventDate: original.eventDate,
@@ -426,16 +440,19 @@ async function main() {
   audit.runs = [runEntry, ...(audit.runs ?? [])].slice(0, MAX_AUDIT_RUNS);
   await writeJsonAtomically(options.auditPath, audit);
 
-  if (applied.length === 0) {
+  const followUpReviews = candidates.batch?.stats?.historicalFollowUps;
+  if (applied.length === 0 && !followUpReviews) {
     console.log("반영할 사실 변경이 없어 시드를 그대로 둡니다.");
     return;
   }
 
   const nextSeed = {
     ...seed,
+    ...(followUpReviews ? {followUpReviews} : {}),
     asOf: kstDateKey(new Date()),
+    historicalUpdates: historicRecords.map(r=>recordsByCompany.get(recordKey(r))??r).filter(r=>JSON.stringify(r)!==JSON.stringify(historySeed.records.find(h=>recordKey(h)===recordKey(r)))),
     records: seed.records.map(
-      (record) => recordsByCompany.get(record.companyId) ?? record,
+      (record) => recordsByCompany.get(recordKey(record)) ?? record,
     ),
   };
   await writeJsonAtomically(options.seedPath, nextSeed);

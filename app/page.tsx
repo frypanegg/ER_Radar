@@ -24,6 +24,7 @@ import historicalSeed from "../data/historical-fact-seed.json";
 import currentSeed from "../data/current-2026-fact-seed.json";
 import automationHeartbeat from "../data/automation-heartbeat.json";
 import { describeCollectionLag, resolveCurrentAsOf } from "../lib/collection-freshness.mjs";
+import { historicalWithUpdates, followUpNotice } from "../lib/record-identity.mjs";
 import { formatDate } from "../lib/display-format.mjs";
 import { mergeFactHistory, decideFactSource } from "../lib/fact-reconciliation.mjs";
 import {
@@ -75,6 +76,8 @@ type HistoricalRecord = {
   // 무엇으로 그릴지 고를 때 쓴다.
   factualStatus?: string;
   flowEvents?: BargainingFlowEvent[];
+  otherBargainingUnits?: {unit:string;stage:string;eventDate:string;sourceUrl:string;summary:string}[];
+  followUpStatus?: string;
 };
 type TrackingCompany = {
   id: string;
@@ -99,6 +102,8 @@ type CaseExample = {
   yearType: string;
   stage: string;
   reason: string;
+  otherBargainingUnits?: HistoricalRecord["otherBargainingUnits"];
+  followUpStatus?: string;
   verifiedAt: string;
   freshness: string;
   confidence: number;
@@ -132,7 +137,7 @@ const stageMeta = framework.enums.primary_stage.map((stage) => ({
 
 const stageByCode = new Map(stageMeta.map((stage) => [stage.code, stage]));
 
-const historicalRecords = historicalSeed.records as HistoricalRecord[];
+const historicalRecords = historicalWithUpdates(historicalSeed, currentSeed) as HistoricalRecord[];
 const currentRecords = currentSeed.records as HistoricalRecord[];
 const bargainingRecords = [...historicalRecords, ...currentRecords];
 const trackingCompanies = historicalSeed.trackingCompanies as TrackingCompany[];
@@ -366,6 +371,8 @@ function getBargainingCases(
       yearType: `${year}년 ${agreementLabels[record.agreementType]}`,
       stage: record.stage,
       reason: record.factSummary,
+      otherBargainingUnits: record.otherBargainingUnits ?? [],
+      followUpStatus: record.followUpStatus,
       // 카드에 찍는 날짜는 정렬 기준과 같아야 한다. 대표 사건일만 보여 주면 경과에
       // 더 늦은 사건이 들어온 법인은 옛 날짜를 달고 최신 카드 사이에 끼어 보인다.
       verifiedAt: formatDate(findLastUpdatedOn(record)),
@@ -1227,6 +1234,7 @@ export default function Home() {
                         {describeVerifiedAt(item.verifiedAt, todayKstDate)}
                       </span>
                     </span>
+                    {followUpNotice(item.stage,item.lastUpdatedOn,todayKstDate) && <span className="follow-up-note">{followUpNotice(item.stage,item.lastUpdatedOn,todayKstDate)}</span>}
                   </button>
                 );
               })}
@@ -1283,6 +1291,10 @@ export default function Home() {
                   <span>{selectedCase.reason}</span>
                 </div>
               </div>
+
+              {selectedCase.followUpStatus && <p className="follow-up-note">{selectedCase.followUpStatus}</p>}
+              {selectedCase.otherBargainingUnits?.map(unit => <p className="follow-up-note" key={unit.sourceUrl}>별도 교섭 · {unit.unit}: {unit.summary} <a href={unit.sourceUrl} target="_blank" rel="noreferrer">원문 확인</a></p>)}
+              {followUpNotice(selectedCase.stage,selectedCase.lastUpdatedOn,todayKstDate) && <p className="follow-up-note">{followUpNotice(selectedCase.stage,selectedCase.lastUpdatedOn,todayKstDate)}. 표시 단계는 마지막으로 확인된 사실이며, 현재까지 그 상태가 지속된다는 뜻은 아닙니다.</p>}
 
               <section className="bargaining-flow" aria-label="교섭 경과">
                 <div className="subsection-title"><span>단계 타임테이블</span><small>단계별 머문 기간과 전환일 · 근거는 구간 안에</small></div>

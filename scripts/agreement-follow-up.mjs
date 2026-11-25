@@ -1,3 +1,4 @@
+import { recordKey } from "../lib/record-identity.mjs";
 // Unfinished agreements remain on a daily follow-up queue; age never changes a stage.
 function stageEnteredAt(record) {
   const events = [...(record.flowEvents ?? [])].sort((a,b)=>a.date.localeCompare(b.date));
@@ -10,7 +11,7 @@ function stageEnteredAt(record) {
 }
 export function agreementFollowUps(records, today) {
   return records.filter(r => ['S5','S6'].includes(r.stage) && r.includeInPrimaryDashboard !== false)
-    .map(r => ({companyId:r.companyId,companyName:r.companyLegalName,stage:r.stage,
+    .map(r => ({recordId:recordKey(r),bargainingYear:r.bargainingYear,unionName:r.unionName,companyId:r.companyId,companyName:r.companyLegalName,stage:r.stage,
       since:stageEnteredAt(r),days:Math.max(0,Math.floor((Date.parse(today)-Date.parse(stageEnteredAt(r)))/86400000)),
       overdue:Date.parse(today)-Date.parse(stageEnteredAt(r))>=7*86400000}))
     .sort((a,b)=>b.days-a.days);

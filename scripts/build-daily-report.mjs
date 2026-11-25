@@ -10,6 +10,7 @@
 
 import { readFile, writeFile } from "node:fs/promises";
 import { createHmac } from "node:crypto";
+import { historicalWithUpdates } from "../lib/record-identity.mjs";
 import { agreementFollowUps } from "./agreement-follow-up.mjs";
 import { evaluateFreshness } from "./check-collection-freshness.mjs";
 
@@ -133,7 +134,7 @@ export function buildReport({
   const followUps = agreementFollowUps(currentRecords, todayKstDate).filter(t=>t.overdue);
   if (followUps.length) {
     lines.push("", "■ 잠정합의·인준 후속 확인 필요 (7일 이상)");
-    for (const target of followUps) lines.push(`  · ${target.companyName}: ${target.stage} · ${target.days}일 경과 · 투표 결과·조인 근거 추적 중`);
+    for (const target of followUps) lines.push(`  · ${target.companyName}${target.bargainingYear ? ` (${target.bargainingYear}년)` : ""}: ${target.stage} · ${target.days}일 경과 · 투표 결과·조인 근거 추적 중`);
   }
 
   // 발사대는 이중화라 한쪽이 죽어도 수집은 계속된다. 그래서 매일 눈에 보이게 적는다.
@@ -367,7 +368,7 @@ async function main() {
     siteUrl,
     freshnessProblems: problems ? problems.split("\n").filter(Boolean) : [],
     pendingReviews,
-    currentRecords: (await readJsonIfPresent("data/current-2026-fact-seed.json"))?.records ?? [],
+    currentRecords: await (async()=>{const current=await readJsonIfPresent("data/current-2026-fact-seed.json");const history=await readJsonIfPresent("data/historical-fact-seed.json");return [...(current?.records??[]),...historicalWithUpdates(history??{records:[]},current??{})];})(),
   });
   const html = buildHtmlReport({ text, pendingReviews });
 

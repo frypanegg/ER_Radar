@@ -21,6 +21,9 @@ import { agreementOutcome, confirmedAgreementRejection, ratificationEvent, plann
 import { verifyPublisherPage } from "./resolve-google-news.mjs";
 
 import { agreementFollowUps, followUpQueries, prioritizeFollowUps } from "./agreement-follow-up.mjs";
+import { historicalWithUpdates } from "../lib/record-identity.mjs";
+import { collectHistoricalFollowUps } from "./collect-historical-follow-ups.mjs";
+import { collectUnionFollowUps } from "./collect-union-follow-ups.mjs";
 
 const SCRIPT_PATH = fileURLToPath(import.meta.url);
 const SCRIPT_DIRECTORY = dirname(SCRIPT_PATH);
@@ -616,7 +619,7 @@ function nodeText(value) {
 async function fetchGoogleNews(query, maxItems, year, config) {
   const source = config.sources.googleNews;
   const url = new URL(source.endpoint);
-  const datedQuery = `${query}${/after:/.test(query) ? "" : ` after:${year}-01-01`} before:${year + 1}-01-01`;
+  const datedQuery = `${query}${/after:/.test(query) ? "" : ` after:${year}-01-01`}${/before:/.test(query) ? "" : ` before:${year + 1}-01-01`}`;
   url.searchParams.set("q", datedQuery);
   url.searchParams.set("hl", source.language);
   url.searchParams.set("gl", source.country);
@@ -1929,6 +1932,10 @@ function classifyArticle(
       statusBasis: "scheduled_bargaining_resumption",
     });
   }
+  if (targetCompany?.publicRecordExcludedUnitPatterns?.some(pattern => new RegExp(pattern,"u").test(`${evidenceTitle} ${(record.articleBody??"").split(/\n+/).slice(0,2).join(" ")}`))) {
+    companies[0].tracksPublicRecordUnit = false;
+    companies[0].reasonCode = "different_bargaining_unit";
+  }
   const primaryCompanyMatches = companies.filter(
     (company) => company.includeInPrimaryDashboard,
   );
@@ -2095,6 +2102,7 @@ function classifyArticle(
       eventStateCode: frameworkClassification.eventStateCode,
       retainMainState: frameworkClassification.retainMainState,
       statusBasis: frameworkClassification.statusBasis,
+      ...(targetCompany?.verifyUnitFromBody && record.articleBody ? {unitEvidence:(record.articleBody.split(/\n+/).slice(0,2).join(" ")).slice(0,600)} : {}),
       stageEvidence: {
         companyId: targetCompany?.id ?? null,
         text: subjectEvidence?.text ?? evidenceTitle,
@@ -2348,7 +2356,7 @@ async function collectCandidates(config, options, year, now) {
   if (options.resolveOriginalUrls !== false) {
     const pendingBodies = preliminary.filter(({ record }) =>
       record.originalUrl && !record.articleBody && (
-        needsBodyEvidence(record.title) || /타결|가결|조인|인준/u.test(record.title) || config.companies.filter((company) =>
+        needsBodyEvidence(record.title) || /타결|가결|조인|인준/u.test(record.title) || config.companies.some(c=>c.verifyUnitFromBody && matchingAliases(record.title,employerAliases(c)).length) || config.companies.filter((company) =>
           matchingAliases(record.title, employerAliases(company)).length > 0).length > 1
       ),
     ).slice(0, options.maxResolutions ?? config.collectionPolicy.maxUrlResolutions ?? 60);
@@ -2359,8 +2367,14 @@ async function collectCandidates(config, options, year, now) {
       }
     }
   }
+  const historySeed = await readJson(new URL("../data/historical-fact-seed.json", import.meta.url));
+  const historical = await collectHistoricalFollowUps({records:historicalWithUpdates(historySeed,seed),config,now,fetchNews:fetchGoogleNews,classify:classifyArticle});
+  const official = await collectUnionFollowUps({config,now,classify:classifyArticle});
+  stats.historicalFollowUps = historical.reviews;
+  stats.officialFollowUps = official.reviews;
   const articles = preliminary
     .flatMap(({ record }) => classifyCompanyArticles(record, config, now, year))
+    .concat(historical.articles,official.articles)
     .sort((left, right) => Date.parse(right.publishedAt) - Date.parse(left.publishedAt));
   const scopeCounts = Object.fromEntries(
     config.scopePolicy.classifications.map((scope) => [scope, 0]),
@@ -2583,4 +2597,4 @@ if (process.argv[1] && resolve(process.argv[1]) === SCRIPT_PATH) {
   });
 }
 
-export { classifyCompanyArticles, classifyArticle, classifyStage, validateConfiguration, matchingAliases };
+export { fetchGoogleNews, collectCandidates, classifyCompanyArticles, classifyArticle, classifyStage, validateConfiguration, matchingAliases };

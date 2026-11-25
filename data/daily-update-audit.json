@@ -2,6 +2,162 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-11-25T00:23:17.092Z",
+      "kstDate": "2026-11-25",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-11-24",
+      "primarySource": "google",
+      "consideredArticles": 906,
+      "appliedCount": 7,
+      "skippedCount": 898,
+      "applied": [
+        {
+          "companyId": "hyundai-mobis",
+          "bargainingYear": 2026,
+          "companyLegalName": "현대모비스 주식회사",
+          "previousStage": "S5",
+          "previousEventDate": "2026-08-26",
+          "nextStage": "S6",
+          "nextEventDate": "2026-09-08",
+          "sourceUrl": "https://mobisnj.hmwu.or.kr/board/view.php?id=22&uniq=5694&p=0&c1=0&c2=0&c3=0&c4=0&c5=0&opt=&key=&d1=&d2=",
+          "sourceName": "현대자동차지부 모비스위원회",
+          "confidence": 0.84,
+          "eventsApplied": 1
+        },
+        {
+          "companyId": "gm-korea",
+          "bargainingYear": 2026,
+          "companyLegalName": "한국지엠 주식회사",
+          "previousStage": "S6",
+          "previousEventDate": "2026-07-30",
+          "nextStage": "S7",
+          "nextEventDate": "2026-08-25",
+          "sourceUrl": "https://gmno.or.kr/m/bbs/board.php?bo_table=rytjq_01&wr_id=65",
+          "sourceName": "전국금속노동조합 한국지엠지부",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        },
+        {
+          "companyId": "korail",
+          "bargainingYear": 2025,
+          "companyLegalName": "한국철도공사",
+          "previousStage": "S5",
+          "previousEventDate": "2025-12-23",
+          "nextStage": "S7",
+          "nextEventDate": "2025-12-30",
+          "sourceUrl": "https://www.hankyung.com/article/202512303014i",
+          "sourceName": "한국경제",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        },
+        {
+          "companyId": "kumho-tire",
+          "bargainingYear": 2024,
+          "companyLegalName": "금호타이어 주식회사",
+          "previousStage": "S5",
+          "previousEventDate": "2024-09-02",
+          "nextStage": "S7",
+          "nextEventDate": "2024-09-11",
+          "sourceUrl": "https://www.biztribune.co.kr/news/articleView.html?idxno=321061",
+          "sourceName": "비즈트리뷴",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        },
+        {
+          "companyId": "korail",
+          "bargainingYear": 2023,
+          "companyLegalName": "한국철도공사",
+          "previousStage": "S6",
+          "previousEventDate": "2023-12-21",
+          "nextStage": "S7",
+          "nextEventDate": "2023-12-22",
+          "sourceUrl": "https://stock.mk.co.kr/news/view/320989",
+          "sourceName": "매일경제 마켓",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        },
+        {
+          "companyId": "posco",
+          "bargainingYear": 2023,
+          "companyLegalName": "주식회사 포스코",
+          "previousStage": "S6",
+          "previousEventDate": "2023-11-09",
+          "nextStage": "S6",
+          "nextEventDate": "2023-11-10",
+          "sourceUrl": "https://www.yonhapnewstv.co.kr/news/MYH20231110010700641",
+          "sourceName": "연합뉴스TV",
+          "confidence": 0.84,
+          "eventsApplied": 1
+        },
+        {
+          "companyId": "kia",
+          "bargainingYear": 2022,
+          "companyLegalName": "기아 주식회사",
+          "previousStage": "S5",
+          "previousEventDate": "2022-08-30",
+          "nextStage": "S6",
+          "nextEventDate": "2022-10-18",
+          "sourceUrl": "https://www.newspim.com/news/view/20221018001008",
+          "sourceName": "뉴스핌",
+          "confidence": 0.84,
+          "eventsApplied": 2
+        }
+      ],
+      "skippedReasonCounts": {
+        "not_eligible_for_status_aggregation": 444,
+        "scope_excluded": 257,
+        "retain_main_state": 14,
+        "employer_stage_evidence_mismatch": 1,
+        "not_newer_than_recorded_event": 177,
+        "stage_downgrade_without_explicit_evidence": 4,
+        "settled_record_needs_equal_grade_evidence": 1
+      }
+    },
+    {
+      "runAt": "2026-11-24T16:25:47.640Z",
+      "kstDate": "2026-11-25",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-11-25",
+      "primarySource": "google",
+      "consideredArticles": 860,
+      "appliedCount": 2,
+      "skippedCount": 858,
+      "applied": [
+        {
+          "companyId": "seoul-metro",
+          "companyLegalName": "서울교통공사",
+          "previousStage": "S4",
+          "previousEventDate": "2026-11-21",
+          "nextStage": "S4",
+          "nextEventDate": "2026-11-24",
+          "sourceUrl": "https://m-i.kr/news/articleView.html?idxno=2022459",
+          "sourceName": "매일일보",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        },
+        {
+          "companyId": "hd-hyundai-heavy-industries",
+          "companyLegalName": "HD현대중공업 주식회사",
+          "previousStage": "S7",
+          "previousEventDate": "2026-10-28",
+          "nextStage": "S7",
+          "nextEventDate": "2026-10-29",
+          "sourceUrl": "http://ulsanilbo.co.kr/news/articleView.html?idxno=121080",
+          "sourceName": "울산일보",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        }
+      ],
+      "skippedReasonCounts": {
+        "not_eligible_for_status_aggregation": 415,
+        "scope_excluded": 234,
+        "retain_main_state": 8,
+        "not_newer_than_recorded_event": 197,
+        "settled_record_needs_equal_grade_evidence": 3,
+        "stage_downgrade_without_explicit_evidence": 1
+      }
+    },
+    {
       "runAt": "2026-11-24T03:33:22.886Z",
       "kstDate": "2026-11-24",
       "ruleVersion": "1.2.0",
@@ -1714,45 +1870,6 @@
         "not_newer_than_recorded_event": 173,
         "stage_downgrade_without_explicit_evidence": 1,
         "settled_record_needs_equal_grade_evidence": 1
-      }
-    },
-    {
-      "runAt": "2026-09-27T21:35:18.485Z",
-      "kstDate": "2026-09-28",
-      "ruleVersion": "1.1.0",
-      "batchKstDate": "2026-09-28",
-      "primarySource": "google",
-      "consideredArticles": 618,
-      "appliedCount": 0,
-      "skippedCount": 618,
-      "applied": [],
-      "skippedReasonCounts": {
-        "scope_excluded": 196,
-        "not_eligible_for_status_aggregation": 221,
-        "stage_unknown": 14,
-        "retain_main_state": 5,
-        "not_newer_than_recorded_event": 180,
-        "stage_downgrade_without_explicit_evidence": 1,
-        "settled_record_needs_equal_grade_evidence": 1
-      }
-    },
-    {
-      "runAt": "2026-09-26T21:35:27.862Z",
-      "kstDate": "2026-09-27",
-      "ruleVersion": "1.1.0",
-      "batchKstDate": "2026-09-27",
-      "primarySource": "google",
-      "consideredArticles": 629,
-      "appliedCount": 0,
-      "skippedCount": 629,
-      "applied": [],
-      "skippedReasonCounts": {
-        "scope_excluded": 203,
-        "not_eligible_for_status_aggregation": 225,
-        "stage_unknown": 15,
-        "retain_main_state": 5,
-        "not_newer_than_recorded_event": 179,
-        "settled_record_needs_equal_grade_evidence": 2
       }
     }
   ]

@@ -3236,3 +3236,11 @@ button:focus-visible,
     gap: 8px;
   }
 }
+
+.follow-up-note {
+  display: block;
+  margin-top: 8px;
+  color: #805d18;
+  font-size: 12px;
+  line-height: 1.5;
+}

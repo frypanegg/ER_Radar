@@ -69,3 +69,48 @@ test('explicit rejection and resumed bargaining are not overwritten by an earlie
  assert.equal(a.classification.statusCode,'S3');
  assert.equal(a.classification.eventType,'tentative_rejected');
 });
+test('same employer other plant agreement cannot replace the tracked Cheongju bargaining',()=>{
+ const a=article('LG화학 노사 임단협 잠정합의','LG화학 대산·여수공장 노사가 임금협약에 잠정 합의했다.','lg-chem');
+ assert.equal(a.classification.companies[0].tracksPublicRecordUnit,false);
+ assert.equal(a.classification.eligibleForStatusAggregation,false);
+});
+test('official union notice caption establishes ratification, not union officer election',()=>{
+ assert.equal(article('현대모비스 노조 26년 단체교섭 60.46% 가결','','hyundai-mobis').classification.statusCode,'S6');
+ assert.notEqual(article('현대모비스 노조 26년 임원선거 가결','','hyundai-mobis').classification.statusCode,'S6');
+});
+test('historical cycles stay distinct and spillover requires an explicit bargaining year',async()=>{
+ const {historicalWithUpdates,belongsToBargainingYear}=await import('../lib/record-identity.mjs');
+ const old={id:'a:2025',companyId:'a',bargainingYear:2025,stage:'S5'};
+ assert.equal(historicalWithUpdates({records:[old]},{historicalUpdates:[{...old,stage:'S7'}]})[0].stage,'S7');
+ assert.equal(belongsToBargainingYear({title:'2025년 임금협약 체결',publishedAt:'2026-01-02'},old),true);
+ assert.equal(belongsToBargainingYear({title:'2026년 임금협약 체결',publishedAt:'2026-01-02'},old),false);
+ assert.equal(belongsToBargainingYear({title:'임금협약 체결',publishedAt:'2026-01-02'},old),false);
+});
+test('historical record without flow events retains its tentative milestone on approval',()=>{
+ const prior={stage:'S5',eventDate:'2022-08-30',factSummary:'최초 잠정합의',sourceUrl:'https://example.com/first'};
+ const next=applyArticleToRecord(prior,article('한화오션 임단협 합의안 가결'),'2022-10-18');
+ assert.deepEqual(next.flowEvents.map(e=>e.stage),['S5','S6']);
+ assert.equal(next.flowEvents[0].sourceUrl,prior.sourceUrl);
+});
+test('subsidiary agreement is not the parent Mobis bargaining cycle',()=>{
+ const a=article('[현대모비스 자회사] 모트라스·유니투스 임단협 잠정합의','','hyundai-mobis');
+ assert.equal(selectCandidate(a,config).ok,false);
+});
+test('cached generic LG headline is rechecked against retained plant evidence',()=>{
+ const a=article('LG화학 노사 임단협 잠정합의','','lg-chem');
+ a.classification.unitEvidence='LG화학 대산·여수공장 노사가 임단협에 잠정 합의했다.';
+ assert.equal(selectCandidate(a,config).ok,false);
+});
+test('official board parsers retain dates and outcome captions',async()=>{
+ const {parseUnionNotice}=await import('../scripts/collect-union-follow-ups.mjs');
+ assert.equal(parseUnionNotice('<thead><th>소식지</th></thead><time>2026-09-08 12&colon;52&colon;15</time><tbody><td>26년 단체교섭 60.46% 가결</td></tbody>').date,'2026-09-08 12:52:15');
+ assert.match(parseUnionNotice('<h3>2026년 임단협 조인식</h3><em>2026-08-25 15:28:59</em><span id="writeContents"><p>합의서 서명</p></span>','gm').body,/합의서 서명/);
+});
+test('historical collection is year scoped, bounded, and records source failures',async()=>{
+ const {collectHistoricalFollowUps}=await import('../scripts/collect-historical-follow-ups.mjs');
+ let attempts=0;
+ const result=await collectHistoricalFollowUps({records:[{id:'kia-old',companyId:'kia',companyLegalName:'기아',bargainingYear:2022,stage:'S5',eventDate:'2022-08-30'}],config,now:new Date('2026-11-25'),maxResolutions:1,
+ fetchNews:async()=>[{title:'기아 2022년 임단협 합의안 가결',publishedAt:'2023-01-02',url:'https://example.com/a'},{title:'기아 2026년 임단협 합의안 가결',publishedAt:'2026-11-25',url:'https://example.com/b'}],
+ resolveArticle:async()=>{attempts++;return {status:'UNREACHABLE'};},classify:()=>{throw new Error('Unverified article must not be classified');}});
+ assert.equal(attempts,1);assert.equal(result.articles.length,0);assert.equal(result.reviews[0].bargainingYear,2022);assert.deepEqual(result.reviews[0].errors,['UNREACHABLE']);
+});

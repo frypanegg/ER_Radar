@@ -36,11 +36,11 @@ export function agreementOutcome(text) {
   if (/지난해|작년|당시|앞서|당초|지난\s*\d+\s*(?:년|월)/u.test(text)) return null;
   const clauses=text.split(/[…;]|\.{2,}/u);
   for (const clause of clauses) {
-    const agreement=/(?:임단협|임금\s*[·ㆍ및]*\s*단체협약|임금협약|단체협약|잠정\s*합의안|수정\s*(?:잠정\s*)?합의안|재합의안)/u.test(clause);
+    const agreement=/(?:임단협|임금\s*[·ㆍ및]*\s*단체협약|임금협약|단체협약|단체교섭|잠정\s*합의안|수정\s*(?:잠정\s*)?합의안|재합의안)/u.test(clause);
     if (!agreement) continue;
     const signing=/(?:조인식.{0,45}(?:개최했|열었|가졌|진행했)|(?:협약|합의안|약정서).{0,35}서명했)/u.test(clause);
     if (signing && !/예정|계획|전망|조율|하기로/u.test(clause)) return {topic:'agreement_signing',stage:'final_agreement',status:'S7',text:clause};
-    const vote=/(?:합의안|협약|임단협|수정안|재합의안).{0,65}(?:가결|통과|인준\s*완료)/u.exec(clause);
+    const vote=/(?:합의안|협약|단체교섭|임단협|수정안|재합의안).{0,65}(?:가결|통과|인준\s*완료)/u.exec(clause);
     if (vote && !/파업|쟁의|노조\s*분리|상급단체|가입|부결/u.test(vote[0]) &&
         !/(?:가결|통과).{0,10}(?:예정|전망|예상|추진|위한|촉구|필요|목표|가능|기대|여부|될|되면|된다면|하면|못|않|아니|불발|실패)|가결\s*시/u.test(clause)) {
       return {topic:'agreement_ratified',stage:'tentative_agreement',status:'S6',text:clause};
