@@ -846,7 +846,7 @@
           "SIGNATURE_NOT_FOUND": 25
         }
       },
-      "statusAggregationCandidates": 205,
+      "statusAggregationCandidates": 203,
       "primaryDashboardCandidates": 617,
       "excludedAuditCandidates": 234,
       "scopeCounts": {
@@ -3224,7 +3224,7 @@
       }
     },
     {
-      "id": "news_4d84eb6f53dbb66b",
+      "id": "news_b4130bc59289b15a",
       "title": "포스코 임금 협상 타결 소식에 포항시·시의회 \"환영\"",
       "media": "연합뉴스",
       "publishedAt": "2026-11-29T05:56:49.000Z",
@@ -3248,7 +3248,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S7",
         "statusName": "signed_effective",
-        "statusLabel": "최종 체결·발효",
+        "statusLabel": "단체협약 체결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -3304,8 +3304,8 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.9665,
-          "ageDays": 1.5,
+          "score": 1,
+          "ageDays": 0,
           "band": "very_recent"
         },
         "companies": [
@@ -3859,7 +3859,7 @@
       }
     },
     {
-      "id": "news_2f86cae4ec8c82a5",
+      "id": "news_e86472657af0794e",
       "title": "포스코 노사, 임금교섭 최종 타결...조합원 65% 찬성",
       "media": "뉴스토마토",
       "publishedAt": "2026-11-28T09:19:57.000Z",
@@ -3883,7 +3883,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S7",
         "statusName": "signed_effective",
-        "statusLabel": "최종 체결·발효",
+        "statusLabel": "단체협약 체결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -3939,8 +3939,8 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.9475,
-          "ageDays": 2.3,
+          "score": 1,
+          "ageDays": 0,
           "band": "very_recent"
         },
         "companies": [
@@ -4181,7 +4181,7 @@
       }
     },
     {
-      "id": "news_c6ebe87c9f7a5d9e",
+      "id": "news_9b83d1cebacaac9b",
       "title": "포스코 노사, 2차 잠정합의안 통과하며 올해 임단협 매듭",
       "media": "국제뉴스",
       "publishedAt": "2026-11-28T08:49:26.000Z",
@@ -4205,14 +4205,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "posco",
-          "text": "포스코 노사, 2차 잠정합의안 통과하며 올해 임단협 매듭",
+          "text": " 2차 잠정합의안 통과하며 올해 임단협 매듭",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -4235,7 +4235,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -4271,8 +4271,8 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.9471,
-          "ageDays": 2.4,
+          "score": 1,
+          "ageDays": 0,
           "band": "very_recent"
         },
         "companies": [
@@ -6120,7 +6120,7 @@
       }
     },
     {
-      "id": "news_100f87fa0149270e",
+      "id": "news_6e5063e44801ecdc",
       "title": "'출근길 대란 피했다' 서울교통공사 노사 임단협 잠정 합의 [뉴시스Pic]",
       "media": "뉴시스",
       "publishedAt": "2026-11-25T01:20:03.000Z",
@@ -6200,8 +6200,8 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.8773,
-          "ageDays": 5.7,
+          "score": 1,
+          "ageDays": 0,
           "band": "very_recent"
         },
         "companies": [
@@ -9182,7 +9182,7 @@
       }
     },
     {
-      "id": "news_f6ace6c05511c289",
+      "id": "news_21050a18602086ca",
       "title": "[1보] 서울교통공사·제1노조 잠정 합의···9,000여 명 정상 근무",
       "media": "참여와혁신",
       "publishedAt": "2026-11-24T17:41:09.000Z",
@@ -9262,8 +9262,8 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.8709,
-          "ageDays": 6,
+          "score": 1,
+          "ageDays": 0,
           "band": "very_recent"
         },
         "companies": [
@@ -11273,7 +11273,7 @@
       }
     },
     {
-      "id": "news_09776f3a59c145b8",
+      "id": "news_14c18d9715c446bb",
       "title": "포스코 노사, 13일 만에 임금협상 다시 잠정합의... 28일 찬반투표",
       "media": "천지일보",
       "publishedAt": "2026-11-20T14:55:00.000Z",
@@ -11327,7 +11327,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -11367,9 +11367,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.7919,
-          "ageDays": 10.1,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -11445,7 +11445,7 @@
       }
     },
     {
-      "id": "news_3039aeca32ffeaa5",
+      "id": "news_a63fa417d5297365",
       "title": "포스코 노사, 임금협상 잠정합의 재도출...기본급 2.6% 인상",
       "media": "뉴스핌",
       "publishedAt": "2026-11-20T11:07:00.000Z",
@@ -11531,9 +11531,9 @@
         "confidence": 0.91,
         "needsReview": false,
         "freshness": {
-          "score": 0.789,
-          "ageDays": 10.3,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -11609,7 +11609,7 @@
       }
     },
     {
-      "id": "news_7d3f0566d5bbfa3e",
+      "id": "news_41d76ebcd0409e25",
       "title": "포스코 노사, 2차 임금교섭 잠정합의안 도출...\"철강산업 위기 뜻모아\"",
       "media": "이데일리",
       "publishedAt": "2026-11-20T09:43:49.000Z",
@@ -11689,9 +11689,9 @@
         "confidence": 0.86,
         "needsReview": false,
         "freshness": {
-          "score": 0.7879,
-          "ageDays": 10.3,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -11767,7 +11767,7 @@
       }
     },
     {
-      "id": "news_6323b7cd6fba6d6d",
+      "id": "news_af64fb175111d517",
       "title": "포스코 노사, 임금 협상 다시 잠정 합의...28일 찬반투표",
       "media": "조선일보",
       "publishedAt": "2026-11-20T08:00:00.000Z",
@@ -11821,7 +11821,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -11861,9 +11861,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.7866,
-          "ageDays": 10.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -11939,7 +11939,7 @@
       }
     },
     {
-      "id": "news_23b64c9e1ab535ff",
+      "id": "news_66f19af70176a886",
       "title": "포스코 노사, 2차 잠정합의 도출...28일 찬반투표",
       "media": "철강금속신문",
       "publishedAt": "2026-11-20T08:00:00.000Z",
@@ -11993,7 +11993,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -12033,9 +12033,9 @@
         "confidence": 0.91,
         "needsReview": true,
         "freshness": {
-          "score": 0.7866,
-          "ageDays": 10.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -12111,7 +12111,7 @@
       }
     },
     {
-      "id": "news_812d4e39d9b116f6",
+      "id": "news_72056b1510dbb57d",
       "title": "포스코 노사, 임금협상 2차 잠정합의...28일 찬반투표",
       "media": "경북신문",
       "publishedAt": "2026-11-20T08:00:00.000Z",
@@ -12165,7 +12165,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -12205,9 +12205,9 @@
         "confidence": 0.91,
         "needsReview": true,
         "freshness": {
-          "score": 0.7866,
-          "ageDays": 10.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -13604,7 +13604,7 @@
       }
     },
     {
-      "id": "news_86903b49e99732f7",
+      "id": "news_ecfb7c5cdc77a651",
       "title": "대한항공·조종사노조, 3년치 임단협 일괄 타결 잠정합의",
       "media": "파이낸셜포스트",
       "publishedAt": "2026-11-16T08:00:00.000Z",
@@ -13684,9 +13684,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.7172,
-          "ageDays": 14.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -13763,7 +13763,7 @@
       }
     },
     {
-      "id": "news_68e82df4f2f1623d",
+      "id": "news_1a680a8460665929",
       "title": "대한항공·조종사노조, 3년 치 임단협 잠정합의...오는 19~23일 조합원 투표",
       "media": "SR타임스",
       "publishedAt": "2026-11-16T08:00:00.000Z",
@@ -13817,7 +13817,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -13849,9 +13849,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.7172,
-          "ageDays": 14.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -14065,7 +14065,7 @@
       }
     },
     {
-      "id": "news_fb2edd81eeacd197",
+      "id": "news_266f43fce0abaf90",
       "title": "대한항공·조종사노조, 3년치 임단협 잠정합의...19일부터 투표",
       "media": "연합뉴스",
       "publishedAt": "2026-11-16T08:00:00.000Z",
@@ -14145,9 +14145,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.7172,
-          "ageDays": 14.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -14224,7 +14224,7 @@
       }
     },
     {
-      "id": "news_19d8d9db2365bd61",
+      "id": "news_66c7c3c23e3f0ba6",
       "title": "대한항공, 조종사노조와 3년치 임단협 잠정합의...통합 전 갈등 완화",
       "media": "매일일보",
       "publishedAt": "2026-11-16T08:00:00.000Z",
@@ -14304,9 +14304,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.7172,
-          "ageDays": 14.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -14383,7 +14383,7 @@
       }
     },
     {
-      "id": "news_fd2d3ad0656bba8f",
+      "id": "news_6d631bb1aa738426",
       "title": "대한항공·조종사노조, 3년치 임단협 잠정합의...19일부터 찬반 투표",
       "media": "한국경제",
       "publishedAt": "2026-11-16T08:00:00.000Z",
@@ -14437,7 +14437,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -14469,9 +14469,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.7172,
-          "ageDays": 14.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -14548,7 +14548,7 @@
       }
     },
     {
-      "id": "news_8412c921396f02d8",
+      "id": "news_5c3f03dcc5c5aa31",
       "title": "대한항공, 3년치 임단협 잠정합의..통합 전 호봉·공로금 지급 - 머니투데이",
       "media": "머니투데이",
       "publishedAt": "2026-11-16T08:00:00.000Z",
@@ -14634,9 +14634,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.7172,
-          "ageDays": 14.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -14712,7 +14712,7 @@
       }
     },
     {
-      "id": "news_71835662df7de56b",
+      "id": "news_238657553a79cc21",
       "title": "대한항공·조종사노조, 3년치 임단협 잠정 합의",
       "media": "KBS 뉴스",
       "publishedAt": "2026-11-16T08:00:00.000Z",
@@ -14792,9 +14792,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.7172,
-          "ageDays": 14.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -14871,7 +14871,7 @@
       }
     },
     {
-      "id": "news_a45836980c2b6016",
+      "id": "news_2947e601931d840c",
       "title": "대한항공 조종사노조 2024~2026년 임단협 잠정합의, 19일 찬반투표",
       "media": "비즈니스포스트",
       "publishedAt": "2026-11-16T08:00:00.000Z",
@@ -14925,7 +14925,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -14965,9 +14965,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.7172,
-          "ageDays": 14.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -15044,7 +15044,7 @@
       }
     },
     {
-      "id": "news_57d98733a8b63179",
+      "id": "news_586ec0af69ef85cb",
       "title": "대한항공 조종사 노사, 3년 임단협 잠정합의...시니어리티는 미해결",
       "media": "뉴스토마토",
       "publishedAt": "2026-11-16T06:45:56.000Z",
@@ -15124,9 +15124,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.7163,
-          "ageDays": 14.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -20065,7 +20065,7 @@
       }
     },
     {
-      "id": "news_46946ce4c091bdf6",
+      "id": "news_9b2fb8ed233038bb",
       "title": "[단독] LG화학, 호봉 외 2만원 인상...임단협 잠정합의",
       "media": "데일리한국",
       "publishedAt": "2026-11-06T08:00:00.000Z",
@@ -20152,9 +20152,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.5692,
-          "ageDays": 24.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -22425,7 +22425,7 @@
       }
     },
     {
-      "id": "news_eedf95b031a775f7",
+      "id": "news_e7ac94ac4684c063",
       "title": "“조합원 기대에는 못 미치지만”...포스코 노사 잠정합의 투표 나선다",
       "media": "녹색경제신문",
       "publishedAt": "2026-11-03T08:00:00.000Z",
@@ -22505,9 +22505,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.5311,
-          "ageDays": 27.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -23046,7 +23046,7 @@
       }
     },
     {
-      "id": "news_fbaf27fe47a5dd99",
+      "id": "news_4187963a0b2166aa",
       "title": "[포스코 임단협16] 잠정합의안 오는 7일 찬반투표...마지막 '분수령'",
       "media": "페로타임즈",
       "publishedAt": "2026-11-02T08:00:00.000Z",
@@ -23100,7 +23100,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -23144,9 +23144,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.519,
-          "ageDays": 28.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -23388,7 +23388,7 @@
       }
     },
     {
-      "id": "news_9efaca84babefc8d",
+      "id": "news_8e8929af765ca16d",
       "title": "광양시, 포스코 노사 임금협상 잠정합의 환영",
       "media": "한국미디어뉴스통신",
       "publishedAt": "2026-11-02T08:00:00.000Z",
@@ -23468,9 +23468,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.519,
-          "ageDays": 28.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -24026,7 +24026,7 @@
       }
     },
     {
-      "id": "news_037336cc6ed3f023",
+      "id": "news_c77472d0519d8b88",
       "title": "포스코 노사, 2026년 임금교섭 잠정합의... 기본임금 2.6% 인상·격려금 600만원",
       "media": "인더스트리뉴스",
       "publishedAt": "2026-11-01T07:00:00.000Z",
@@ -24112,9 +24112,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.5066,
-          "ageDays": 29.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -24190,7 +24190,7 @@
       }
     },
     {
-      "id": "news_cfb4e8add6d4331f",
+      "id": "news_a76fd8059bf89ef2",
       "title": "포스코노조 7.1% 요구에...기본급 2.6% 잠정합의",
       "media": "자본시장뉴스",
       "publishedAt": "2026-11-01T07:00:00.000Z",
@@ -24276,9 +24276,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.5066,
-          "ageDays": 29.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -24354,7 +24354,7 @@
       }
     },
     {
-      "id": "news_fedc1cf2b668fb7f",
+      "id": "news_0804a7f6c3d3ea5a",
       "title": "포스코 노사, 임금교섭 잠정 합의... 위기 극복·경쟁력 강화에 '맞손'",
       "media": "이로운넷",
       "publishedAt": "2026-11-01T07:00:00.000Z",
@@ -24434,9 +24434,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.5066,
-          "ageDays": 29.4,
-          "band": "recent"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -24512,7 +24512,7 @@
       }
     },
     {
-      "id": "news_71b52dd011391ef1",
+      "id": "news_87afe0779d5acca1",
       "title": "포스코 노사, 임금교섭 잠정 합의...기본급 2.6% 인상·격려금 600만원",
       "media": "팍스경제TV",
       "publishedAt": "2026-10-31T07:00:00.000Z",
@@ -24603,9 +24603,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4951,
-          "ageDays": 30.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -24840,7 +24840,7 @@
       }
     },
     {
-      "id": "news_1825dd2f0c736f80",
+      "id": "news_61810ae71993e89c",
       "title": "포스코 노사, 3차 파업 앞두고 기본급 2.6% 인상 잠정 합의",
       "media": "중앙일보",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -24926,9 +24926,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -25005,7 +25005,7 @@
       }
     },
     {
-      "id": "news_8234117577ab562a",
+      "id": "news_963c27b31976a48d",
       "title": "포스코 노사 임금교섭 잠정 합의...기본임금 2.6% 인상",
       "media": "연합뉴스TV",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -25085,9 +25085,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -25163,7 +25163,7 @@
       }
     },
     {
-      "id": "news_595fe6366270580f",
+      "id": "news_aa91fa53a002ed99",
       "title": "포스코노사 임금교섭 잠정 합의...기본급 2.6% 인상",
       "media": "연합뉴스",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -25249,9 +25249,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -25327,7 +25327,7 @@
       }
     },
     {
-      "id": "news_5861c03d912c5ddf",
+      "id": "news_5a6aa5653ba6b8ad",
       "title": "포스코 노사, 임금협상 잠정 합의...기본급 2.6% 인상·격려금 600만원",
       "media": "뉴스핌",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -25418,9 +25418,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -25496,7 +25496,7 @@
       }
     },
     {
-      "id": "news_ced0cd6af1545f03",
+      "id": "news_6ab855b0337b2e44",
       "title": "파업 위기 넘긴 포스코...임단협 잠정 합의",
       "media": "연합인포맥스",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -25580,9 +25580,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -25658,7 +25658,7 @@
       }
     },
     {
-      "id": "news_5e8ddcbb98fd2f02",
+      "id": "news_e90d524c675594cc",
       "title": "포스코 노사, 3차 파업 앞두고 임단협 잠정합의···기본급 2.6% 인상",
       "media": "경향신문",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -25748,9 +25748,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -26161,7 +26161,7 @@
       }
     },
     {
-      "id": "news_ded63b4ea394a3c0",
+      "id": "news_028d278bde378652",
       "title": "한화오션 임단협 ‘턱걸이 가결’...조선 3사 교섭 마무리",
       "media": "시사저널",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -26185,7 +26185,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -26215,7 +26215,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -26247,9 +26247,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -26491,7 +26491,7 @@
       }
     },
     {
-      "id": "news_9173809140d47a26",
+      "id": "news_18f2c8e6081878b6",
       "title": "한화오션 노사, 임단협 5개월 만에 타결...찬성률 50.02% '턱걸이'",
       "media": "해사신문",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -26508,28 +26508,27 @@
       },
       "classification": {
         "stage": {
-          "code": "tentative_agreement",
-          "label": "잠정합의"
+          "code": "manual_review",
+          "label": "수동검토"
         },
-        "eventType": "stage_update",
-        "transitionHint": "evaluate_by_date",
-        "statusCode": "S6",
-        "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "eventType": "unclassified",
+        "transitionHint": "manual_review",
+        "statusCode": "U",
+        "statusName": "unverified",
+        "statusLabel": "올해 현황 미확인",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
-        "retainMainState": false,
-        "statusBasis": "subject_predicate_evidence",
+        "retainMainState": true,
+        "statusBasis": "ambiguous_agreement_report",
         "stageEvidence": {
           "companyId": "hanwha-ocean",
-          "text": "전국금속노동조합 한화오션지회는 지난 29일 전체 조합원 4,707명을 대상으로 올해 임단협 잠정합의안에 대한 찬반투표를 실시한 결과, 투표 참여자 4,422명 가운데 2,212명(50.02%)이 찬성해 합의안이 가결됐다고 밝혔다",
-          "topic": "agreement_ratified",
-          "scopeContext": "전국금속노동조합 한화오션지회는 지난 29일 전체 조합원 4,707명을 대상으로 올해 임단협 잠정합의안에 대한 찬반투표를 실시한 결과, 투표 참여자 4,422명 가운데 2,212명(50.02%)이 찬성해 합의안이 가결됐다고 밝혔다",
-          "basis": "publisher_body_subject_predicate"
+          "text": "한화오션 노사, 임단협 5개월 만에 타결...찬성률 50.02% '턱걸이'",
+          "topic": null,
+          "basis": "title_signals"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
         "includeInPrimaryDashboard": true,
-        "eligibleForStatusAggregation": true,
+        "eligibleForStatusAggregation": false,
         "requiresSourceVerification": false,
         "parallelStates": {
           "dispute": {
@@ -26545,16 +26544,16 @@
             "eventStateCode": "OCCURRED"
           },
           "agreement": {
-            "code": "RATIFIED",
-            "label": "인준 완료",
+            "code": "REPORTED",
+            "label": "합의 보도·세부 미확인",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
           "agreementLifecycle": null
         },
         "voteData": {
-          "voteType": "RATIFICATION",
-          "result": "PASSED",
+          "voteType": "STRIKE_ACTION",
+          "result": "REPORTED",
           "turnoutRate": null,
           "approvalRate": 50.02,
           "legalConclusionInferred": false,
@@ -26571,24 +26570,18 @@
           },
           "issueSummary": [],
           "impasseReason": null,
-          "ratification": {
-            "proposalChangeSummary": {
-              "summary": null,
-              "comparisonBasis": "previous_or_existing_agreement_not_available",
-              "needsReview": true
-            }
-          },
+          "ratification": null,
           "originalUrlStatus": "PUBLISHER_VERIFIED",
           "sourceTier": "B",
           "factStatus": "TITLE_BASIS_SOURCE_VERIFIED",
-          "needsReview": true
+          "needsReview": false
         },
-        "confidence": 0.84,
+        "confidence": 0.49,
         "needsReview": true,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -26655,8 +26648,9 @@
           }
         ],
         "reasonCodes": [
-          "subject_predicate_evidence",
-          "company_alias"
+          "no_stage_signal",
+          "company_alias",
+          "retain_main_state"
         ],
         "collectionSources": [
           "google-news-rss"
@@ -26664,7 +26658,7 @@
       }
     },
     {
-      "id": "news_4cb5528953d1c696",
+      "id": "news_3162df82af8f6b05",
       "title": "한화오션 노사, '기본급 14만원 인상' 임단협 잠정 합의",
       "media": "거제저널",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -26750,9 +26744,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -26987,7 +26981,7 @@
       }
     },
     {
-      "id": "news_0d24f8c4fc12ce37",
+      "id": "news_c3eb1b9b4f264653",
       "title": "포스코 노사, 140일 교섭 끝 임금협상 잠정 합의",
       "media": "인사이트코리아",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -27067,9 +27061,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -27145,7 +27139,7 @@
       }
     },
     {
-      "id": "news_e2fa1c8eb12397b5",
+      "id": "news_d72df1dd3b6539a2",
       "title": "포스코노사 기본급 2.6% 인상에 임금협상 잠정 합의...교섭 시작 4개월여만",
       "media": "생생비즈플러스",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -27231,9 +27225,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -27474,7 +27468,7 @@
       }
     },
     {
-      "id": "news_e6505ffffca43006",
+      "id": "news_7b7a9593a2188e5a",
       "title": "포스코 노사, 임단협 잠정합의...무기한 파업 피했다",
       "media": "매일일보",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -27558,9 +27552,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -27636,7 +27630,7 @@
       }
     },
     {
-      "id": "news_e5da0e64d32a2245",
+      "id": "news_2402199f3c019624",
       "title": "[속보] 포스코 노사, 임단협 잠정합의",
       "media": "이데일리",
       "publishedAt": "2026-10-30T07:00:00.000Z",
@@ -27720,9 +27714,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.4838,
-          "ageDays": 31.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -28273,7 +28267,7 @@
       }
     },
     {
-      "id": "news_4e7756a3bbe9c9cb",
+      "id": "news_641b15905617e2c2",
       "title": "한화오션 원청 5개월 진통 끝 임단협 타결...노조 찬성률 50.02%(종합)",
       "media": "연합뉴스",
       "publishedAt": "2026-10-29T07:00:00.000Z",
@@ -28297,7 +28291,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -28306,7 +28300,7 @@
           "companyId": "hanwha-ocean",
           "text": "투표 결과 참여 조합원 4천422명(투표율 93.95％) 가운데 2천212명(50.02％)이 찬성해 임단협 잠정합의안이 가결됐다",
           "topic": "agreement_ratified",
-          "scopeContext": "한화오션 원청 정규직 노조인 전국금속노동조합 한화오션지회(이하 노조)는 이날 총회를 열어 잠정합의안을 놓고 전체 조합원(4천707명)을 상대로 찬반 투표를 실시했다",
+          "scopeContext": "한화오션 한화오션 한화오션 한화오션 원청 정규직 노조인 전국금속노동조합 한화오션지회(이하 노조)는 이날 총회를 열어 잠정합의안을 놓고 전체 조합원(4천707명)을 상대로 찬반 투표를 실시했다",
           "basis": "publisher_body_subject_predicate"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
@@ -28328,7 +28322,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -28368,9 +28362,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.4727,
-          "ageDays": 32.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -28784,7 +28778,7 @@
       }
     },
     {
-      "id": "news_e63d0c51394c7d3b",
+      "id": "news_cd672d36601df6d3",
       "title": "한화오션·HD현대중, 임단협 나란히 타결...하청교섭 과제",
       "media": "매일일보",
       "publishedAt": "2026-10-29T07:00:00.000Z",
@@ -28808,16 +28802,16 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "hanwha-ocean",
-          "text": "29일 조선업계에 따르면 한화오션 노조는 이날 임단협 잠정합의안 찬반투표에서 50.02%의 찬성률로 합의안을 가결했다",
+          "text": "한화오션 한화오션 한화오션 29일 조선업계에 따르면 한화오션 노조는 이날 임단협 잠정합의안 찬반투표에서 50.02%의 찬성률로 합의안을 가결했다",
           "topic": "agreement_ratified",
-          "scopeContext": "29일 조선업계에 따르면 한화오션 노조는 이날 임단협 잠정합의안 찬반투표에서 50.02%의 찬성률로 합의안을 가결했다",
+          "scopeContext": "한화오션 한화오션 한화오션 29일 조선업계에 따르면 한화오션 노조는 이날 임단협 잠정합의안 찬반투표에서 50.02%의 찬성률로 합의안을 가결했다",
           "basis": "publisher_body_subject_predicate"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
@@ -28839,7 +28833,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -28879,9 +28873,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.4727,
-          "ageDays": 32.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -29116,7 +29110,7 @@
       }
     },
     {
-      "id": "news_355775de1abbb542",
+      "id": "news_2a750a249db261e1",
       "title": "한화오션 노사, 올해 임단협 타결...성과급 개선 TF 신설 - 머니투데이",
       "media": "머니투데이",
       "publishedAt": "2026-10-29T07:00:00.000Z",
@@ -29140,16 +29134,16 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "hanwha-ocean",
-          "text": "29일 전국금속노동조합 한화오션지회에 따르면 임단협 잠정합의안에 대한 전체 조합원 찬반투표 결과 2212명(50.02%)이 찬성해 가결됐다",
+          "text": "한화오션 한화오션 한화오션 29일 전국금속노동조합 한화오션지회에 따르면 임단협 잠정합의안에 대한 전체 조합원 찬반투표 결과 2212명(50.02%)이 찬성해 가결됐다",
           "topic": "agreement_ratified",
-          "scopeContext": "29일 전국금속노동조합 한화오션지회에 따르면 임단협 잠정합의안에 대한 전체 조합원 찬반투표 결과 2212명(50.02%)이 찬성해 가결됐다",
+          "scopeContext": "한화오션 한화오션 한화오션 29일 전국금속노동조합 한화오션지회에 따르면 임단협 잠정합의안에 대한 전체 조합원 찬반투표 결과 2212명(50.02%)이 찬성해 가결됐다",
           "basis": "publisher_body_subject_predicate"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
@@ -29171,7 +29165,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -29211,9 +29205,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.4727,
-          "ageDays": 32.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -30072,7 +30066,7 @@
       }
     },
     {
-      "id": "news_b797ebb6a3fe1b11",
+      "id": "news_7e9286cb66ac2bea",
       "title": "한화오션 노사, 임단협 잠정합의...29일 조합원 투표로 결정",
       "media": "거제신문",
       "publishedAt": "2026-10-28T07:00:00.000Z",
@@ -30126,7 +30120,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -30158,9 +30152,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.4619,
-          "ageDays": 33.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -30236,7 +30230,7 @@
       }
     },
     {
-      "id": "news_24a0221e5a0bcfa6",
+      "id": "news_f4a8f4570462e96c",
       "title": "한화오션 노사, 임단협 잠정합의... 기본급 14만원 인상·일시금 850만원",
       "media": "인더스트리뉴스",
       "publishedAt": "2026-10-28T07:00:00.000Z",
@@ -30322,9 +30316,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4619,
-          "ageDays": 33.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -30400,7 +30394,7 @@
       }
     },
     {
-      "id": "news_65af0a5134a68c14",
+      "id": "news_bcce6a42eb29199c",
       "title": "HD현대重 노사, 임단협 조인식...\"미래 과제 집중\"",
       "media": "매일일보",
       "publishedAt": "2026-10-28T07:00:00.000Z",
@@ -30424,7 +30418,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S7",
         "statusName": "signed_effective",
-        "statusLabel": "최종 체결·발효",
+        "statusLabel": "단체협약 체결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -30480,9 +30474,9 @@
         "confidence": 0.86,
         "needsReview": false,
         "freshness": {
-          "score": 0.4619,
-          "ageDays": 33.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -31207,7 +31201,7 @@
       }
     },
     {
-      "id": "news_5202c88fd36634ea",
+      "id": "news_31e616423565355b",
       "title": "한화오션 노사, 임단협 잠정 합의 도출... 기본급 14만원 인상",
       "media": "Chosunbiz",
       "publishedAt": "2026-10-27T07:00:00.000Z",
@@ -31293,9 +31287,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4514,
-          "ageDays": 34.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -31371,7 +31365,7 @@
       }
     },
     {
-      "id": "news_4b58dc31e83f01fd",
+      "id": "news_0332f06c95463cb8",
       "title": "한화오션 노사, 임단협 잠정합의...기본급 14만원 인상ᆞ일시금 850만원",
       "media": "대한경제",
       "publishedAt": "2026-10-27T07:00:00.000Z",
@@ -31457,9 +31451,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4514,
-          "ageDays": 34.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -31535,7 +31529,7 @@
       }
     },
     {
-      "id": "news_84b0bf0dfdf9ae89",
+      "id": "news_e1263b52074d49ba",
       "title": "한화오션 노사, 임단협 잠정합의...29일 조합원 찬반투표",
       "media": "매일일보",
       "publishedAt": "2026-10-27T07:00:00.000Z",
@@ -31589,7 +31583,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -31629,9 +31623,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.4514,
-          "ageDays": 34.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -31707,7 +31701,7 @@
       }
     },
     {
-      "id": "news_43853e9b5d93df3c",
+      "id": "news_852c886d2392d81a",
       "title": "한화오션 노사, 임단협 잠정 합의 ... 29일 최종 투표",
       "media": "뉴데일리 경제",
       "publishedAt": "2026-10-27T07:00:00.000Z",
@@ -31787,9 +31781,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.4514,
-          "ageDays": 34.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -33146,7 +33140,7 @@
       }
     },
     {
-      "id": "news_1c65dd6d453028bf",
+      "id": "news_b18e55e3c50dff5d",
       "title": "HD현대중공업 노사, 26차 교섭서 2차 잠정합의안 도출... 기본급 12만원 인상",
       "media": "인더스트리뉴스",
       "publishedAt": "2026-10-23T07:00:00.000Z",
@@ -33232,9 +33226,9 @@
         "confidence": 0.91,
         "needsReview": false,
         "freshness": {
-          "score": 0.4115,
-          "ageDays": 38.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -33310,7 +33304,7 @@
       }
     },
     {
-      "id": "news_b45e66ca1645c111",
+      "id": "news_08173560ca36e1c1",
       "title": "HD현대중공업 노사, 올해 임단협 두 번째 잠정합의",
       "media": "울산MBC",
       "publishedAt": "2026-10-23T07:00:00.000Z",
@@ -33390,9 +33384,9 @@
         "confidence": 0.91,
         "needsReview": true,
         "freshness": {
-          "score": 0.4115,
-          "ageDays": 38.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -33969,7 +33963,7 @@
       }
     },
     {
-      "id": "news_6529eefe7aa1f7df",
+      "id": "news_4ca7467adeff9f1b",
       "title": "HD현대중공업 노사, 2차 잠정합의...'기본급 12만+1150만'",
       "media": "뉴시안",
       "publishedAt": "2026-10-23T07:00:00.000Z",
@@ -34055,9 +34049,9 @@
         "confidence": 0.91,
         "needsReview": false,
         "freshness": {
-          "score": 0.4115,
-          "ageDays": 38.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -43684,7 +43678,7 @@
       }
     },
     {
-      "id": "news_85b0de68718b0b5c",
+      "id": "news_693dc333177c98dd",
       "title": "현대중공업 노사 잠정합의, ‘성과급 제도 개편’은 없어",
       "media": "매일노동뉴스",
       "publishedAt": "2026-10-01T07:00:00.000Z",
@@ -43770,9 +43764,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.2475,
-          "ageDays": 60.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -44094,9 +44088,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.2475,
-          "ageDays": 60.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -44691,7 +44685,7 @@
       }
     },
     {
-      "id": "news_7b47b66fe49a0302",
+      "id": "news_2d31e9b51962a5d9",
       "title": "HD현대중공업 노사, 임단협 잠정합의...기본급 12만원 인상",
       "media": "한겨레",
       "publishedAt": "2026-09-30T07:00:00.000Z",
@@ -44777,9 +44771,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.2419,
-          "ageDays": 61.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -44855,7 +44849,7 @@
       }
     },
     {
-      "id": "news_43ba0dcbd2b5d546",
+      "id": "news_8cf86ce8a01a7a57",
       "title": "HD현대중공업 노사, 밤샘 교섭 끝 임단협 잠정합의",
       "media": "뉴스핌",
       "publishedAt": "2026-09-30T07:00:00.000Z",
@@ -44935,9 +44929,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.2419,
-          "ageDays": 61.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -45013,7 +45007,7 @@
       }
     },
     {
-      "id": "news_a0af26bc3d48bf29",
+      "id": "news_b350cc738eb8559b",
       "title": "HD현대중공업 노사, 기본급 12만원 인상 임단협 잠정합의",
       "media": "해사신문",
       "publishedAt": "2026-09-30T07:00:00.000Z",
@@ -45099,9 +45093,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.2419,
-          "ageDays": 61.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -45327,7 +45321,7 @@
       }
     },
     {
-      "id": "news_936f67fed9d87a87",
+      "id": "news_4f2896b9bbb12f9f",
       "title": "HD현대重 노사 임단협 잠정합의... ‘영업익 30% 성과급’은 빠졌다",
       "media": "조선일보",
       "publishedAt": "2026-09-30T07:00:00.000Z",
@@ -45413,9 +45407,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.2419,
-          "ageDays": 61.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -45491,7 +45485,7 @@
       }
     },
     {
-      "id": "news_ed2086c9673619e8",
+      "id": "news_08b1fb2370b48e66",
       "title": "HD현대중공업 올 임단협 잠정합의...1인당 연 평균 4056만 원 지급 효과",
       "media": "국제신문",
       "publishedAt": "2026-09-30T07:00:00.000Z",
@@ -45571,9 +45565,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.2419,
-          "ageDays": 61.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -45814,7 +45808,7 @@
       }
     },
     {
-      "id": "news_0f8bd2a66524d01b",
+      "id": "news_2448d6729d6e1ac8",
       "title": "HD현대중공업 노사, 마라톤 교섭 끝 2026 임단협 잠정합의...2일 찬반투표",
       "media": "SR타임스",
       "publishedAt": "2026-09-30T07:00:00.000Z",
@@ -45868,7 +45862,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -45908,9 +45902,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.2419,
-          "ageDays": 61.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -45986,7 +45980,7 @@
       }
     },
     {
-      "id": "news_a2a43fa8571b430a",
+      "id": "news_751aed9f474ffa58",
       "title": "HD현대중공업, 임단협 잠정합의...기본급 12만원 인상",
       "media": "SBS Biz",
       "publishedAt": "2026-09-30T07:00:00.000Z",
@@ -46072,9 +46066,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.2419,
-          "ageDays": 61.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -49152,7 +49146,7 @@
       }
     },
     {
-      "id": "news_f56e1021862206af",
+      "id": "news_23ea0a0f3ad4b3cb",
       "title": "코레일, 자회사 통합 출범... 임금교섭 ‘극적 타결’",
       "media": "S저널",
       "publishedAt": "2026-09-23T07:00:00.000Z",
@@ -49176,7 +49170,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S7",
         "statusName": "signed_effective",
-        "statusLabel": "최종 체결·발효",
+        "statusLabel": "단체협약 체결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -49232,9 +49226,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.2058,
-          "ageDays": 68.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -51543,7 +51537,7 @@
       }
     },
     {
-      "id": "news_ba21931f4139f897",
+      "id": "news_b135ed896b691f3b",
       "title": "SK하이닉스 임단협 재투표 가결...‘25표차’ 부결 뒤 최종 타결",
       "media": "뉴스토마토",
       "publishedAt": "2026-09-17T07:00:00.000Z",
@@ -51567,7 +51561,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -51597,7 +51591,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -51629,9 +51623,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1791,
-          "ageDays": 74.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -51898,7 +51892,7 @@
       }
     },
     {
-      "id": "news_ec405820e6ee776c",
+      "id": "news_2fd1be737e1243df",
       "title": "금호타이어 임단협, 부결 20여일 만에 '두 번째 잠정합의'",
       "media": "뉴스핌",
       "publishedAt": "2026-09-17T07:00:00.000Z",
@@ -51978,9 +51972,9 @@
         "confidence": 0.91,
         "needsReview": false,
         "freshness": {
-          "score": 0.1791,
-          "ageDays": 74.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -52056,7 +52050,7 @@
       }
     },
     {
-      "id": "news_1ba0d3ac30ef44fb",
+      "id": "news_b3ceed876ec111bd",
       "title": "SK하이닉스 임단협 수정안 가결...현금 50% 확정",
       "media": "YTN",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -52080,7 +52074,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -52110,7 +52104,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -52142,9 +52136,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -52247,7 +52241,7 @@
       }
     },
     {
-      "id": "news_901b111aaa298441",
+      "id": "news_1f44cc201e0ea7f4",
       "title": "SK하이닉스 임단협 수정안 가결...성과급 현금 50%·주식 50%(종합)",
       "media": "연합뉴스",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -52271,7 +52265,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -52301,7 +52295,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -52339,9 +52333,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -52444,7 +52438,7 @@
       }
     },
     {
-      "id": "news_e19c8dc06ae444df",
+      "id": "news_22e3c9f1bb1f2919",
       "title": "반대표 43% 남았지만...SK하이닉스 임단협 재합의안 가결",
       "media": "비즈워치",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -52468,7 +52462,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -52498,7 +52492,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -52530,9 +52524,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -52635,7 +52629,7 @@
       }
     },
     {
-      "id": "news_1b45a010a46dc15c",
+      "id": "news_abe0f7eb98274fcf",
       "title": "SK하이닉스 임단협 가결...\"어려운 과정 함께한 노조에 감사\"",
       "media": "연합뉴스TV",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -52659,7 +52653,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -52689,7 +52683,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -52721,9 +52715,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -52826,7 +52820,7 @@
       }
     },
     {
-      "id": "news_e30ca2ec2d1263af",
+      "id": "news_cd78ba4450e694e7",
       "title": "‘현금 50%+주식 손실 보전’에 돌아선 표심...SK하이닉스 임단협 가결",
       "media": "IT조선",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -52850,7 +52844,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -52880,7 +52874,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -52912,9 +52906,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -53017,7 +53011,7 @@
       }
     },
     {
-      "id": "news_38c59b7089be3392",
+      "id": "news_e1da3577994eb9c3",
       "title": "‘성과급, 현금 50%·주식 50% 절반씩’···SK하이닉스 임단협 수정안 가결",
       "media": "경향신문",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -53041,14 +53035,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "sk-hynix",
-          "text": "‘성과급, 현금 50%·주식 50% 절반씩’···SK하이닉스 임단협 수정안 가결",
+          "text": " 현금 50%·주식 50% 절반씩’···SK하이닉스 임단협 수정안 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -53071,7 +53065,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -53109,9 +53103,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -53214,7 +53208,7 @@
       }
     },
     {
-      "id": "news_dedec15d07d6944d",
+      "id": "news_2552dfd4919ca0c9",
       "title": "SK하이닉스, 임단협 수정안 가결...성과급 50% 현금",
       "media": "디일렉",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -53238,14 +53232,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "sk-hynix",
-          "text": "SK하이닉스, 임단협 수정안 가결",
+          "text": " 임단협 수정안 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -53268,7 +53262,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -53306,9 +53300,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -53411,7 +53405,7 @@
       }
     },
     {
-      "id": "news_d5a22d80bfe8d6c8",
+      "id": "news_fa41b535ee561c43",
       "title": "SK하이닉스 임단협 수정안 가결...성과급 ‘현금·주식 선택권’ 넓혔다",
       "media": "경인방송 뉴스",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -53435,7 +53429,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -53465,7 +53459,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -53503,9 +53497,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -53608,7 +53602,7 @@
       }
     },
     {
-      "id": "news_4e801d2bb2357388",
+      "id": "news_b86ba31b14e38750",
       "title": "SK하이닉스, 임단협 수정안 재투표서 ‘가결’",
       "media": "브릿지경제",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -53632,14 +53626,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "sk-hynix",
-          "text": "SK하이닉스, 임단협 수정안 재투표서 ‘가결’",
+          "text": " 임단협 수정안 재투표서 ‘가결’",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -53662,7 +53656,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -53694,9 +53688,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -53799,7 +53793,7 @@
       }
     },
     {
-      "id": "news_9693b767c77d037b",
+      "id": "news_9c5c45e09f1ca291",
       "title": "SK하이닉스, 2026년 임단협 타결...추석 전 절차 마무리(종합)",
       "media": "연합인포맥스",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -53823,7 +53817,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -53832,7 +53826,7 @@
           "companyId": "sk-hynix",
           "text": "노조는 이달 15일~16일 이틀간 조합원 총투표를 진행했고, 수정 합의안은 57.08%(8천731표)의 찬성으로 최종 가결됐다",
           "topic": "agreement_ratified",
-          "scopeContext": "SK하이닉스[000660] 노사는 지난 8월 25일 잠정합의안 부결 이후 집중 교섭을 통해 지난 9일 수정 합의안을 도출했다 노조는 이달 15일~16일 이틀간 조합원 총투표를 진행했고, 수정 합의안은 57.08%(8천731표)의 찬성으로 최종 가결됐다",
+          "scopeContext": "SK하이닉스 SK하이닉스 SK하이닉스 SK하이닉스[000660] 노사는 지난 8월 25일 잠정합의안 부결 이후 집중 교섭을 통해 지난 9일 수정 합의안을 도출했다 노조는 이달 15일~16일 이틀간 조합원 총투표를 진행했고, 수정 합의안은 57.08%(8천731표)의 찬성으로 최종 가결됐다 노조는 이달 15일~16일 이틀간 조합원 총투표를 진행했고, 수정 합의안은 57.08%(8천731표)의 찬성으로 최종 가결됐다 노조는 이달 15일~16일 이틀간 조합원 총투표를 진행했고, 수정 합의안은 57.08%(8천731표)의 찬성으로 최종 가결됐다 노조는 이달 15일~16일 이틀간 조합원 총투표를 진행했고, 수정 합의안은 57.08%(8천731표)의 찬성으로 최종 가결됐다",
           "basis": "publisher_body_subject_predicate"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
@@ -53854,7 +53848,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -53886,9 +53880,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -54369,7 +54363,7 @@
       }
     },
     {
-      "id": "news_9348468d883d1418",
+      "id": "news_54f6486af8ae8dfd",
       "title": "SK하이닉스 임단협 타결, '주식 50%+현금 50%'...\"적자시 고통분담 명문화\"",
       "media": "오피니언뉴스",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -54386,28 +54380,27 @@
       },
       "classification": {
         "stage": {
-          "code": "tentative_agreement",
-          "label": "잠정합의"
+          "code": "manual_review",
+          "label": "수동검토"
         },
-        "eventType": "stage_update",
-        "transitionHint": "evaluate_by_date",
-        "statusCode": "S6",
-        "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "eventType": "unclassified",
+        "transitionHint": "manual_review",
+        "statusCode": "U",
+        "statusName": "unverified",
+        "statusLabel": "올해 현황 미확인",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
-        "retainMainState": false,
-        "statusBasis": "subject_predicate_evidence",
+        "retainMainState": true,
+        "statusBasis": "ambiguous_agreement_report",
         "stageEvidence": {
           "companyId": "sk-hynix",
-          "text": "SK하이닉스 노사는 지난달 1차 잠정합의안 부결 이후 이어진 약 2주간의 집중 교섭 끝에 수정 합의안을 도출했고, 이어진 조합원 투표에서 과반의 찬성으로 최종 가결을 이끌어냈다고 16일 밝혔다",
-          "topic": "agreement_ratified",
-          "scopeContext": "SK하이닉스 노사는 지난달 1차 잠정합의안 부결 이후 이어진 약 2주간의 집중 교섭 끝에 수정 합의안을 도출했고, 이어진 조합원 투표에서 과반의 찬성으로 최종 가결을 이끌어냈다고 16일 밝혔다",
-          "basis": "publisher_body_subject_predicate"
+          "text": "SK하이닉스 임단협 타결, '주식 50%+현금 50%'...\"적자시 고통분담 명문화\"",
+          "topic": null,
+          "basis": "title_signals"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
         "includeInPrimaryDashboard": true,
-        "eligibleForStatusAggregation": true,
+        "eligibleForStatusAggregation": false,
         "requiresSourceVerification": false,
         "parallelStates": {
           "dispute": {
@@ -54423,8 +54416,8 @@
             "eventStateCode": "OCCURRED"
           },
           "agreement": {
-            "code": "RATIFIED",
-            "label": "인준 완료",
+            "code": "REPORTED",
+            "label": "합의 보도·세부 미확인",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -54432,33 +54425,27 @@
         },
         "annotations": {
           "agreementType": {
-            "code": null,
+            "code": "INTEGRATED",
             "bargainingYear": 2026,
             "bargainingYearScope": "current_year",
-            "factBasis": "unverified",
-            "needsReview": true,
+            "factBasis": "title_keyword",
+            "needsReview": false,
             "cycleConflict": null
           },
           "issueSummary": [],
           "impasseReason": null,
-          "ratification": {
-            "proposalChangeSummary": {
-              "summary": null,
-              "comparisonBasis": "previous_or_existing_agreement_not_available",
-              "needsReview": true
-            }
-          },
+          "ratification": null,
           "originalUrlStatus": "PUBLISHER_VERIFIED",
           "sourceTier": "B",
           "factStatus": "TITLE_BASIS_SOURCE_VERIFIED",
-          "needsReview": true
+          "needsReview": false
         },
-        "confidence": 0.84,
+        "confidence": 0.49,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -54535,9 +54522,9 @@
             "includeInPrimaryDashboard": true,
             "directEmployerMatch": true,
             "coveredWorkerRelation": "DIRECT",
-            "scopeEvidenceTier": "COMPANY_UNION_PHRASE_NO_EXCLUSION_SIGNAL",
+            "scopeEvidenceTier": "COMPANY_BARGAINING_TERM_NO_EXCLUSION_SIGNAL",
             "reasonCodes": [
-              "company_union_phrase"
+              "company_bargaining_term"
             ],
             "scopeReview": {
               "agentId": "primary-union-scope-review",
@@ -54552,8 +54539,9 @@
           }
         ],
         "reasonCodes": [
-          "subject_predicate_evidence",
-          "company_alias"
+          "no_stage_signal",
+          "company_alias",
+          "retain_main_state"
         ],
         "collectionSources": [
           "google-news-rss"
@@ -54747,7 +54735,7 @@
       }
     },
     {
-      "id": "news_3d69a507698090f7",
+      "id": "news_4d2772e9dd010db5",
       "title": "[속보] SK하이닉스 노조, 임단협 재합의안 가결...성과급 현금 50% 확정",
       "media": "www.dt.co.kr",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -54771,14 +54759,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "sk-hynix",
-          "text": "[속보] SK하이닉스 노조, 임단협 재합의안 가결",
+          "text": " 임단협 재합의안 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -54801,7 +54789,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -54839,9 +54827,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -55130,7 +55118,7 @@
       }
     },
     {
-      "id": "news_c08873dfff04b565",
+      "id": "news_16d1b7093e397ddd",
       "title": "SK하이닉스 임단협 가결...성과급 50% 현금으로",
       "media": "YTN",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -55154,7 +55142,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -55184,7 +55172,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -55222,9 +55210,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -55492,7 +55480,7 @@
       }
     },
     {
-      "id": "news_89efd297ddc34048",
+      "id": "news_781cd93d44cd24a2",
       "title": "SK하이닉스 임단협 수정합의안 가결...PS 현금 비중 50%로 (종합)",
       "media": "글로벌이코노믹",
       "publishedAt": "2026-09-16T07:00:00.000Z",
@@ -55516,7 +55504,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -55546,7 +55534,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -55578,9 +55566,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.175,
-          "ageDays": 75.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -58190,7 +58178,7 @@
       }
     },
     {
-      "id": "news_de562ab048006a1e",
+      "id": "news_6ee3fcdc151f6420",
       "title": "“현금·주식 반반씩 받는다”...SK하이닉스 노사 성과급 잠정합의",
       "media": "중앙일보",
       "publishedAt": "2026-09-09T07:00:00.000Z",
@@ -58276,9 +58264,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1489,
-          "ageDays": 82.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -58845,7 +58833,7 @@
       }
     },
     {
-      "id": "news_f2f65187b2075942",
+      "id": "news_8596a51ee538acf0",
       "title": "SK하이닉스 노조, 15일 임단협 잠정합의안 재투표",
       "media": "오피니언뉴스",
       "publishedAt": "2026-09-09T07:00:00.000Z",
@@ -58925,9 +58913,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1489,
-          "ageDays": 82.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -60486,7 +60474,7 @@
       }
     },
     {
-      "id": "official_9d47de70c5c091ac",
+      "id": "news_0ad6605b121d72c1",
       "title": "현대모비스 노조 위원회소식지 26-01-26호 쟁대위속보 호외 \"26년 단체교섭 60.46% 가결\"",
       "media": "현대자동차지부 모비스위원회",
       "publishedAt": "2026-09-08T03:52:15.000Z",
@@ -60508,7 +60496,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -60538,7 +60526,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -60574,9 +60562,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1451,
-          "ageDays": 83.6,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -62909,7 +62897,7 @@
       }
     },
     {
-      "id": "news_858bd92c79d989fb",
+      "id": "news_85b4a12188e6bedf",
       "title": "현대차 임금협상 잠정합의안 가결, 2일 조인식",
       "media": "매일노동뉴스",
       "publishedAt": "2026-09-02T07:00:00.000Z",
@@ -62933,14 +62921,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "hyundai-motor",
-          "text": "현대차 임금협상 잠정합의안 가결, 2일 조인식",
+          "text": "현대차 임금협상 잠정합의안 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -62963,7 +62951,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -62995,9 +62983,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1267,
-          "ageDays": 89.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -63073,7 +63061,7 @@
       }
     },
     {
-      "id": "news_e80288e3fd1ef75e",
+      "id": "news_bd527500430fc8aa",
       "title": "현대차 노사, 2026년 임금교섭 조인식 가져",
       "media": "경향신문",
       "publishedAt": "2026-09-02T07:00:00.000Z",
@@ -63097,7 +63085,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S7",
         "statusName": "signed_effective",
-        "statusLabel": "최종 체결·발효",
+        "statusLabel": "단체협약 체결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -63153,9 +63141,9 @@
         "confidence": 0.86,
         "needsReview": false,
         "freshness": {
-          "score": 0.1267,
-          "ageDays": 89.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -64481,7 +64469,7 @@
       }
     },
     {
-      "id": "news_4f3852bb51a208c1",
+      "id": "news_3253cb7c62df5a19",
       "title": "현대차 노사, 올해 임협 타결...잠정합의안 61.55% 찬성",
       "media": "테크월드",
       "publishedAt": "2026-09-01T07:00:00.000Z",
@@ -64561,9 +64549,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1238,
-          "ageDays": 90.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -65767,7 +65755,7 @@
       }
     },
     {
-      "id": "news_e489046e93949a4d",
+      "id": "news_d116e29fddfca7b8",
       "title": "현대차 임단협, 111일 협상 끝 타결... 잠정합의안 61.55% 가결",
       "media": "IT조선",
       "publishedAt": "2026-09-01T07:00:00.000Z",
@@ -65791,7 +65779,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -65821,7 +65809,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -65853,9 +65841,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1238,
-          "ageDays": 90.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -65931,7 +65919,7 @@
       }
     },
     {
-      "id": "news_09c7215e8f31df97",
+      "id": "news_401ded66b23846b7",
       "title": "[집중취재] 현대차 노조, 임금협상 잠정합의안 찬반투표 돌입...완성차 5개사 임단협 마무리 수순",
       "media": "매일경제TV",
       "publishedAt": "2026-08-31T07:00:00.000Z",
@@ -65953,13 +65941,13 @@
         },
         "eventType": "stage_update",
         "transitionHint": "evaluate_by_date",
-        "statusCode": "S6",
-        "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusCode": "S5",
+        "statusName": "tentative",
+        "statusLabel": "잠정합의",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
-        "statusBasis": "ratification_occurred",
+        "statusBasis": "vote_without_approval",
         "stageEvidence": {
           "companyId": "hyundai-motor",
           "text": "[집중취재] 현대차 노조, 임금협상 잠정합의안 찬반투표 돌입...완성차 5개사 임단협 마무리 수순",
@@ -65985,7 +65973,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_IN_PROGRESS",
-            "label": "인준 투표 중",
+            "label": "합의안 투표 결과 미확인",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -66025,9 +66013,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.1209,
-          "ageDays": 91.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -66596,7 +66584,7 @@
       }
     },
     {
-      "id": "news_f1de8eb3afbb426f",
+      "id": "news_2ed502b20a747e99",
       "title": "기본급 10만 원·성과급 ‘300%+400만 원’...기아 노사, 올해 임단협 최종 타결",
       "media": "광주타임즈",
       "publishedAt": "2026-08-30T07:00:00.000Z",
@@ -66620,16 +66608,16 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노조는 지난 28일 총원 2만4710명 중 2만2479명이 참여한 조합원 투표 결과 잠정합의안이 가결됐다고 밝혔다",
+          "text": "기아 기아 기아 기아 노조는 지난 28일 총원 2만4710명 중 2만2479명이 참여한 조합원 투표 결과 잠정합의안이 가결됐다고 밝혔다",
           "topic": "agreement_ratified",
-          "scopeContext": "기아 노조는 지난 28일 총원 2만4710명 중 2만2479명이 참여한 조합원 투표 결과 잠정합의안이 가결됐다고 밝혔다",
+          "scopeContext": "기아 기아 기아 기아 노조는 지난 28일 총원 2만4710명 중 2만2479명이 참여한 조합원 투표 결과 잠정합의안이 가결됐다고 밝혔다",
           "basis": "publisher_body_subject_predicate"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
@@ -66651,7 +66639,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -66683,9 +66671,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1182,
-          "ageDays": 92.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -66996,7 +66984,7 @@
       }
     },
     {
-      "id": "news_bfccfec6a62f8a16",
+      "id": "news_19beba4259297364",
       "title": "기아 임단협 가결...찬성률 64.1%, 3분의 1은 반대했다",
       "media": "자본시장뉴스",
       "publishedAt": "2026-08-29T07:00:00.000Z",
@@ -67020,7 +67008,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -67050,7 +67038,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -67090,9 +67078,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1155,
-          "ageDays": 93.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -67673,7 +67661,7 @@
       }
     },
     {
-      "id": "news_436b264f0482373c",
+      "id": "news_ebb0fdd86ca8c9ee",
       "title": "기아, 임금단체교섭 최종 타결...잠정합의 이후 3일만",
       "media": "더트래커",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -67757,9 +67745,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -67837,7 +67825,7 @@
       }
     },
     {
-      "id": "news_3e09326274389ba1",
+      "id": "news_739fc47b7d0deac5",
       "title": "기아 노조, 임단협 잠정합의안 가결...6년 연속 무분규 타결",
       "media": "연합뉴스",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -67861,14 +67849,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노조, 임단협 잠정합의안 가결",
+          "text": " 임단협 잠정합의안 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -67891,7 +67879,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -67923,9 +67911,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -68001,7 +67989,7 @@
       }
     },
     {
-      "id": "news_5c0331cf7c1fb7ca",
+      "id": "news_e5c4ac4af89e0e6c",
       "title": "기아 노사, 2026 임단협 합의 최종 가결...'연속 무분규 타결' 달성",
       "media": "오피니언뉴스",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -68025,14 +68013,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노사, 2026 임단협 합의 최종 가결",
+          "text": " 2026 임단협 합의 최종 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -68055,7 +68043,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -68087,9 +68075,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -68165,7 +68153,7 @@
       }
     },
     {
-      "id": "news_a5811a7a02a2088b",
+      "id": "news_b9163cb6cd89afcc",
       "title": "기아 임단협 가결 ... 6년 연속 무분규 타결",
       "media": "뉴데일리 경제",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -68189,7 +68177,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -68219,7 +68207,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -68251,9 +68239,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -68329,7 +68317,7 @@
       }
     },
     {
-      "id": "news_13f329107463f56e",
+      "id": "news_6b8dc2f4dfe7843a",
       "title": "기아, '6년 연속 무분규' 달성..임단협 찬반 투표 '가결'",
       "media": "머니투데이",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -68353,7 +68341,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -68383,7 +68371,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -68415,9 +68403,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -68493,7 +68481,7 @@
       }
     },
     {
-      "id": "news_455b81613640acea",
+      "id": "news_8de4f99d2212f71e",
       "title": "기아 노조, 임단협 잠정합의안 가결...6년 연속 협상 타결",
       "media": "뉴스토마토",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -68517,14 +68505,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노조, 임단협 잠정합의안 가결",
+          "text": " 임단협 잠정합의안 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -68547,7 +68535,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -68579,9 +68567,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -68657,7 +68645,7 @@
       }
     },
     {
-      "id": "news_62cd8fc19ef76f07",
+      "id": "news_f2502a6a944b959d",
       "title": "기아 노조, '6년 연속 무분규' 임단협 잠정합의안 가결",
       "media": "한국경제",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -68681,14 +68669,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노조, '6년 연속 무분규' 임단협 잠정합의안 가결",
+          "text": " '6년 연속 무분규' 임단협 잠정합의안 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -68711,7 +68699,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -68743,9 +68731,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -68821,7 +68809,7 @@
       }
     },
     {
-      "id": "news_3523071fdfa37d91",
+      "id": "news_0448de1f69e42b39",
       "title": "기아 임단협 가결...6년 연속 무분규 달성",
       "media": "매일경제",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -68845,7 +68833,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -68875,7 +68863,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -68907,9 +68895,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -68985,7 +68973,7 @@
       }
     },
     {
-      "id": "news_409f543495bd5c76",
+      "id": "news_91c9721437056f99",
       "title": "기아 노조, 임단협 잠정합의안 가결···올해 교섭 최종 마무리",
       "media": "서울파이낸스",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -69009,14 +68997,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노조, 임단협 잠정합의안 가결···올해 교섭 최종 마무리",
+          "text": " 임단협 잠정합의안 가결···올해 교섭 최종 마무리",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -69039,7 +69027,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -69071,9 +69059,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -69149,7 +69137,7 @@
       }
     },
     {
-      "id": "news_e362d2864831d3b7",
+      "id": "news_3d5be629009dd9e5",
       "title": "기아, 6년 연속 '무분규' 임단협 타결...조합원 투표로 최종 매듭",
       "media": "중소기업신문",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -69173,16 +69161,16 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노동조합이 28일 조합원 찬반투표를 거쳐 올해 임금&middot;단체협약(임단협) 잠정합의안을 최종 가결했다",
+          "text": "기아 기아 기아 기아 노동조합이 28일 조합원 찬반투표를 거쳐 올해 임금&middot;단체협약(임단협) 잠정합의안을 최종 가결했다",
           "topic": "agreement_ratified",
-          "scopeContext": "기아 노동조합이 28일 조합원 찬반투표를 거쳐 올해 임금&middot;단체협약(임단협) 잠정합의안을 최종 가결했다",
+          "scopeContext": "기아 기아 기아 기아 노동조합이 28일 조합원 찬반투표를 거쳐 올해 임금&middot;단체협약(임단협) 잠정합의안을 최종 가결했다",
           "basis": "publisher_body_subject_predicate"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
@@ -69204,7 +69192,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -69244,9 +69232,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -69481,7 +69469,7 @@
       }
     },
     {
-      "id": "news_2649502ff522b265",
+      "id": "news_e3ab08d1c479f0a7",
       "title": "기아 임단협 타결...기본급 10만원 인상·성과금 300%",
       "media": "연합뉴스TV",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -69505,16 +69493,16 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노동조합은 2026 임금 및 단체협약 합의안을 60% 이상 찬성률로 가결했습니다",
+          "text": "기아 기아 기아 기아 노동조합은 2026 임금 및 단체협약 합의안을 60% 이상 찬성률로 가결했습니다",
           "topic": "agreement_ratified",
-          "scopeContext": "기아 노동조합은 2026 임금 및 단체협약 합의안을 60% 이상 찬성률로 가결했습니다",
+          "scopeContext": "기아 기아 기아 기아 노동조합은 2026 임금 및 단체협약 합의안을 60% 이상 찬성률로 가결했습니다",
           "basis": "publisher_body_subject_predicate"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
@@ -69536,7 +69524,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -69576,9 +69564,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -69654,7 +69642,7 @@
       }
     },
     {
-      "id": "news_2c90e9051b264c9c",
+      "id": "news_409cc48089806da7",
       "title": "기아 임단협 최종 타결...성과금·격려금 300%+1270만원 지급",
       "media": "지디넷코리아",
       "publishedAt": "2026-08-28T07:00:00.000Z",
@@ -69678,16 +69666,16 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노사가 마련한 2026년 임금·단체협약 잠정합의안이 조합원 찬반투표를 통과했다",
+          "text": "기아 기아 기아 기아 노사가 마련한 2026년 임금·단체협약 잠정합의안이 조합원 찬반투표를 통과했다",
           "topic": "agreement_ratified",
-          "scopeContext": "기아 노사가 마련한 2026년 임금·단체협약 잠정합의안이 조합원 찬반투표를 통과했다",
+          "scopeContext": "기아 기아 기아 기아 노사가 마련한 2026년 임금·단체협약 잠정합의안이 조합원 찬반투표를 통과했다",
           "basis": "publisher_body_subject_predicate"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
@@ -69709,7 +69697,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -69749,9 +69737,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.1128,
-          "ageDays": 94.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -70315,7 +70303,7 @@
       }
     },
     {
-      "id": "news_3c215c71d05e4c69",
+      "id": "news_e7a5e9ad83aab0c2",
       "title": "기아 노사, ‘2026년 임단협’ 잠정합의...6년 연속 무분규 타결",
       "media": "문화일보",
       "publishedAt": "2026-08-26T07:00:00.000Z",
@@ -70395,9 +70383,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -70473,7 +70461,7 @@
       }
     },
     {
-      "id": "news_9655d4b4cf8e4662",
+      "id": "news_0fca06896d193539",
       "title": "기아, 6년 연속 무분규 임단협 잠정합의...기본급 10만원 인상",
       "media": "인더스트리뉴스",
       "publishedAt": "2026-08-26T07:00:00.000Z",
@@ -70559,9 +70547,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -70876,9 +70864,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -71206,9 +71194,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -71285,7 +71273,7 @@
       }
     },
     {
-      "id": "news_18d89426c6bad4c1",
+      "id": "news_7cebe835b1044302",
       "title": "기아, 6년 연속 무분규 단체교섭 잠정합의... 기본급 10만원 인상",
       "media": "오토뷰",
       "publishedAt": "2026-08-26T07:00:00.000Z",
@@ -71371,9 +71359,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -71688,9 +71676,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -72006,9 +71994,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -72085,7 +72073,7 @@
       }
     },
     {
-      "id": "news_8a7e2a093aab3e7d",
+      "id": "news_6c32c610f088d535",
       "title": "기아 노사 잠정 합의···“정년·고용·복지·건강까지”",
       "media": "참여와혁신",
       "publishedAt": "2026-08-26T07:00:00.000Z",
@@ -72176,9 +72164,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -73051,7 +73039,7 @@
       }
     },
     {
-      "id": "news_5ed5cd13ca8ca62d",
+      "id": "news_d5f8ceb6bf2ad3d1",
       "title": "현대모비스 노사, 임단협 잠정합의...성과금 400%+1320만원",
       "media": "글로벌이코노믹",
       "publishedAt": "2026-08-26T07:00:00.000Z",
@@ -73131,9 +73119,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -73448,9 +73436,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -73686,7 +73674,7 @@
       }
     },
     {
-      "id": "news_a19cace8ba3cb914",
+      "id": "news_7f4cedf5c6ff59ac",
       "title": "기아 노사, 임금협상 잠정합의...성과금 400%+870만원+격려금 400만원",
       "media": "SR타임스",
       "publishedAt": "2026-08-26T07:00:00.000Z",
@@ -73772,9 +73760,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1077,
-          "ageDays": 96.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -74530,7 +74518,7 @@
       }
     },
     {
-      "id": "news_7026a5b0501d6da5",
+      "id": "news_83b072241c28be4c",
       "title": "현대차 노사 임금협상 잠정합의...기본급 10만 원 인상 +성과급 400%",
       "media": "더나은미래",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -74621,9 +74609,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -74699,7 +74687,7 @@
       }
     },
     {
-      "id": "news_25496f8ba2a9c4c2",
+      "id": "news_12491a4876d1e177",
       "title": "현대차 임금협상 잠정합의, 성과급 400%부터 정년 연장 논의까지 🚙💰",
       "media": "뉴닉",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -74790,9 +74778,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -74868,7 +74856,7 @@
       }
     },
     {
-      "id": "news_f3bf2830b8350657",
+      "id": "news_78d738d9839a7eb6",
       "title": "현대차, 111일 임금협상 진통 끝...성과금 400%+1270만원 잠정합의",
       "media": "인더스트리뉴스",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -74948,9 +74936,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -75026,7 +75014,7 @@
       }
     },
     {
-      "id": "news_4e31c71a7d28c9b5",
+      "id": "news_2fb27a341e6d3041",
       "title": "현대차 노사 임협 잠정합의...31일 찬반투표",
       "media": "KBS 뉴스",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -75080,7 +75068,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -75120,9 +75108,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -75198,7 +75186,7 @@
       }
     },
     {
-      "id": "news_120f38f5090a1075",
+      "id": "news_bbad70d0fa769689",
       "title": "현대차 노사 임단협 잠정합의...10년 만의 전면파업에 2조3000억 손실",
       "media": "주간조선",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -75278,9 +75266,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -75356,7 +75344,7 @@
       }
     },
     {
-      "id": "news_5c6db51c69ad36c2",
+      "id": "news_815dd749df4bbed0",
       "title": "[일지] 현대차 노사 2026년 임금협상 잠정합의까지",
       "media": "연합뉴스",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -75436,9 +75424,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -75514,7 +75502,7 @@
       }
     },
     {
-      "id": "news_a7c6daafc3cfa26d",
+      "id": "news_27b9b94a434af3f9",
       "title": "현대차 노사, 111일 만에 임금교섭 잠정합의",
       "media": "페로타임즈",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -75594,9 +75582,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -75672,7 +75660,7 @@
       }
     },
     {
-      "id": "news_40c3b9db372c1686",
+      "id": "news_438c83a5b52b53fe",
       "title": "현대차 노사, 성과금 400%·기본급 10만원 인상 ‘잠정합의’",
       "media": "매일노동뉴스",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -75758,9 +75746,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -75836,7 +75824,7 @@
       }
     },
     {
-      "id": "news_33472f754da83bf9",
+      "id": "news_97e0dd1c7f8050c9",
       "title": "현대차 노사, 올해 임금협상 잠정합의...성과금 400%+1,270만 원",
       "media": "YTN",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -75916,9 +75904,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -76159,7 +76147,7 @@
       }
     },
     {
-      "id": "news_df87551d1ea1df36",
+      "id": "news_5c11f5b0baa2a48c",
       "title": "‘성과금 400%+1270만원’에 월 기본급 10만원 인상···현대차 노사, 111일 줄다리기 끝 잠정합의",
       "media": "경향신문",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -76245,9 +76233,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -76323,7 +76311,7 @@
       }
     },
     {
-      "id": "news_eb85ec621cdb975c",
+      "id": "news_1b0de4fc089571c1",
       "title": "현대차 노사, 올해 임금협상 잠정합의...기본급 10만원 인상",
       "media": "연합뉴스TV",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -76409,9 +76397,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -76652,7 +76640,7 @@
       }
     },
     {
-      "id": "news_44bdb9f99a227763",
+      "id": "news_b613eceb0fd79156",
       "title": "현대차 노사, 임단협 잠정 합의...성과금 400%+1270만원",
       "media": "뉴스토마토",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -76732,9 +76720,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -76968,7 +76956,7 @@
       }
     },
     {
-      "id": "news_d308d6e3947fccf6",
+      "id": "news_43ea921af5c687e0",
       "title": "기아 노사, 파업 하루 전 '잠정 합의'...6년 연속 무분규 타결",
       "media": "연합뉴스",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -77048,9 +77036,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -77206,9 +77194,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -77460,7 +77448,7 @@
       }
     },
     {
-      "id": "news_6b2ac0ac6a4201f3",
+      "id": "news_0ee9211b4bb5ec38",
       "title": "성과급 400%+1270만원·기본급 10%...현대·기아차 노사, 임·단협 잠정합의",
       "media": "경향신문",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -77551,9 +77539,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -77629,7 +77617,7 @@
       }
     },
     {
-      "id": "news_f46baedf4da50fe2",
+      "id": "news_5786872157b72dda",
       "title": "기아, 임단협 잠정합의...기본급 10만원·성과금 400%",
       "media": "마켓인",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -77715,9 +77703,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -77793,7 +77781,7 @@
       }
     },
     {
-      "id": "news_27fabfff2d73b7f9",
+      "id": "news_e9792d8481af5030",
       "title": "기아 노사, 파업 하루 앞두고 임단협 잠정합의...'6년 연속 무분규' 달성",
       "media": "전자신문",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -77873,9 +77861,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -77952,7 +77940,7 @@
       }
     },
     {
-      "id": "news_c15173c1baaf7cf3",
+      "id": "news_6d18bd45367f0314",
       "title": "기아 노사, 6년 연속 무분규 임단협 잠정합의...파업 피했다",
       "media": "서울경제TV",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -78032,9 +78020,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -78427,7 +78415,7 @@
       }
     },
     {
-      "id": "news_3c2d64d63b92fc1a",
+      "id": "news_ddf1c27a83ffe671",
       "title": "기아 노사, 파업 하루 앞두고 잠정 합의...6년 연속 무분규 타결",
       "media": "연합뉴스TV",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -78507,9 +78495,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -78586,7 +78574,7 @@
       }
     },
     {
-      "id": "news_acd8055d5c671359",
+      "id": "news_e2cd3ce583e8537f",
       "title": "기아도 임·단협 잠정합의...기본급 10만원에 성과금 400%+1270만원",
       "media": "경향신문",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -78672,9 +78660,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -78963,7 +78951,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -79003,9 +78991,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -79658,7 +79646,7 @@
       }
     },
     {
-      "id": "news_11f36e8a68b6f5c8",
+      "id": "news_105c70df2496a06b",
       "title": "SK하이닉스 노사 잠정합의... 성과급 80%까지 현금지급",
       "media": "경인일보",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -79744,9 +79732,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -79849,7 +79837,7 @@
       }
     },
     {
-      "id": "news_7fe36987d9cceadd",
+      "id": "news_5df8cefc6783106c",
       "title": "현대차 임금협상 잠정합의...조합원 1인 보상 평균 3480만원",
       "media": "글로벌이코노믹",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -79929,9 +79917,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -80007,7 +79995,7 @@
       }
     },
     {
-      "id": "news_7d47653d72913b5f",
+      "id": "news_25945ac9fe94d9c0",
       "title": "맏형 현대차 임협 잠정합의...그룹 전체 노사협상도 풀리나",
       "media": "아주경제",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -80087,9 +80075,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -81635,7 +81623,7 @@
       }
     },
     {
-      "id": "news_1bbe05b2ab52a586",
+      "id": "news_d61285a3b1e3adf7",
       "title": "SK하이닉스 임단협 잠정합의안, 조합원 투표서 25표 차로 부결",
       "media": "매일일보",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -81689,7 +81677,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -81721,9 +81709,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -82018,7 +82006,7 @@
       }
     },
     {
-      "id": "news_3e1d327fd12eb32f",
+      "id": "news_51bb58bde90243da",
       "title": "현대차 노사 잠정 합의···“단협 수준 요구안 관철”",
       "media": "참여와혁신",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -82098,9 +82086,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -82176,7 +82164,7 @@
       }
     },
     {
-      "id": "news_a0c888fbbf41fb83",
+      "id": "news_a9155524b19c7e1a",
       "title": "'성과금400%+1270만원' 현대차 노사, 올해 임협 잠정합의...\"하반기 신차 생산 총력\"",
       "media": "녹색경제신문",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -82256,9 +82244,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -82334,7 +82322,7 @@
       }
     },
     {
-      "id": "news_625d9d7d83e99eb1",
+      "id": "news_999c42e93ba066c4",
       "title": "현대차 임협 '잠정합의'...노조, 정년 연장·불법 손배 해지 조건에 합의",
       "media": "파이낸셜포스트",
       "publishedAt": "2026-08-25T07:00:00.000Z",
@@ -82420,9 +82408,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1053,
-          "ageDays": 97.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -83361,7 +83349,7 @@
       }
     },
     {
-      "id": "official_a0f3caecd5b0cb49",
+      "id": "news_3a4f0473144bbda6",
       "title": "한국지엠 노조 :: 전국금속노동조합 - 한국지엠지부 span.num { font-size: .6em; width: 1em; border-radius: 3em; padding: .1em .2em; line-height: 1.25em; border: 1px solid #333; display: inline-block; text-align: center; } .bu_info3_content p {margin: 10px 0 0} .bu_info3_content p.title {margin-top: 15px;font-weight:600} .bu_info3_content p span {display:block; padding: 5px 0 5px 10;} .bu_info3_content p .step-1 {padding-top: 0; padding-bottom: 0;} .bu_info3_content p .step-2 {padding: 0 0 0 20px} .bu_info3_content p .step-3 {padding: 0 0 0 30px} .bu_info4_content p {margin: 10px 0 0} .bu_info4_content p.title {margin-top: 15px;font-weight:600} .bu_info4_content p span {display:block; padding: 5px 0 5px 10;} .bu_info4_content p .step-1 {padding-top: 0; padding-bottom: 0;} .bu_info4_content p .step-2 {padding: 0 0 0 20px} .bu_info4_content p .step-3 {padding: 0 0 0 30px} i.num { font-style: normal; font-size: .2em; border-radius: 3em; padding: 0.1em 0.2em; border: 1px solid #333; display: inline-block; text-align: center; } /* .consection .cimagetg {position: relative;display: inline-block;} .consection .cimagetg img {max-width:100% !important;} #writeContents .cimagetg .enlargebtn.plus {position:absolute;bottom:0;right:0;width: 23px; height: 22px; background-position: -25px -73px;} #writeContents .cimagetg .enlargebtn.minus {position:absolute;bottom:0;right:0;width: 23px; height: 22px; background-position: -0px -73px;} */ img { max-width:100% !important; width: expression(this.width > 600 ? 600: true); height: auto !important;} 교섭자료 2026.08.25 2026년 임단협 조인식",
       "media": "전국금속노동조합 한국지엠지부",
       "publishedAt": "2026-08-25T06:28:59.000Z",
@@ -83383,7 +83371,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S7",
         "statusName": "signed_effective",
-        "statusLabel": "최종 체결·발효",
+        "statusLabel": "단체협약 체결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -83439,9 +83427,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.1052,
-          "ageDays": 97.5,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -84305,7 +84293,7 @@
       }
     },
     {
-      "id": "news_f7b8104e033e8632",
+      "id": "news_9b8838055f1af2a6",
       "title": "현대차 노사, 올해 임협 잠정합의...기본급 10만원 인상",
       "media": "중앙일보",
       "publishedAt": "2026-08-24T07:00:00.000Z",
@@ -84391,9 +84379,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.1029,
-          "ageDays": 98.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -87643,7 +87631,7 @@
       }
     },
     {
-      "id": "news_52e4f17b77973a06",
+      "id": "news_63ee7e8a8fb84942",
       "title": "금호타이어 노사, 임단협 잠정 합의",
       "media": "KBS 뉴스",
       "publishedAt": "2026-08-21T07:00:00.000Z",
@@ -87723,9 +87711,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.096,
-          "ageDays": 101.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -87801,7 +87789,7 @@
       }
     },
     {
-      "id": "news_93bbfd96a56cf507",
+      "id": "news_2b0b71cc465a8d0b",
       "title": "금호타이어, 파업 위기 넘겼다...임단협 잠정 합의",
       "media": "KBC광주방송",
       "publishedAt": "2026-08-21T07:00:00.000Z",
@@ -87881,9 +87869,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.096,
-          "ageDays": 101.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -87959,7 +87947,7 @@
       }
     },
     {
-      "id": "news_ed7702004112961f",
+      "id": "news_0c26f05e9abf053d",
       "title": "금호타이어 노사, 총파업 문턱서 임단협 잠정합의...기본급 3%↑·격려금 850만원",
       "media": "아시아경제",
       "publishedAt": "2026-08-21T07:00:00.000Z",
@@ -88050,9 +88038,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.096,
-          "ageDays": 101.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -88293,7 +88281,7 @@
       }
     },
     {
-      "id": "news_fd1b61cac294f5be",
+      "id": "news_fc4d29cc89f781e1",
       "title": "금호타이어 노사, 임단협 잠정 합의...기본급 3% 인상",
       "media": "연합뉴스",
       "publishedAt": "2026-08-21T07:00:00.000Z",
@@ -88379,9 +88367,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.096,
-          "ageDays": 101.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -88457,7 +88445,7 @@
       }
     },
     {
-      "id": "news_42fb6f540ac4b776",
+      "id": "news_a0e9fa6457d54222",
       "title": "금호타이어 노사, 올해 임단협 '잠정합의'",
       "media": "서울경제TV",
       "publishedAt": "2026-08-21T07:00:00.000Z",
@@ -88537,9 +88525,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.096,
-          "ageDays": 101.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -88615,7 +88603,7 @@
       }
     },
     {
-      "id": "news_110d5687bc8bbd9b",
+      "id": "news_255e224d34ef5a28",
       "title": "금호타이어 노사, 임단협 '잠정 합의'...23~24일 조합원 찬반투표",
       "media": "프레시안",
       "publishedAt": "2026-08-21T07:00:00.000Z",
@@ -88669,7 +88657,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -88709,9 +88697,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.096,
-          "ageDays": 101.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -89262,7 +89250,7 @@
       }
     },
     {
-      "id": "news_68e3ea580d2ecfc2",
+      "id": "news_bda061d0e378e007",
       "title": "SK하이닉스 노사 임금협상 잠정합의..\"성과급 60% 자사주로\"",
       "media": "MBC 뉴스",
       "publishedAt": "2026-08-20T07:00:00.000Z",
@@ -89348,9 +89336,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.0938,
-          "ageDays": 102.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -89453,7 +89441,7 @@
       }
     },
     {
-      "id": "news_05766c4626c9cb7b",
+      "id": "news_63b36e105dc67f99",
       "title": "SK하이닉스 노사 임단협 잠정합의...성과급 60% 자사주로 지급",
       "media": "연합뉴스",
       "publishedAt": "2026-08-20T07:00:00.000Z",
@@ -89539,9 +89527,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0.0938,
-          "ageDays": 102.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -89644,7 +89632,7 @@
       }
     },
     {
-      "id": "news_14a2cec8fcfd428b",
+      "id": "news_e3c5807f75461290",
       "title": "SK하이닉스 노사, '임금 6.3% 인상·성과급 60% 주식 지급' 잠정 합의",
       "media": "지디넷코리아",
       "publishedAt": "2026-08-20T07:00:00.000Z",
@@ -89730,9 +89718,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0938,
-          "ageDays": 102.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -89835,7 +89823,7 @@
       }
     },
     {
-      "id": "news_def0c4ddb675f0f5",
+      "id": "news_0abd6a95b375cd5f",
       "title": "SK하이닉스, 성과급 60% 주식 지급 잠정 합의...통합 노조 의식",
       "media": "디일렉",
       "publishedAt": "2026-08-20T07:00:00.000Z",
@@ -89921,9 +89909,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0938,
-          "ageDays": 102.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -90026,7 +90014,7 @@
       }
     },
     {
-      "id": "news_dd641b599a68d8cd",
+      "id": "news_6b5124a055abe5a8",
       "title": "1인당 7.7억원꼴...SK하이닉스 노사, ‘영업이익 10% 성과급’ 잠정 합의",
       "media": "한겨레",
       "publishedAt": "2026-08-20T07:00:00.000Z",
@@ -90112,9 +90100,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0938,
-          "ageDays": 102.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -90217,7 +90205,7 @@
       }
     },
     {
-      "id": "news_b8764768ed9bafbe",
+      "id": "news_ed8128dd3361eaa8",
       "title": "“성과급 60% 자사주로 지급”...SK하이닉스 노사, 임단협 잠정합의",
       "media": "매일경제",
       "publishedAt": "2026-08-20T07:00:00.000Z",
@@ -90303,9 +90291,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0938,
-          "ageDays": 102.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -90408,7 +90396,7 @@
       }
     },
     {
-      "id": "news_3fc59b7114b403c1",
+      "id": "news_ac6c576af828e719",
       "title": "SK하이닉스 노사 임단협 잠정합의...성과급 '현금 40%·자사주 60%'",
       "media": "경북도민일보",
       "publishedAt": "2026-08-20T07:00:00.000Z",
@@ -90494,9 +90482,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0938,
-          "ageDays": 102.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -90599,7 +90587,7 @@
       }
     },
     {
-      "id": "news_231517d36fdff502",
+      "id": "news_59c4ea7fea270d50",
       "title": "SK하이닉스·신한투자증권, 노사 임단협 잠정합의·‘신한 Premier 시니어 라이프 밸런스 세미나’ 성료",
       "media": "여성소비자신문",
       "publishedAt": "2026-08-20T07:00:00.000Z",
@@ -90679,9 +90667,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0938,
-          "ageDays": 102.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -94392,7 +94380,7 @@
       }
     },
     {
-      "id": "news_096a12bb71b3d633",
+      "id": "news_fd978baa93481c29",
       "title": "삼성바이오 노사, 임단협 돌파구 찾나...‘사후조정’ 합의",
       "media": "팜이데일리",
       "publishedAt": "2026-08-14T07:00:00.000Z",
@@ -94407,7 +94395,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S7",
         "statusName": "signed_effective",
-        "statusLabel": "최종 체결·발효",
+        "statusLabel": "단체협약 체결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -94463,9 +94451,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0817,
-          "ageDays": 108.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -96605,7 +96593,7 @@
       }
     },
     {
-      "id": "news_0950911ebb5201be",
+      "id": "news_be4bb6487f4dd651",
       "title": "금호타이어 노조, 쟁의행위 찬반 투표 92.8% 가결",
       "media": "연합뉴스",
       "publishedAt": "2026-08-11T07:00:00.000Z",
@@ -96618,13 +96606,13 @@
         },
         "eventType": "unclassified",
         "transitionHint": "manual_review",
-        "statusCode": "S6",
-        "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusCode": "U",
+        "statusName": "unverified",
+        "statusLabel": "올해 현황 미확인",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
-        "statusBasis": "explicit_status_signal",
+        "statusBasis": "stage_mapping",
         "stageEvidence": {
           "companyId": "kumho-tire",
           "text": "금호타이어 노조, 쟁의행위 찬반 투표 92.8% 가결",
@@ -96676,9 +96664,9 @@
         "confidence": 0.49,
         "needsReview": true,
         "freshness": {
-          "score": 0.0762,
-          "ageDays": 111.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -99753,7 +99741,7 @@
       }
     },
     {
-      "id": "news_7d98130d48f7c49c",
+      "id": "news_f7e78b397817619b",
       "title": "현대제철 임단협 마무리...노조, 잠정합의안 가결",
       "media": "연합뉴스",
       "publishedAt": "2026-08-05T07:00:00.000Z",
@@ -99768,14 +99756,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "hyundai-steel",
-          "text": "노조, 잠정합의안 가결",
+          "text": " 잠정합의안 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -99798,7 +99786,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -99830,9 +99818,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.0663,
-          "ageDays": 117.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -100058,7 +100046,7 @@
       }
     },
     {
-      "id": "news_64fe722caea3c435",
+      "id": "news_448b45aacc2336ca",
       "title": "현대제철, 임단협 마무리..노조 잠정합의안 가결 - 머니투데이",
       "media": "머니투데이",
       "publishedAt": "2026-08-05T07:00:00.000Z",
@@ -100073,7 +100061,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -100103,7 +100091,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -100135,9 +100123,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.0663,
-          "ageDays": 117.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -100213,7 +100201,7 @@
       }
     },
     {
-      "id": "news_1aaf2472fc5eadd1",
+      "id": "news_5b437aef3104a1ee",
       "title": "현대제철 임단협 타결...잠정합의안 56.6% 찬성",
       "media": "매일일보",
       "publishedAt": "2026-08-05T07:00:00.000Z",
@@ -100284,9 +100272,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0663,
-          "ageDays": 117.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -100517,7 +100505,7 @@
       }
     },
     {
-      "id": "news_f31018087e288b9f",
+      "id": "news_54219207b5d64417",
       "title": "파업 사태 넘은 카카오, 임금협상 잠정합의...찬반투표 돌입",
       "media": "진일보 | 전남일보",
       "publishedAt": "2026-08-05T07:00:00.000Z",
@@ -100539,13 +100527,13 @@
         },
         "eventType": "stage_update",
         "transitionHint": "evaluate_by_date",
-        "statusCode": "S6",
-        "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusCode": "S5",
+        "statusName": "tentative",
+        "statusLabel": "잠정합의",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
-        "statusBasis": "ratification_occurred",
+        "statusBasis": "vote_without_approval",
         "stageEvidence": {
           "companyId": "kakao",
           "text": "파업 사태 넘은 카카오, 임금협상 잠정합의...찬반투표 돌입",
@@ -100571,7 +100559,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_IN_PROGRESS",
-            "label": "인준 투표 중",
+            "label": "합의안 투표 결과 미확인",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -100611,9 +100599,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0663,
-          "ageDays": 117.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -100689,7 +100677,7 @@
       }
     },
     {
-      "id": "news_1850b4c814ed5c82",
+      "id": "news_069a1fe86d898200",
       "title": "카카오 노조, “임금협상 잠정합의안 찬반투표 진행 중”",
       "media": "KBS 뉴스",
       "publishedAt": "2026-08-05T07:00:00.000Z",
@@ -100711,13 +100699,13 @@
         },
         "eventType": "stage_update",
         "transitionHint": "evaluate_by_date",
-        "statusCode": "S6",
-        "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusCode": "S5",
+        "statusName": "tentative",
+        "statusLabel": "잠정합의",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
-        "statusBasis": "ratification_occurred",
+        "statusBasis": "vote_without_approval",
         "stageEvidence": {
           "companyId": "kakao",
           "text": "카카오 노조, “임금협상 잠정합의안 찬반투표 진행 중”",
@@ -100743,7 +100731,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_IN_PROGRESS",
-            "label": "인준 투표 중",
+            "label": "합의안 투표 결과 미확인",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -100783,9 +100771,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0663,
-          "ageDays": 117.4,
-          "band": "aging"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -101506,7 +101494,7 @@
       }
     },
     {
-      "id": "news_74abbf794475d236",
+      "id": "news_7bb8b5064fd2c5e8",
       "title": "현대제철, 임단협 잠정합의...기본급 8만원 인상·성과급 300%",
       "media": "철강금속신문",
       "publishedAt": "2026-07-31T07:00:00.000Z",
@@ -101588,9 +101576,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0591,
-          "ageDays": 122.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -101914,9 +101902,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0591,
-          "ageDays": 122.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -101992,7 +101980,7 @@
       }
     },
     {
-      "id": "news_f48799dc6fb482af",
+      "id": "news_bdd1d4d2b87717ce",
       "title": "현대제철 노사, 임단협 잠정 합의... 성과급 300%·현금 500만원",
       "media": "Chosunbiz",
       "publishedAt": "2026-07-31T07:00:00.000Z",
@@ -102069,9 +102057,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0591,
-          "ageDays": 122.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -102147,7 +102135,7 @@
       }
     },
     {
-      "id": "news_ff848dc5a4b61ac0",
+      "id": "news_ea34125a91f75f6c",
       "title": "현대제철 노사, 2026년 임단협 잠정합의 ... 기본급 8만원 인상",
       "media": "뉴데일리 경제",
       "publishedAt": "2026-07-31T07:00:00.000Z",
@@ -102224,9 +102212,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0591,
-          "ageDays": 122.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -102302,7 +102290,7 @@
       }
     },
     {
-      "id": "news_3f15fd96fe1d2a69",
+      "id": "news_59a6769945983fbc",
       "title": "현대제철 노사, 임단협 잠정 합의...성과급 300%·현금 500만 원 지급",
       "media": "연합뉴스TV",
       "publishedAt": "2026-07-31T07:00:00.000Z",
@@ -102379,9 +102367,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0591,
-          "ageDays": 122.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -102457,7 +102445,7 @@
       }
     },
     {
-      "id": "news_479f92092174385d",
+      "id": "news_c3388688ae6bd47b",
       "title": "현대제철 노사, 3개월 줄다리기 끝 잠정합의...기본급 8만원 인상·성과급 300% 지급",
       "media": "위키리크스한국",
       "publishedAt": "2026-07-31T07:00:00.000Z",
@@ -102539,9 +102527,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0591,
-          "ageDays": 122.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -102617,7 +102605,7 @@
       }
     },
     {
-      "id": "news_e893535a3ef79a92",
+      "id": "news_f0b5a53539c74ff3",
       "title": "현대제철 노사, 임단협 잠정합의...성과급 300%+500만원",
       "media": "디지털데일리",
       "publishedAt": "2026-07-31T07:00:00.000Z",
@@ -102694,9 +102682,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0591,
-          "ageDays": 122.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -102772,7 +102760,7 @@
       }
     },
     {
-      "id": "news_fb5e580b99cdbc46",
+      "id": "news_936066751a60755a",
       "title": "현대제철 노사, 임단협 잠정 합의...“성과급 300%”",
       "media": "서울경제",
       "publishedAt": "2026-07-31T07:00:00.000Z",
@@ -102849,9 +102837,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0591,
-          "ageDays": 122.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -103910,7 +103898,7 @@
       }
     },
     {
-      "id": "news_54a2e2abf5e82f0d",
+      "id": "news_ab23010a97b69ef5",
       "title": "카카오 노사, 임금협상 잠정 합의...세부안 비공개",
       "media": "디일렉",
       "publishedAt": "2026-07-30T07:00:00.000Z",
@@ -103981,9 +103969,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0577,
-          "ageDays": 123.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -104059,7 +104047,7 @@
       }
     },
     {
-      "id": "news_5e33095a6aacdabc",
+      "id": "news_15a54625406313d5",
       "title": "카카오 노사, 임금협상 잠정 합의...내주 조합원 설명회 후 찬반투표",
       "media": "연합뉴스TV",
       "publishedAt": "2026-07-30T07:00:00.000Z",
@@ -104104,7 +104092,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -104144,9 +104132,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0577,
-          "ageDays": 123.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -104222,7 +104210,7 @@
       }
     },
     {
-      "id": "news_83d4761f5629c2a1",
+      "id": "news_7c2f715ea58e548e",
       "title": "카카오 노사, 임금협상 잠정 합의···60일 갈등 봉합하나",
       "media": "서울파이낸스",
       "publishedAt": "2026-07-30T07:00:00.000Z",
@@ -104293,9 +104281,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0577,
-          "ageDays": 123.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -104371,7 +104359,7 @@
       }
     },
     {
-      "id": "news_eedcfeceb31631d0",
+      "id": "news_8c24555613646210",
       "title": "카카오 노사, 임금협상 잠정 합의...최종 타결 '눈앞'",
       "media": "연합뉴스",
       "publishedAt": "2026-07-30T07:00:00.000Z",
@@ -104446,9 +104434,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0577,
-          "ageDays": 123.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -104526,7 +104514,7 @@
       }
     },
     {
-      "id": "news_758e9c3f70d7e52e",
+      "id": "news_a167f43c02801986",
       "title": "카카오 노사, 갈등 봉합 수순...임금교섭 잠정 합의",
       "media": "지디넷코리아",
       "publishedAt": "2026-07-30T07:00:00.000Z",
@@ -104597,9 +104585,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0577,
-          "ageDays": 123.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -104675,7 +104663,7 @@
       }
     },
     {
-      "id": "news_9d8998766cc1b233",
+      "id": "news_9ba83678cfed2c2d",
       "title": "카카오 노사, 임금협상 잠정 합의...파업 사태 마무리되나",
       "media": "산경투데이",
       "publishedAt": "2026-07-30T07:00:00.000Z",
@@ -104746,9 +104734,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0577,
-          "ageDays": 123.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -104980,7 +104968,7 @@
       }
     },
     {
-      "id": "news_1f040e0440cf28ee",
+      "id": "news_da0aa1e628724ec5",
       "title": "카카오 노사, 임금협상 잠정 합의...조합원 투표 남아 - 머니투데이",
       "media": "머니투데이",
       "publishedAt": "2026-07-29T07:00:00.000Z",
@@ -105025,7 +105013,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -105057,9 +105045,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0564,
-          "ageDays": 124.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -105135,7 +105123,7 @@
       }
     },
     {
-      "id": "news_3db073183ae8a915",
+      "id": "news_493350e5bcaa971f",
       "title": "카카오 노사, 임금교섭 잠정 합의...갈등 봉합 수순",
       "media": "서울경제TV",
       "publishedAt": "2026-07-29T07:00:00.000Z",
@@ -105206,9 +105194,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0564,
-          "ageDays": 124.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -105284,7 +105272,7 @@
       }
     },
     {
-      "id": "news_2346319830d20b94",
+      "id": "news_5bad7d6f4e2cf123",
       "title": "두 차례 파업 끝 봉합 수순...카카오 노사, 임금협상 잠정합의",
       "media": "디지털데일리",
       "publishedAt": "2026-07-29T07:00:00.000Z",
@@ -105355,9 +105343,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0564,
-          "ageDays": 124.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -105583,7 +105571,7 @@
       }
     },
     {
-      "id": "news_b331493a17de9985",
+      "id": "news_11a7b4567702f850",
       "title": "‘부분파업’ 벌였던 한국GM 노조, 올해 임단협 가결...56.5% 찬성",
       "media": "조선일보",
       "publishedAt": "2026-07-28T07:00:00.000Z",
@@ -105598,14 +105586,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "gm-korea",
-          "text": "‘부분파업’ 벌였던 한국GM 노조, 올해 임단협 가결",
+          "text": " 올해 임단협 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -105628,7 +105616,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -105660,9 +105648,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.0551,
-          "ageDays": 125.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -106213,7 +106201,7 @@
       }
     },
     {
-      "id": "news_79de8f39a12616bf",
+      "id": "news_610ea2d78bc59575",
       "title": "기아 노조 파업 현실화되나?...쟁의 행위 찬반투표 최종 가결",
       "media": "조세금융신문",
       "publishedAt": "2026-07-24T07:00:00.000Z",
@@ -106226,13 +106214,13 @@
         },
         "eventType": "stage_update",
         "transitionHint": "evaluate_by_date",
-        "statusCode": "S6",
-        "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusCode": "U",
+        "statusName": "unverified",
+        "statusLabel": "올해 현황 미확인",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
-        "statusBasis": "explicit_status_signal",
+        "statusBasis": "stage_mapping",
         "stageEvidence": {
           "companyId": "kia",
           "text": "기아 노조 파업 현실화되나?...쟁의 행위 찬반투표 최종 가결",
@@ -106292,9 +106280,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0503,
-          "ageDays": 129.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -106370,7 +106358,7 @@
       }
     },
     {
-      "id": "news_bc6596bff1b93503",
+      "id": "news_2e6d651881586c22",
       "title": "한국지엠 노사 잠정합의 “후속 차종 내년 3분기까지 확정”",
       "media": "매일노동뉴스",
       "publishedAt": "2026-07-24T07:00:00.000Z",
@@ -106441,9 +106429,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0503,
-          "ageDays": 129.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -106833,7 +106821,7 @@
       }
     },
     {
-      "id": "news_db5b058901ff49cf",
+      "id": "news_2a075e184f18f933",
       "title": "한국GM 노사, 임단협 잠정합의...성과급 1,500만원",
       "media": "연합뉴스TV",
       "publishedAt": "2026-07-23T07:00:00.000Z",
@@ -106910,9 +106898,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0491,
-          "ageDays": 130.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -106988,7 +106976,7 @@
       }
     },
     {
-      "id": "news_a298aa5a72a8aba1",
+      "id": "news_674d29a9ee82571f",
       "title": "한국GM 노사, 임단협 잠정 합의...내년 3분기까지 신규 차종 배정",
       "media": "뉴스토마토",
       "publishedAt": "2026-07-23T07:00:00.000Z",
@@ -107059,9 +107047,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0491,
-          "ageDays": 130.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -108146,7 +108134,7 @@
       }
     },
     {
-      "id": "news_1f41a4b13ed9a69f",
+      "id": "news_7e4354fba4d4b381",
       "title": "한국GM, 임단협 잠정합의...기본급 9만2천원 인상·성과급 1500만원",
       "media": "지디넷코리아",
       "publishedAt": "2026-07-22T07:00:00.000Z",
@@ -108228,9 +108216,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.048,
-          "ageDays": 131.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -108306,7 +108294,7 @@
       }
     },
     {
-      "id": "news_633802111114654e",
+      "id": "news_aa44183e23083fcc",
       "title": "한국GM 노사, 임단협 잠정합의...성과급 1천500만원",
       "media": "연합뉴스",
       "publishedAt": "2026-07-22T07:00:00.000Z",
@@ -108383,9 +108371,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.048,
-          "ageDays": 131.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -108461,7 +108449,7 @@
       }
     },
     {
-      "id": "news_dfa363491c09cfcd",
+      "id": "news_860394bf8ee5e7b2",
       "title": "한국GM 노사 임단협 잠정 합의안 마련...성과급 1천500만원 지급",
       "media": "경기일보",
       "publishedAt": "2026-07-22T07:00:00.000Z",
@@ -108538,9 +108526,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.048,
-          "ageDays": 131.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -108616,7 +108604,7 @@
       }
     },
     {
-      "id": "news_b608b1b95144ae3a",
+      "id": "news_398e5b169dd8c2b9",
       "title": "한국지엠 노사, 車업계 첫 임단협 잠정합의안 도출...오랜 갈등 넘어 성장 협력 선택",
       "media": "전기신문",
       "publishedAt": "2026-07-22T07:00:00.000Z",
@@ -108687,9 +108675,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.048,
-          "ageDays": 131.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -122442,7 +122430,7 @@
       }
     },
     {
-      "id": "news_e78c5d9b8b2caf4f",
+      "id": "news_9f0e8d9c04315fc4",
       "title": "삼성전자 노조, 오늘부터 잠정 합의 찬반 투표···DX 직원들 ‘부결 운동’까지",
       "media": "경향신문",
       "publishedAt": "2026-05-22T07:00:00.000Z",
@@ -122487,7 +122475,7 @@
           },
           "agreement": {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 투표 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "eventStateCode": "PLANNED"
           },
@@ -122519,9 +122507,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0117,
-          "ageDays": 192.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -123400,7 +123388,7 @@
       }
     },
     {
-      "id": "news_bb021e32bebd3693",
+      "id": "news_e354bc46a1cee2ab",
       "title": "속보 삼성전자 노조, '잠정 합의안' 세부 내용 공개",
       "media": "YTN",
       "publishedAt": "2026-05-21T07:00:00.000Z",
@@ -123471,9 +123459,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0115,
-          "ageDays": 193.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -123720,7 +123708,7 @@
       }
     },
     {
-      "id": "news_c7e7203446458581",
+      "id": "news_22768a13a0fd5a98",
       "title": "삼성전자 노사, 파국은 면했다... 총파업 90분前 잠정 합의",
       "media": "조선일보",
       "publishedAt": "2026-05-21T07:00:00.000Z",
@@ -123791,9 +123779,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0115,
-          "ageDays": 193.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -125000,7 +124988,7 @@
       }
     },
     {
-      "id": "news_da9ecddab6fdde34",
+      "id": "news_b27953be23e59bbe",
       "title": "삼성전자 성과급 잠정 합의···계열사 노사 갈등에도 영향",
       "media": "서울파이낸스",
       "publishedAt": "2026-05-21T07:00:00.000Z",
@@ -125077,9 +125065,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0115,
-          "ageDays": 193.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -126078,7 +126066,7 @@
       }
     },
     {
-      "id": "news_0d34425cf33197f4",
+      "id": "news_8f95233a93a19176",
       "title": "삼성전자 노사 잠정합의...특별성과급 10.5%·세후 전액 자사주 지급",
       "media": "한국경제",
       "publishedAt": "2026-05-20T07:00:00.000Z",
@@ -126155,9 +126143,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0112,
-          "ageDays": 194.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -126382,7 +126370,7 @@
       }
     },
     {
-      "id": "news_3133d022304541be",
+      "id": "news_320651bbfe379433",
       "title": "삼성전자 노사 임금협상 잠정 합의...총파업 직전 극적 타결",
       "media": "녹색경제신문",
       "publishedAt": "2026-05-20T07:00:00.000Z",
@@ -126453,9 +126441,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0112,
-          "ageDays": 194.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -126696,7 +126684,7 @@
       }
     },
     {
-      "id": "news_59023fc06854f793",
+      "id": "news_1d62ebe61fb4cea2",
       "title": "현대모비스 램프 갈등 노사 잠정합의... 고용 100% 승계·3자 서명 조건 담았다",
       "media": "S저널",
       "publishedAt": "2026-05-20T07:00:00.000Z",
@@ -126767,9 +126755,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0112,
-          "ageDays": 194.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -130801,7 +130789,7 @@
       }
     },
     {
-      "id": "news_85a25b2b8cc7ba0e",
+      "id": "news_f984cbf11ad1a0bc",
       "title": "쿠팡CLS-쿠팡노조, 그룹사 첫 임단협 체결",
       "media": "매일노동뉴스",
       "publishedAt": "2026-04-10T07:00:00.000Z",
@@ -130816,7 +130804,7 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S7",
         "statusName": "signed_effective",
-        "statusLabel": "최종 체결·발효",
+        "statusLabel": "단체협약 체결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
@@ -130872,9 +130860,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0044,
-          "ageDays": 234.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -138311,7 +138299,7 @@
       }
     },
     {
-      "id": "news_0ea66911c9ded3d9",
+      "id": "news_c4865741150b06f1",
       "title": "KB국민은행 노사, ‘주 4.9일제’ 잠정합의...금요일 17시 PC오프 도입",
       "media": "PRESS9",
       "publishedAt": "2026-01-19T08:00:00.000Z",
@@ -138382,9 +138370,9 @@
         "confidence": 0.8,
         "needsReview": true,
         "freshness": {
-          "score": 0.0007,
-          "ageDays": 315.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -139879,16 +139867,16 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노조는 30일 전체 조합원을 대상으로 실시한 임단협 잠정합의안이 찬반투표를 거쳐 가결됐다고 밝혔다",
+          "text": "기아 기아 기아 기아 노조는 30일 전체 조합원을 대상으로 실시한 임단협 잠정합의안이 찬반투표를 거쳐 가결됐다고 밝혔다",
           "topic": "agreement_ratified",
-          "scopeContext": "기아 노조는 30일 전체 조합원을 대상으로 실시한 임단협 잠정합의안이 찬반투표를 거쳐 가결됐다고 밝혔다",
+          "scopeContext": "기아 기아 기아 기아 노조는 30일 전체 조합원을 대상으로 실시한 임단협 잠정합의안이 찬반투표를 거쳐 가결됐다고 밝혔다",
           "basis": "publisher_body_subject_predicate"
         },
         "scopeClassification": "PRIMARY_DIRECT_UNION",
@@ -139910,7 +139898,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -139950,9 +139938,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0.0001,
-          "ageDays": 426.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -140474,9 +140462,9 @@
         "confidence": 0.8,
         "needsReview": false,
         "freshness": {
-          "score": 0,
-          "ageDays": 1166.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -140581,14 +140569,14 @@
         "transitionHint": "evaluate_by_date",
         "statusCode": "S6",
         "statusName": "ratification",
-        "statusLabel": "인준·서명 대기",
+        "statusLabel": "잠정합의안 가결",
         "eventState": "occurred",
         "eventStateCode": "OCCURRED",
         "retainMainState": false,
         "statusBasis": "subject_predicate_evidence",
         "stageEvidence": {
           "companyId": "kia",
-          "text": "기아 노조, 임단협 잠정합의안 가결",
+          "text": " 임단협 잠정합의안 가결",
           "topic": "agreement_ratified",
           "basis": "title_subject_predicate"
         },
@@ -140611,7 +140599,7 @@
           },
           "agreement": {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "eventStateCode": "OCCURRED"
           },
@@ -140643,9 +140631,9 @@
         "confidence": 0.84,
         "needsReview": true,
         "freshness": {
-          "score": 0,
-          "ageDays": 1504.4,
-          "band": "archive"
+          "score": 1,
+          "ageDays": 0,
+          "band": "very_recent"
         },
         "companies": [
           {
@@ -140889,5 +140877,7 @@
         "bargainingYear": 2021
       }
     }
-  ]
+  ],
+  "classificationReviewedAt": "2026-11-30T23:47:36.812Z",
+  "stageDefinitionVersion": 2
 }

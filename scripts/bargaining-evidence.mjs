@@ -2,8 +2,8 @@
 // A delay describes its grammatical topic; it is never a stage on its own.
 const DELAY = /지지부진|더디|지연|난항|장기화|답보|평행선/u;
 const TOPICS = [
-  { topic: 'ratification', stage: 'tentative_agreement', status: 'S6', re: /(?:잠정\s*합의안?\s*)?(?:인준|찬반\s*투표|조합원\s*투표)(?:\s*(?:절차|진행))?/gu },
-  { topic: 'signature', stage: 'tentative_agreement', status: 'S6', re: /(?:협약\s*)?(?:조인식|서명|체결)(?:\s*(?:절차|진행))?/gu },
+  { topic: 'ratification', stage: 'tentative_agreement', status: 'S5', re: /(?:잠정\s*합의안?\s*)?(?:인준|찬반\s*투표|조합원\s*투표)(?:\s*(?:절차|진행))?/gu },
+  { topic: 'signature', stage: 'tentative_agreement', status: 'S5', re: /(?:협약\s*)?(?:조인식|서명|체결)(?:\s*(?:절차|진행))?/gu },
   { topic: 'representation', stage: 'preparation', status: 'S2', re: /교섭\s*창구\s*단일화|교섭\s*대표(?:노조)?\s*(?:선정|확정|결정)/gu },
   { topic: 'demand_preparation', stage: 'preparation', status: 'S1', re: /(?:교섭\s*)?(?:요구안|요구사항|제시안)\s*(?:작성|준비|수렴|마련|확정|제시|제출|전달)/gu },
   { topic: 'bargaining_opening', stage: 'preparation', status: 'S1', re: /(?:본교섭|교섭|협상)\s*(?:개시|시작)|상견례/gu },
@@ -34,15 +34,15 @@ export function delayedTopic(text) {
 // Require a completed predicate attached to the agreement, not a strike vote or forecast.
 export function agreementOutcome(text) {
   if (/지난해|작년|당시|앞서|당초|지난\s*\d+\s*(?:년|월)/u.test(text)) return null;
-  const clauses=text.split(/[…;]|\.{2,}/u);
+  const clauses=text.split(/[…;,]|\.{2,}/u);
   for (const clause of clauses) {
     const agreement=/(?:임단협|임금\s*[·ㆍ및]*\s*단체협약|임금협약|단체협약|단체교섭|잠정\s*합의안|수정\s*(?:잠정\s*)?합의안|재합의안)/u.test(clause);
     if (!agreement) continue;
-    const signing=/(?:조인식.{0,45}(?:개최했|열었|가졌|진행했)|(?:협약|합의안|약정서).{0,35}서명했)/u.test(clause);
-    if (signing && !/예정|계획|전망|조율|하기로/u.test(clause)) return {topic:'agreement_signing',stage:'final_agreement',status:'S7',text:clause};
+    const signing=/(?:조인식.{0,45}(?:개최했|열었|가졌|진행했)|(?:협약|합의서|합의안|약정서).{0,35}(?:서명|날인)(?:했|했다|하였다|을 마쳤|을 완료| 완료))/u.test(clause);
+    if (signing && !/(?:노조만|사측만|회사만|일방|단독).{0,25}(?:서명|날인)/u.test(clause) && !/예정|계획|전망|조율|하기로|못했|않았|거부|불발/u.test(clause)) return {topic:'agreement_signing',stage:'final_agreement',status:'S7',text:clause};
     const vote=/(?:합의안|협약|단체교섭|임단협|수정안|재합의안).{0,65}(?:가결|통과|인준\s*완료)/u.exec(clause);
     if (vote && !/파업|쟁의|노조\s*분리|상급단체|가입|부결/u.test(vote[0]) &&
-        !/(?:가결|통과).{0,10}(?:예정|전망|예상|추진|위한|촉구|필요|목표|가능|기대|여부|될|되면|된다면|하면|못|않|아니|불발|실패)|가결\s*시/u.test(clause)) {
+        !/(?:가결|통과|승인|인준\s*완료).{0,10}(?:예정|전망|예상|추진|위한|촉구|필요|목표|가능|기대|여부|될|되면|된다면|하면|못|않|아니|불발|실패)|가결\s*시/u.test(clause)) {
       return {topic:'agreement_ratified',stage:'tentative_agreement',status:'S6',text:clause};
     }
   }
@@ -197,7 +197,7 @@ export function ratificationEvent(text) {
   const tail = text.slice(vote.index);
   const future = /예정|앞두|남겨|계획|실시하기로|진행하기로/u.test(tail) ||
     /(?:내일|모레|오는\s*\d+일|내달|다음\s*달|이달\s*말)[^.…·,;]*$/u.test(text.slice(0, vote.index));
-  if (!future && /(?:가결|통과|인준\s*완료|투표.{0,12}(?:돌입|시작|진행\s*중|실시했다|마쳤|완료))/u.test(tail)) {
+  if (!future && /(?:가결|통과|인준\s*완료|투표.{0,12}(?:돌입|시작|진행\s*중|실시했다|실시 중|종료|마쳤|완료))/u.test(tail)) {
     return { planned: false, ratified: /가결|통과|인준\s*완료/u.test(tail) };
   }
   return { planned: true, ratified: false };

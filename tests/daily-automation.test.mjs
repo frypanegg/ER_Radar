@@ -837,7 +837,7 @@ test("메일 본문이 감사 로그와 관리자 확인 요청을 사람이 읽
   const report = buildReport({ audit, batch, todayKstDate: "2026-08-11", siteUrl: "https://example.test/", pendingReviews });
   assert.match(report.subject, /2026-08-11 수집 결과 · 반영 1건/);
   assert.match(report.text, /현대제철 주식회사/);
-  assert.match(report.text, /S6 인준·서명 대기 → S7 최종 체결·발효/);
+  assert.match(report.text, /S6 잠정합의안 가결 → S7 단체협약 체결/);
   // 감사 로그에 없는 제목은 후보 목록에서 찾아 붙인다.
   assert.match(report.text, /현대제철 임단협 조인식/);
   assert.match(report.text, /https:\/\/example\.com\/article/);
@@ -1802,15 +1802,15 @@ test("delay is bound to its grammatical topic, not a generic stage keyword", asy
     ["한화오션 노사 교섭창구 단일화가 지지부진", "S2", "representation"],
     ["한화오션 노사 본교섭이 지지부진", "S3", "ongoing_bargaining"],
     ["한화오션 노사 잠정합의안 도출이 지지부진", "S3", "agreement_formation"],
-    ["한화오션 노사 잠정합의안 인준이 지연", "S6", "ratification"],
-    ["한화오션 노사 협약 서명이 지연", "S6", "signature"],
+    ["한화오션 노사 잠정합의안 인준이 지연", "S5", "ratification"],
+    ["한화오션 노사 협약 서명이 지연", "S5", "signature"],
   ];
   for (const [title, expected, topic] of examples) {
     const c = await classifyTitle(title, "hanwha-ocean");
     assert.equal(c.statusCode, expected, title);
     assert.equal(c.stageEvidence.topic, topic, title);
     assert.equal(c.eligibleForStatusAggregation, true, title);
-    assert.equal(c.retainMainState, false, title);
+    assert.equal(c.retainMainState, topic === "signature", title);
   }
   const breakdown = await classifyTitle("한화오션 노사 본교섭 결렬 선언", "hanwha-ocean");
   assert.equal(breakdown.statusCode, "S4");
@@ -1897,7 +1897,7 @@ test('a planned ratification vote does not advance a completed tentative agreeme
     assert.equal(result.parallelStates.agreement.eventState, 'planned', vote);
   }
   for (const vote of ['찬반투표 돌입', '찬반투표 진행 중', '찬반투표 가결', '인준 완료']) {
-    assert.equal((await classifyTitle(`현대차 노사 잠정합의안...${vote}`)).statusCode, 'S6', vote);
+    assert.equal((await classifyTitle(`현대차 노사 잠정합의안...${vote}`)).statusCode, ['찬반투표 가결','인준 완료'].includes(vote) ? 'S6' : 'S5', vote);
   }
   assert.notEqual((await classifyTitle('현대차 노사 잠정합의 예정...7일 찬반투표')).eventState, 'occurred');
 });

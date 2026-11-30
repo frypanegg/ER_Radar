@@ -175,23 +175,23 @@
         "rank": 60,
         "label": "잠정합의",
         "short_label": "잠정합의",
-        "description": "잠정·가합의 또는 부분합의 확인 · 최종 체결 전",
+        "description": "잠정·가합의 또는 노사 합의안 확인. 투표 예정·진행은 별도 표시하고 가결·체결 근거는 추가 확인.",
         "is_terminal": false
       },
       {
         "code": "S6",
         "rank": 70,
-        "label": "인준·서명 대기",
-        "short_label": "인준",
-        "description": "조합원 찬반투표·인준 결과 또는 조인 전 절차 진행 중",
+        "label": "잠정합의안 가결",
+        "short_label": "가결",
+        "description": "해당 교섭단위의 잠정합의안 승인·가결 결과 확인. 투표 예정·진행·종료만으로 진입하지 않음.",
         "is_terminal": false
       },
       {
         "code": "S7",
         "rank": 80,
-        "label": "최종 체결·발효",
+        "label": "단체협약 체결",
         "short_label": "체결",
-        "description": "협약의 서명·조인 또는 효력 발생 확인",
+        "description": "해당 노사의 단체협약 체결 사실 확인. 서면 협약의 쌍방 서명·날인 또는 이를 확인하는 명시적 체결 근거. 조인식 개최와 발효일 도래는 필수 선행조건이 아님.",
         "is_terminal": true
       }
     ],
@@ -233,7 +233,8 @@
       "SIGNED",
       "EFFECTIVE",
       "REPORTED",
-      "IMPLEMENTATION_FOLLOW_UP"
+      "IMPLEMENTATION_FOLLOW_UP",
+      "SIGNING_PENDING"
     ],
     "agreement_lifecycle_state": [
       "ACTIVE",
@@ -598,7 +599,7 @@
     },
     {
       "type": "ratification_proposal_published",
-      "default_stage": "S6",
+      "default_stage": "S5",
       "requires_event_state": "OCCURRED",
       "required_evidence_fields": [
         "comparison_baseline",
@@ -608,7 +609,7 @@
     },
     {
       "type": "ratification_scheduled",
-      "default_stage": "S6",
+      "default_stage": "S5",
       "overlay_updates": {
         "agreement_state": "RATIFICATION_SCHEDULED"
       },
@@ -616,7 +617,7 @@
     },
     {
       "type": "ratification_started",
-      "default_stage": "S6",
+      "default_stage": "S5",
       "overlay_updates": {
         "agreement_state": "RATIFICATION_IN_PROGRESS"
       },

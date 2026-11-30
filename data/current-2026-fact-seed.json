@@ -18,7 +18,7 @@
       "stage": "S7",
       "eventDate": "2026-09-02",
       "title": "현대차 노사, 2026년 임금교섭 조인식 가져",
-      "factSummary": "khan.co.kr 보도 제목 기준 최종 체결·발효 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "khan.co.kr 보도 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국금속노동조합 현대자동차지부",
       "directEmployerId": "hyundai-motor",
       "coveredWorkerRelation": "DIRECT",
@@ -63,14 +63,14 @@
         {
           "date": "2026-08-31",
           "stage": "S6",
-          "label": "인준·서명 대기",
+          "label": "잠정합의안 가결",
           "summary": "매일경제 마켓 보도 제목 기준 확인: [집중취재] 현대차 노조, 임금협상 잠정합의안 찬반투표 돌입...완성차 5개사 임단협 마무리 수순",
           "sourceUrl": "https://stock.mk.co.kr/news/view/1150917"
         },
         {
           "date": "2026-09-02",
           "stage": "S7",
-          "label": "최종 체결·발효",
+          "label": "단체협약 체결",
           "summary": "khan.co.kr 보도 제목 기준 확인: 현대차 노사, 2026년 임금교섭 조인식 가져",
           "sourceUrl": "https://khan.co.kr/article/202609021517001"
         }
@@ -90,7 +90,7 @@
       "stage": "S6",
       "eventDate": "2026-09-16",
       "title": "SK하이닉스 임단협 수정안 가결…성과급 현금 50%·주식 50%(종합)",
-      "factSummary": "연합뉴스 제목 기준 인준·서명 대기 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "연합뉴스 제목 기준 잠정합의안 가결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "SK하이닉스 복수노조(기술사무직·청주노동조합·이천노동조합; 4차 교섭의 개별 참여 노조명은 원문 미제시)",
       "directEmployerId": "sk-hynix",
       "coveredWorkerRelation": "DIRECT",
@@ -142,7 +142,7 @@
         {
           "date": "2026-09-16",
           "stage": "S6",
-          "label": "인준·서명 대기",
+          "label": "잠정합의안 가결",
           "summary": "연합뉴스 보도 제목 기준 확인: SK하이닉스 임단협 수정안 가결…성과급 현금 50%·주식 50%(종합)",
           "sourceUrl": "https://www.yna.co.kr/view/AKR20260916051000003",
           "transitionEvidence": {
@@ -174,7 +174,7 @@
       "stage": "S6",
       "eventDate": "2026-08-30",
       "title": "기본급 10만 원·성과급 ‘300%+400만 원’...기아 노사, 올해 임단협 최종 타결",
-      "factSummary": "광주타임즈 본문 회사별 행위 근거 기준 인준·서명 대기 확인 · 원문 URL 검증 완료",
+      "factSummary": "광주타임즈 본문 회사별 행위 근거 기준 잠정합의안 가결 확인 · 원문 URL 검증 완료",
       "unionName": "전국금속노동조합 기아자동차지부",
       "directEmployerId": "kia",
       "coveredWorkerRelation": "DIRECT",
@@ -233,22 +233,22 @@
         {
           "date": "2026-08-28",
           "stage": "S6",
-          "label": "인준·서명 대기",
+          "label": "잠정합의안 가결",
           "summary": "연합뉴스 보도 제목 기준 확인: 기아 노조, 임단협 잠정합의안 가결...6년 연속 무분규 타결",
           "sourceUrl": "https://yna.co.kr/view/AKR20260828138200061"
         },
         {
           "date": "2026-08-29",
           "stage": "S6",
-          "label": "인준·서명 대기",
+          "label": "잠정합의안 가결",
           "summary": "천지일보 보도 제목 기준 확인: [천지일보 이슈종합] 네팔 홍수·청년 정책 43조·모두의 AI·제주 실종사건 장동혁·조희대 불출석·제주 실종사건 경찰·코로나19 연체채권 채무조정·SK하닉 생산거점·기아노조 임단협 잠정합의안 가결",
           "sourceUrl": "https://newscj.com/news/articleView.html?idxno=3428586"
         },
         {
           "date": "2026-08-30",
           "stage": "S6",
-          "label": "인준·서명 대기",
-          "summary": "광주타임즈 본문의 해당 회사 문맥 기준 인준·서명 대기 확인: 기아 노조는 지난 28일 총원 2만4710명 중 2만2479명이 참여한 조합원 투표 결과 잠정합의안이 가결됐다고 밝혔다",
+          "label": "잠정합의안 가결",
+          "summary": "광주타임즈 본문의 해당 회사 문맥 기준 잠정합의안 가결 확인: 기아 노조는 지난 28일 총원 2만4710명 중 2만2479명이 참여한 조합원 투표 결과 잠정합의안이 가결됐다고 밝혔다",
           "sourceUrl": "https://gjtnews.com/news/articleView.html?idxno=431497",
           "transitionEvidence": {
             "statusBasis": "subject_predicate_evidence",
@@ -282,7 +282,7 @@
       "stage": "S7",
       "eventDate": "2026-09-22",
       "title": "금호타이어 노사, 2026년 임단협 최종 타결",
-      "factSummary": "연합뉴스 본문 회사별 행위 근거 기준 최종 체결·발효 확인 · 원문 URL 검증 완료",
+      "factSummary": "연합뉴스 본문 회사별 행위 근거 기준 단체협약 체결 확인 · 원문 URL 검증 완료",
       "unionName": "전국금속노동조합 광주전남지부 금호타이어지회",
       "directEmploymentEvidence": "원문은 금호타이어와 금속노조 금호타이어지회를 잠정합의안의 교섭 당사자로 적시한다.",
       "sourceUrl": "https://www.yna.co.kr/view/AKR20260922146200054",
@@ -324,8 +324,8 @@
         {
           "date": "2026-09-22",
           "stage": "S7",
-          "label": "최종 체결·발효",
-          "summary": "연합뉴스 본문의 해당 회사 문맥 기준 최종 체결·발효 확인: 노사는 22일 정일택 대표이사를 비롯해 박근서 금속노조 광주전남지부장과 회사 측 대표위원인 황호길 안전생산혁신본부장, 노조 측 정종오 대표지회장 등이 참석한 가운데 임단협 조인식을 가졌다",
+          "label": "단체협약 체결",
+          "summary": "연합뉴스 본문의 해당 회사 문맥 기준 단체협약 체결 확인: 노사는 22일 정일택 대표이사를 비롯해 박근서 금속노조 광주전남지부장과 회사 측 대표위원인 황호길 안전생산혁신본부장, 노조 측 정종오 대표지회장 등이 참석한 가운데 임단협 조인식을 가졌다",
           "sourceUrl": "https://www.yna.co.kr/view/AKR20260922146200054",
           "transitionEvidence": {
             "statusBasis": "subject_predicate_evidence",
@@ -633,10 +633,10 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2026,
       "agreementType": "WAGE",
-      "stage": "S6",
+      "stage": "S5",
       "eventDate": "2026-08-05",
       "title": "파업 사태 넘은 카카오, 임금협상 잠정합의...찬반투표 돌입",
-      "factSummary": "진일보 | 전남일보 제목 기준 인준·서명 대기 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "진일보 | 전남일보 제목 기준 잠정합의·투표 진행 확인 · 원문 URL 검증 완료 · 본문 인용 없음 · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
       "unionName": "전국화학섬유식품산업노동조합 카카오지회",
       "directEmploymentEvidence": "원문은 카카오와 화섬식품노조 카카오지회를 임금협상 당사자로 적시하고, 판교 본사에서 카카오 소속 직원이 참여한 파업을 같은 교섭의 경과로 기술한다.",
       "sourceUrl": "https://jnilbo.com/news/articleView.html?idxno=90000054809",
@@ -670,9 +670,9 @@
         },
         {
           "date": "2026-08-05",
-          "stage": "S6",
-          "label": "인준·서명 대기",
-          "summary": "진일보 | 전남일보 보도 제목 기준 확인: 파업 사태 넘은 카카오, 임금협상 잠정합의...찬반투표 돌입",
+          "stage": "S5",
+          "label": "합의·투표 경과 확인 · 가결 미확인",
+          "summary": "진일보 | 전남일보 제목 기준 잠정합의·투표 진행 확인 · 원문 URL 검증 완료 · 본문 인용 없음 · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
           "sourceUrl": "https://jnilbo.com/news/articleView.html?idxno=90000054809"
         }
       ],
@@ -687,7 +687,16 @@
         "text": "파업 사태 넘은 카카오, 임금협상 잠정합의...찬반투표 돌입",
         "topic": null,
         "basis": "title_signals"
-      }
+      },
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://jnilbo.com/news/articleView.html?idxno=90000054809",
+        "sourceEventDate": "2026-08-05",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "followUpStatus": "노사 합의 보도 확인 · 가결·체결 여부 별도 확인"
     },
     {
       "recordId": "gm-korea-2026-integrated-ratification",
@@ -698,7 +707,7 @@
       "stage": "S7",
       "eventDate": "2026-08-25",
       "title": "한국지엠 노조 2026.08.25 2026년 임단협 조인식",
-      "factSummary": "전국금속노동조합 한국지엠지부 제목 기준 최종 체결·발효 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "전국금속노동조합 한국지엠지부 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국금속노동조합 한국지엠지부",
       "directEmployerId": "gm-korea",
       "coveredWorkerRelation": "DIRECT",
@@ -743,7 +752,7 @@
         {
           "date": "2026-07-29",
           "stage": "S6",
-          "label": "인준·서명 대기",
+          "label": "잠정합의안 가결",
           "summary": "뉴시안 보도 제목 기준 확인: 한국GM 노사, 임단협 최종 가결...성과급 1500만원 확정",
           "sourceUrl": "https://newsian.co.kr/news/articleView.html?idxno=92914",
           "transitionEvidence": {
@@ -755,8 +764,8 @@
         {
           "date": "2026-07-30",
           "stage": "S6",
-          "label": "인준·서명 대기",
-          "summary": "매일노동뉴스 본문의 해당 회사 문맥 기준 인준·서명 대기 확인: 한국지엠 노사는 금속노조 한국지엠지부가 27~28일 양일간 잠정합의안을 두고 조합원 찬반투표를 실시한 결과 찬성율 56.5%로 가결함에 따라 교섭을 마무리했다",
+          "label": "잠정합의안 가결",
+          "summary": "매일노동뉴스 본문의 해당 회사 문맥 기준 잠정합의안 가결 확인: 한국지엠 노사는 금속노조 한국지엠지부가 27~28일 양일간 잠정합의안을 두고 조합원 찬반투표를 실시한 결과 찬성율 56.5%로 가결함에 따라 교섭을 마무리했다",
           "sourceUrl": "https://labortoday.co.kr/news/articleView.html?idxno=235988",
           "transitionEvidence": {
             "statusBasis": "subject_predicate_evidence",
@@ -767,7 +776,7 @@
         {
           "date": "2026-08-25",
           "stage": "S7",
-          "label": "최종 체결·발효",
+          "label": "단체협약 체결",
           "summary": "전국금속노동조합 한국지엠지부 보도 제목 기준 확인: 한국지엠 노조 2026.08.25 2026년 임단협 조인식",
           "sourceUrl": "https://gmno.or.kr/m/bbs/board.php?bo_table=rytjq_01&wr_id=65",
           "transitionEvidence": {
@@ -799,7 +808,7 @@
       "stage": "S7",
       "eventDate": "2026-11-29",
       "title": "포스코 임금 협상 타결 소식에 포항시·시의회 \"환영\"",
-      "factSummary": "연합뉴스 제목 기준 최종 체결·발효 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "연합뉴스 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "한국노총 전국금속노동조합연맹 포스코노동조합",
       "directEmployerId": "posco",
       "coveredWorkerRelation": "DIRECT",
@@ -1016,7 +1025,7 @@
         {
           "date": "2026-11-28",
           "stage": "S6",
-          "label": "인준·서명 대기",
+          "label": "잠정합의안 가결",
           "summary": "뉴스투데이 보도 제목 기준 확인: 포스코 노조, 임단협 2차 찬반투표 가결...찬성률 65.01%",
           "sourceUrl": "https://news2day.co.kr/article/20261128500030",
           "transitionEvidence": {
@@ -1028,7 +1037,7 @@
         {
           "date": "2026-11-28",
           "stage": "S7",
-          "label": "최종 체결·발효",
+          "label": "단체협약 체결",
           "summary": "진일보 | 전남일보 보도 제목 기준 확인: 포스코 노사 임금협상 최종 타결...조합원 65% 찬성으로 가결",
           "sourceUrl": "https://jnilbo.com/news/articleView.html?idxno=90000087564",
           "transitionEvidence": {
@@ -1040,7 +1049,7 @@
         {
           "date": "2026-11-29",
           "stage": "S7",
-          "label": "최종 체결·발효",
+          "label": "단체협약 체결",
           "summary": "연합뉴스 보도 제목 기준 확인: 포스코 임금 협상 타결 소식에 포항시·시의회 \"환영\"",
           "sourceUrl": "https://yna.co.kr/view/AKR20261129035300053",
           "transitionEvidence": {
@@ -1072,7 +1081,7 @@
       "stage": "S6",
       "eventDate": "2026-10-30",
       "title": "한화오션 임단협 ‘턱걸이 가결’...조선 3사 교섭 마무리",
-      "factSummary": "시사저널 제목 기준 인준·서명 대기 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "시사저널 제목 기준 잠정합의안 가결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국금속노동조합 경남지부 한화오션지회",
       "directEmployerId": "hanwha-ocean",
       "coveredWorkerRelation": "DIRECT",
@@ -1145,8 +1154,8 @@
         {
           "date": "2026-10-29",
           "stage": "S6",
-          "label": "인준·서명 대기",
-          "summary": "연합뉴스 본문의 해당 회사 문맥 기준 인준·서명 대기 확인: 투표 결과 참여 조합원 4천422명(투표율 93.95％) 가운데 2천212명(50.02％)이 찬성해 임단협 잠정합의안이 가결됐다",
+          "label": "잠정합의안 가결",
+          "summary": "연합뉴스 본문의 해당 회사 문맥 기준 잠정합의안 가결 확인: 투표 결과 참여 조합원 4천422명(투표율 93.95％) 가운데 2천212명(50.02％)이 찬성해 임단협 잠정합의안이 가결됐다",
           "sourceUrl": "https://yna.co.kr/view/AKR20261029171951052",
           "transitionEvidence": {
             "statusBasis": "subject_predicate_evidence",
@@ -1157,7 +1166,7 @@
         {
           "date": "2026-10-30",
           "stage": "S6",
-          "label": "인준·서명 대기",
+          "label": "잠정합의안 가결",
           "summary": "시사저널 보도 제목 기준 확인: 한화오션 임단협 ‘턱걸이 가결’...조선 3사 교섭 마무리",
           "sourceUrl": "https://sisajournal.com/news/articleView.html?idxno=392376",
           "transitionEvidence": {
@@ -1443,7 +1452,7 @@
       "stage": "S7",
       "eventDate": "2026-10-29",
       "title": "HD현대중공업 노사 ‘2026년 임금 및 단체협약 조인식’",
-      "factSummary": "울산일보 제목 기준 최종 체결·발효 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "울산일보 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국금속노동조합 현대중공업지부",
       "directEmployerId": "hd-hyundai-heavy-industries",
       "coveredWorkerRelation": "DIRECT",
@@ -1530,14 +1539,14 @@
         {
           "date": "2026-10-28",
           "stage": "S7",
-          "label": "최종 체결·발효",
+          "label": "단체협약 체결",
           "summary": "KBS 뉴스 보도 제목 기준 확인: HD현대중공업 노사, 2026년 임단협 조인식 개최",
           "sourceUrl": "https://news.kbs.co.kr/news/view.do?ncd=8698059"
         },
         {
           "date": "2026-10-29",
           "stage": "S7",
-          "label": "최종 체결·발효",
+          "label": "단체협약 체결",
           "summary": "울산일보 보도 제목 기준 확인: HD현대중공업 노사 ‘2026년 임금 및 단체협약 조인식’",
           "sourceUrl": "http://ulsanilbo.co.kr/news/articleView.html?idxno=121080",
           "transitionEvidence": {
@@ -1569,7 +1578,7 @@
       "stage": "S6",
       "eventDate": "2026-09-08",
       "title": "현대모비스 노조 위원회소식지 26-01-26호 쟁대위속보 호외 \"26년 단체교섭 60.46% 가결\"",
-      "factSummary": "현대자동차지부 모비스위원회 제목 기준 인준·서명 대기 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "현대자동차지부 모비스위원회 제목 기준 잠정합의안 가결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국금속노동조합 현대자동차지부 모비스위원회",
       "directEmployerId": "hyundai-mobis",
       "coveredWorkerRelation": "DIRECT",
@@ -1600,7 +1609,7 @@
         {
           "date": "2026-09-08",
           "stage": "S6",
-          "label": "인준·서명 대기",
+          "label": "잠정합의안 가결",
           "summary": "현대자동차지부 모비스위원회 보도 제목 기준 확인: 현대모비스 노조 위원회소식지 26-01-26호 쟁대위속보 호외 \"26년 단체교섭 60.46% 가결\"",
           "sourceUrl": "https://mobisnj.hmwu.or.kr/board/view.php?id=22&uniq=5694&p=0&c1=0&c2=0&c3=0&c4=0&c5=0&opt=&key=&d1=&d2=",
           "transitionEvidence": {
@@ -1823,10 +1832,10 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2026,
       "agreementType": "INTEGRATED",
-      "stage": "S6",
+      "stage": "S5",
       "eventDate": "2026-04-08",
       "title": "LG디스플레이 2026년 임금·단체협상 결정사항 공지",
-      "factSummary": "회사가 4월 8일 오후 평균 3.7% 임금 인상과 복지제도 개편을 담은 임금·단체협상 결정 사항을 사내에 공지했다고 보도됐다. 같은 날 노동조합과 합의한 희망퇴직도 함께 시행됐다.",
+      "factSummary": "회사가 4월 8일 오후 평균 3.7% 임금 인상과 복지제도 개편을 담은 임금·단체협상 결정 사항을 사내에 공지했다고 보도됐다. 같은 날 노동조합과 합의한 희망퇴직도 함께 시행됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
       "unionName": "LG디스플레이 노동조합",
       "agreementTypeEvidence": "LG디스플레이가 평균 3.7% 임금 인상을 비롯해 복지제도 개편 등 임금·단체협상 결정 사항을 공지했다고 보도됐다.",
       "directEmploymentEvidence": "원문은 LG디스플레이가 노동조합과 합의해 자사 기능직·사무직 직원을 대상으로 조치를 시행한다고 적시한다.",
@@ -1840,9 +1849,9 @@
       "flowEvents": [
         {
           "date": "2026-04-08",
-          "stage": "S6",
-          "label": "임단협 결정사항 공지",
-          "summary": "평균 3.7% 임금 인상과 복지제도 개편을 담은 임금·단체협상 결정 사항이 사내에 공지됐다고 보도됐다.",
+          "stage": "S5",
+          "label": "합의·투표 경과 확인 · 가결 미확인",
+          "summary": "회사가 4월 8일 오후 평균 3.7% 임금 인상과 복지제도 개편을 담은 임금·단체협상 결정 사항을 사내에 공지했다고 보도됐다. 같은 날 노동조합과 합의한 희망퇴직도 함께 시행됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
           "sourceUrl": "https://www.newsway.co.kr/news/view?ud=2026040815331800378"
         }
       ],
@@ -1859,7 +1868,16 @@
           "field": "복지",
           "value": "복지제도 개편"
         }
-      ]
+      ],
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.newsway.co.kr/news/view?ud=2026040815331800378",
+        "sourceEventDate": "2026-04-08",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "followUpStatus": "노사 합의 보도 확인 · 가결·체결 여부 별도 확인"
     },
     {
       "recordId": "lg-electronics-2026-integrated-effective-agreement",
@@ -2933,7 +2951,7 @@
       "stage": "S7",
       "eventDate": "2025-12-30",
       "title": "코레일 2025년도 임금협약 체결...3.0% 임금 인상",
-      "factSummary": "한국경제 제목 기준 최종 체결·발효 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "한국경제 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국철도노동조합",
       "directEmploymentEvidence": "원문은 한국철도공사와 그 소속 직원으로 구성된 전국철도노동조합을 교섭 당사자로 적시한다.",
       "sourceUrl": "https://www.hankyung.com/article/202512303014i",
@@ -2967,7 +2985,7 @@
         {
           "date": "2025-12-30",
           "stage": "S7",
-          "label": "최종 체결·발효",
+          "label": "단체협약 체결",
           "summary": "한국경제 보도 제목 기준 확인: 코레일 2025년도 임금협약 체결...3.0% 임금 인상",
           "sourceUrl": "https://www.hankyung.com/article/202512303014i",
           "transitionEvidence": {
@@ -2989,7 +3007,7 @@
       "stage": "S7",
       "eventDate": "2025-09-23",
       "title": "한국GM 노사 임금 교섭 타결...기본급 9만5천원 인상·1750만원 성과급",
-      "factSummary": "지디넷코리아 제목 기준 최종 체결·발효 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "지디넷코리아 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국금속노동조합 한국GM지부",
       "directEmploymentEvidence": "사건 원문은 한국GM과 한국GM지부의 임금협상을 식별한다. 본 데이터는 직접고용 회사 교섭으로 한정하고 하청·물류노조 사건은 감사기록으로 분리한다.",
       "scopeEvidenceUrl": "https://www.gmno.or.kr/m/bbs/bu_info4_02.php",
@@ -3030,7 +3048,7 @@
         {
           "date": "2025-09-23",
           "stage": "S7",
-          "label": "최종 체결·발효",
+          "label": "단체협약 체결",
           "summary": "지디넷코리아 보도 제목 기준 확인: 한국GM 노사 임금 교섭 타결...기본급 9만5천원 인상·1750만원 성과급",
           "sourceUrl": "https://zdnet.co.kr/view/?no=20250923160544",
           "transitionEvidence": {
@@ -3060,7 +3078,7 @@
       "stage": "S7",
       "eventDate": "2024-09-10",
       "title": "금호타이어, 2024년 단체교섭 조인식",
-      "factSummary": "비즈트리뷴 제목 기준 최종 체결·발효 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "비즈트리뷴 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국금속노동조합 금호타이어지회",
       "agreementTypeEvidence": "금호타이어와 전국금속노조 금호타이어지회가 2024년 임단협 잠정 합의에 이르렀다고 보도됐다.",
       "directEmploymentEvidence": "원문은 금호타이어와 전국금속노조 금호타이어지회를 교섭 당사자로 적시하며, 조합원은 금호타이어 소속 생산직이다.",
@@ -3086,7 +3104,7 @@
         {
           "date": "2024-09-10",
           "stage": "S7",
-          "label": "최종 체결·발효",
+          "label": "단체협약 체결",
           "summary": "광주공장에서 9월 10일 노사 대표와 교섭위원이 조인식을 개최했다. 9월 11일 보도로 확인.",
           "sourceUrl": "https://www.biztribune.co.kr/news/articleView.html?idxno=321061",
           "transitionEvidence": {
@@ -3125,7 +3143,7 @@
       "stage": "S7",
       "eventDate": "2023-12-22",
       "title": "코레일 노사 임금협약 체결...총액 1.7% 인상",
-      "factSummary": "매일경제 마켓 제목 기준 최종 체결·발효 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "매일경제 마켓 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국철도노동조합",
       "agreementTypeEvidence": "2023년 임금교섭이 8월 16일 결렬된 뒤 12월 11일 임금 1.7% 이내 인상으로 잠정합의에 이르렀다.",
       "directEmploymentEvidence": "전국철도노동조합은 한국철도공사 소속 직원으로 구성된 노조이며, 노조 연혁은 공사와의 임금교섭과 찬반투표를 적시한다.",
@@ -3193,7 +3211,7 @@
         {
           "date": "2023-12-22",
           "stage": "S7",
-          "label": "최종 체결·발효",
+          "label": "단체협약 체결",
           "summary": "매일경제 마켓 보도 제목 기준 확인: 코레일 노사 임금협약 체결...총액 1.7% 인상",
           "sourceUrl": "https://stock.mk.co.kr/news/view/320989",
           "transitionEvidence": {
@@ -3226,7 +3244,7 @@
       "stage": "S6",
       "eventDate": "2023-11-10",
       "title": "포스코노조, 임단협 잠정합의안 가결...50.91% 찬성",
-      "factSummary": "연합뉴스TV 제목 기준 인준·서명 대기 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "연합뉴스TV 제목 기준 잠정합의안 가결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "포스코노동조합",
       "directEmploymentEvidence": "원문은 포스코 노사와 포스코노동조합 조합원 투표를 같은 2023년 임단협 사건으로 명시한다.",
       "scopeEvidenceUrl": "https://www.hankyung.com/article/202311096039P",
@@ -3254,7 +3272,7 @@
         {
           "date": "2023-11-10",
           "stage": "S6",
-          "label": "인준·서명 대기",
+          "label": "잠정합의안 가결",
           "summary": "연합뉴스TV 보도 제목 기준 확인: 포스코노조, 임단협 잠정합의안 가결...50.91% 찬성",
           "sourceUrl": "https://www.yonhapnewstv.co.kr/news/MYH20231110010700641",
           "transitionEvidence": {
@@ -3284,7 +3302,7 @@
       "stage": "S6",
       "eventDate": "2022-10-18",
       "title": "기아, 임단협 잠정합의안 가결...19일 조인식",
-      "factSummary": "뉴스핌 제목 기준 인준·서명 대기 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "factSummary": "뉴스핌 제목 기준 잠정합의안 가결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국금속노동조합 기아자동차지부",
       "directEmploymentEvidence": "원문은 기아와 금속노조 기아차지부를 본교섭 당사자로 적시하고, 오토랜드 광명에서 열린 교섭으로 특정한다.",
       "sourceUrl": "https://www.newspim.com/news/view/20221018001008",
@@ -3324,7 +3342,7 @@
         {
           "date": "2022-10-18",
           "stage": "S6",
-          "label": "인준·서명 대기",
+          "label": "잠정합의안 가결",
           "summary": "뉴스핌 보도 제목 기준 확인: 기아, 임단협 잠정합의안 가결...19일 조인식",
           "sourceUrl": "https://www.newspim.com/news/view/20221018001008",
           "transitionEvidence": {

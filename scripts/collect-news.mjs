@@ -1055,7 +1055,7 @@ function deriveFrameworkClassification(
   const voteEvent = ratificationEvent(title);
   const explicitState = framework.explicitStateSignals.find(
     (signal) =>
-      !(signal.code === "S6" && (isStrikeVoteTitle || voteEvent?.planned)) &&
+      !(signal.code === "S6" && (isStrikeVoteTitle || (voteEvent && !voteEvent.ratified))) &&
       signal.patterns.some((pattern) => matchesPattern(title, pattern)),
   );
   if (
@@ -1158,7 +1158,7 @@ function deriveFrameworkClassification(
 
   if (voteEvent && !exceptionCode && statusCode !== "S7") {
     if (voteEvent.planned) {
-      agreementState = { code: "RATIFICATION_SCHEDULED", label: "인준 투표 예정", eventState: "planned" };
+      agreementState = { code: "RATIFICATION_SCHEDULED", label: "합의안 투표 예정", eventState: "planned" };
       // Re-evaluate only the agreement event, without the future vote clause.
       const agreementText = title.split(/(?:\.{2,}|…+|·{2,}|[,;])/u)
         .find(part => /잠정\s*합의/u.test(part) && !/(?:찬반\s*투표|조합원\s*투표|인준)/u.test(part));
@@ -1170,15 +1170,24 @@ function deriveFrameworkClassification(
         eventState = "planned";
       }
     } else {
-      statusCode = "S6";
-      statusBasis = "ratification_occurred";
-      agreementState = { code: voteEvent.ratified ? "RATIFIED" : "RATIFICATION_IN_PROGRESS", label: voteEvent.ratified ? "인준 완료" : "인준 투표 중", eventState: "occurred" };
+      statusCode = voteEvent.ratified ? "S6" : "S5";
+      statusBasis = voteEvent.ratified ? "ratification_passed" : "vote_without_approval";
+      agreementState = { code: voteEvent.ratified ? "RATIFIED" : "RATIFICATION_IN_PROGRESS", label: voteEvent.ratified ? "잠정합의안 가결" : "합의안 투표 결과 미확인", eventState: "occurred" };
       eventState = "occurred";
     }
   }
   if (rejectionConfirmed) {
     agreementState = { code: "RATIFICATION_REJECTED", label: "잠정합의안 부결", eventState: "occurred" };
     eventState = "occurred";
+  }
+  if (statusCode === "S6" && /(?:가결|통과|승인|인준).{0,12}(?:않|못|여부|가능|예정|전망|예상|기대|될|되면|불발|실패|추진|위한|촉구|필요|목표)/u.test(title)) {
+    statusCode = "S5"; statusBasis = "retain_only";
+    agreementState = {code:"TENTATIVE_AGREEMENT",label:"합의안 가결 미확인",eventState:"occurred"};
+  }
+  if (statusCode === "S7" && (/(?:노조만|사측만|회사만|일방|단독).{0,25}(?:서명|날인)/u.test(title) || /(?:서명|날인|체결|조인식)(?:을|에|은|는|이|가)?\s*(?:하지\s*않|못했|거부|불발|무산|예정|하기로|할\s*계획|대기)/u.test(title))) {
+    statusCode = "S5";
+    statusBasis = "retain_only";
+    agreementState = {code:"SIGNING_PENDING",label:"협약 체결 미확인",eventState:"planned"};
   }
   const status = frameworkStateDefinition(framework, statusCode);
   const retainMainState =
@@ -1911,12 +1920,15 @@ function classifyArticle(
     const state = frameworkStateDefinition(config.taxonomy.statusFramework, subjectEvidence.status);
     Object.assign(derivedFrameworkClassification, {
       statusCode: state.code, statusName: state.name, statusLabel: state.label,
-      statusBasis: "subject_predicate_evidence", retainMainState: false,
+      statusBasis: "subject_predicate_evidence", retainMainState: subjectEvidence.topic === "signature",
       eventState: "occurred", eventStateCode: "OCCURRED", needsReview: false,
     });
+    if (["signature","ratification"].includes(subjectEvidence.topic)) {
+      derivedFrameworkClassification.parallelStates.agreement = {code: subjectEvidence.topic === "signature" ? "SIGNING_PENDING" : "RATIFICATION_SCHEDULED",label:subjectEvidence.topic === "signature" ? "협약 서명 지연 · 가결 여부 별도 확인" : "합의안 승인 절차 지연",eventState:"planned",eventStateCode:"PLANNED"};
+    }
     if (["S6", "S7"].includes(subjectEvidence.status)) {
       derivedFrameworkClassification.parallelStates.agreement = {
-        code: subjectEvidence.status === "S7" ? "SIGNED" : "RATIFIED", label: subjectEvidence.status === "S7" ? "서명 완료" : "인준 완료", eventState: "occurred", eventStateCode: "OCCURRED",
+        code: subjectEvidence.status === "S7" ? "SIGNED" : "RATIFIED", label: subjectEvidence.status === "S7" ? "서명 완료" : "잠정합의안 가결", eventState: "occurred", eventStateCode: "OCCURRED",
       };
     }
     if (["S1", "S2", "S3"].includes(subjectEvidence.status)) {

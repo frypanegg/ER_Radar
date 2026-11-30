@@ -274,10 +274,10 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2025,
       "agreementType": "INTEGRATED",
-      "stage": "S6",
+      "stage": "S3",
       "eventDate": "2026-02-01",
-      "title": "국민은행 2025년 임금 및 단체협약 타결",
-      "factSummary": "임금 인상률과 성과급, 금요일 조기퇴근 도입을 담은 임단협이 타결됐다고 보도됐다.",
+      "title": "국민은행 2025년 임단협 합의안 부결·재협상",
+      "factSummary": "2026년 2월 1일 서울신문 원문에서 국민은행의 2025년 임금·성과급 합의안은 조합원 투표에서 부결되어 재협상에 들어갔다고 확인된다. 같은 기사에 있는 다른 은행의 타결과 구분했다.",
       "unionName": "전국금융산업노동조합 KB국민은행지부",
       "directEmploymentEvidence": "원문은 국민은행과 그 소속 직원으로 구성된 노동조합을 임단협 교섭 당사자로 적시한다.",
       "sourceUrl": "https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059",
@@ -290,7 +290,16 @@
       "id": "kb-kookmin-bank:2025:INTEGRATED:2026-02-01:https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059",
       "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059"
+      "originalUrl": "https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059",
+        "sourceEventDate": "2026-02-01",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "followUpStatus": "합의안 부결 후 후속 결과 확인 필요"
     },
     {
       "companyId": "shinhan-bank",
@@ -299,10 +308,10 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2025,
       "agreementType": "INTEGRATED",
-      "stage": "S6",
+      "stage": "S5",
       "eventDate": "2026-02-01",
       "title": "신한은행 2025년 임금 및 단체협약 타결",
-      "factSummary": "임금 인상률과 성과급 지급률을 담은 임단협이 타결됐다고 보도됐다.",
+      "factSummary": "임금 인상률과 성과급 지급률을 담은 임단협이 타결됐다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
       "unionName": "전국금융산업노동조합 신한은행지부",
       "directEmploymentEvidence": "원문은 신한은행과 그 소속 직원으로 구성된 노동조합을 임단협 교섭 당사자로 적시한다.",
       "sourceUrl": "https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059",
@@ -315,7 +324,16 @@
       "id": "shinhan-bank:2025:INTEGRATED:2026-02-01:https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059",
       "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059"
+      "originalUrl": "https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059",
+        "sourceEventDate": "2026-02-01",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "followUpStatus": "노사 합의 보도 확인 · 가결·체결 여부 별도 확인"
     },
     {
       "companyId": "korail",
@@ -349,10 +367,10 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2025,
       "agreementType": "INTEGRATED",
-      "stage": "S6",
+      "stage": "S5",
       "eventDate": "2025-12-12",
       "title": "서울교통공사 2025년 임금·단체협약 타결",
-      "factSummary": "제1노조가 임단협을 타결하면서 예고된 파업이 철회됐다고 보도됐다.",
+      "factSummary": "제1노조가 임단협을 타결하면서 예고된 파업이 철회됐다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
       "unionName": "서울교통공사 노동조합",
       "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 제1노조를 교섭 당사자로 적시한다.",
       "sourceUrl": "https://www.seoul.co.kr/news/society/2025/12/12/20251212500007",
@@ -365,7 +383,16 @@
       "id": "seoul-metro:2025:INTEGRATED:2025-12-12:https://www.seoul.co.kr/news/society/2025/12/12/20251212500007",
       "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://www.seoul.co.kr/news/society/2025/12/12/20251212500007"
+      "originalUrl": "https://www.seoul.co.kr/news/society/2025/12/12/20251212500007",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.seoul.co.kr/news/society/2025/12/12/20251212500007",
+        "sourceEventDate": "2025-12-12",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "followUpStatus": "노사 합의 보도 확인 · 가결·체결 여부 별도 확인"
     },
     {
       "recordId": "hyundai-steel-2025-wage-ratification",
@@ -1205,10 +1232,10 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2024,
       "agreementType": "INTEGRATED",
-      "stage": "S6",
+      "stage": "S5",
       "eventDate": "2024-12-06",
       "title": "서울교통공사 2024년 임금·단체협약 타결",
-      "factSummary": "노사가 밤샘 교섭 끝에 임단협에 합의해 예정됐던 파업이 철회됐다고 보도됐다.",
+      "factSummary": "노사가 밤샘 교섭 끝에 임단협에 합의해 예정됐던 파업이 철회됐다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
       "unionName": "서울교통공사 노동조합 등 공동 교섭단",
       "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 노동조합을 교섭 당사자로 적시한다.",
       "sourceUrl": "https://www.khan.co.kr/article/202412060706001",
@@ -1221,7 +1248,16 @@
       "id": "seoul-metro:2024:INTEGRATED:2024-12-06:https://www.khan.co.kr/article/202412060706001",
       "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://www.khan.co.kr/article/202412060706001"
+      "originalUrl": "https://www.khan.co.kr/article/202412060706001",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.khan.co.kr/article/202412060706001",
+        "sourceEventDate": "2024-12-06",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "followUpStatus": "노사 합의 보도 확인 · 가결·체결 여부 별도 확인"
     },
     {
       "recordId": "hd-hyundai-heavy-industries-2024-integrated-signing",
@@ -1820,17 +1856,26 @@
       "includeInPrimaryDashboard": true,
       "bargainingYear": 2023,
       "agreementType": "CBA",
-      "stage": "S6",
+      "stage": "S5",
       "eventDate": "2023-11-27",
       "title": "서울교통공사 2023년 단체협약 타결",
-      "factSummary": "노동조합 소식지 22호에 23년도 단체협약 타결이 게시됐다. 직전 호에는 교섭 결렬이 게시됐다.",
+      "factSummary": "노동조합 소식지 22호에 23년도 단체협약 타결이 게시됐다. 직전 호에는 교섭 결렬이 게시됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
       "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4647",
       "confidence": 0.76,
       "annotation": "노동조합 소식지 게시일 기준이다. 타결 자체의 날짜와 조인·서명 근거는 이 원문에서 확인하지 않아 S6으로 둔다.",
       "id": "seoul-metro:2023:CBA:2023-11-27:http://www.stlu.kr/content/news/news_read.php?id=4647",
       "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=4647"
+      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=4647",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4647",
+        "sourceEventDate": "2023-11-27",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "followUpStatus": "노사 합의 보도 확인 · 가결·체결 여부 별도 확인"
     },
     {
       "companyId": "posco",
@@ -2445,10 +2490,10 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2022,
       "agreementType": "INTEGRATED",
-      "stage": "S6",
+      "stage": "S5",
       "eventDate": "2022-12-01",
       "title": "서울교통공사 2022년 임단협 타결",
-      "factSummary": "11월 30일 하루 파업 뒤 자정을 넘겨 노사가 임단협 본교섭을 타결했고, 강제적 구조조정을 하지 않기로 하며 2021년 9월 노사특별합의를 유지하기로 했다고 보도됐다.",
+      "factSummary": "11월 30일 하루 파업 뒤 자정을 넘겨 노사가 임단협 본교섭을 타결했고, 강제적 구조조정을 하지 않기로 하며 2021년 9월 노사특별합의를 유지하기로 했다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
       "unionName": "서울교통공사노조",
       "agreementTypeEvidence": "민주노총 서울교통공사노조와 한국노총 통합노조로 구성된 연합교섭단이 사측과 임단협 본교섭을 재개해 타결했다고 보도됐다.",
       "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 양대 노조의 연합교섭단을 교섭 당사자로 적시한다.",
@@ -2473,12 +2518,21 @@
         },
         {
           "date": "2022-12-01",
-          "stage": "S6",
-          "label": "임단협 타결",
-          "summary": "자정을 넘긴 본교섭에서 강제적 구조조정을 하지 않기로 하며 타결했다.",
+          "stage": "S5",
+          "label": "합의·투표 경과 확인 · 가결 미확인",
+          "summary": "11월 30일 하루 파업 뒤 자정을 넘겨 노사가 임단협 본교섭을 타결했고, 강제적 구조조정을 하지 않기로 하며 2021년 9월 노사특별합의를 유지하기로 했다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
           "sourceUrl": "https://www.munhwa.com/article/11331085"
         }
-      ]
+      ],
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.munhwa.com/article/11331085",
+        "sourceEventDate": "2022-12-01",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "followUpStatus": "노사 합의 보도 확인 · 가결·체결 여부 별도 확인"
     },
     {
       "companyId": "korean-air",
@@ -2872,10 +2926,10 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2021,
       "agreementType": "INTEGRATED",
-      "stage": "S6",
+      "stage": "S5",
       "eventDate": "2021-09-13",
       "title": "서울교통공사 2021년 임금·단체협약 합의",
-      "factSummary": "노사가 재정위기 극복을 위한 노사특별합의서에서 강제적 구조조정을 하지 않기로 하고 예고했던 파업을 철회하면서 임금·단체협약에 합의했다고 보도됐다.",
+      "factSummary": "노사가 재정위기 극복을 위한 노사특별합의서에서 강제적 구조조정을 하지 않기로 하고 예고했던 파업을 철회하면서 임금·단체협약에 합의했다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
       "unionName": "서울교통공사노조",
       "agreementTypeEvidence": "서울교통공사 노사가 재정위기 극복을 위한 노사특별합의서를 쓰고 임금·단체협약에 합의했다고 보도됐다.",
       "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 노조를 교섭 당사자로 적시하고, 합의 내용도 공사 직원의 구조조정 여부다.",
@@ -2889,7 +2943,16 @@
       "id": "seoul-metro:2021:INTEGRATED:2021-09-13:https://www.labortoday.co.kr/news/articleView.html?idxno=204979",
       "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://www.labortoday.co.kr/news/articleView.html?idxno=204979"
+      "originalUrl": "https://www.labortoday.co.kr/news/articleView.html?idxno=204979",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.labortoday.co.kr/news/articleView.html?idxno=204979",
+        "sourceEventDate": "2021-09-13",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "followUpStatus": "노사 합의 보도 확인 · 가결·체결 여부 별도 확인"
     },
     {
       "companyId": "kia",
@@ -3139,10 +3202,10 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2021,
       "agreementType": "INTEGRATED",
-      "stage": "S6",
+      "stage": "S5",
       "eventDate": "2021-03-18",
       "title": "LG디스플레이 2021년 임금단체협상 임금 인상 합의",
-      "factSummary": "노사가 임금단체협상에서 기능직 기준 임금을 평균 6.5~7% 인상하기로 했다고 보도됐다. 합의 날짜와 조인 절차는 원문에 없다.",
+      "factSummary": "노사가 임금단체협상에서 기능직 기준 임금을 평균 6.5~7% 인상하기로 했다고 보도됐다. 합의 날짜와 조인 절차는 원문에 없다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
       "unionName": "LG디스플레이 노동조합",
       "agreementTypeEvidence": "LG디스플레이 노사가 임금단체협상(임단협)을 통해 기능직 임금을 평균 6.5~7% 인상하기로 했다고 보도됐다.",
       "directEmploymentEvidence": "원문은 LG디스플레이 노사의 임금단체협상과 그 회사 기능직 직원의 임금 인상을 적시한다.",
@@ -3162,7 +3225,16 @@
       "id": "lg-display:2021:INTEGRATED:2021-03-18:https://www.edaily.co.kr/news/read?newsId=03345606628984632&mediaCodeNo=257",
       "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://www.edaily.co.kr/news/read?newsId=03345606628984632&mediaCodeNo=257"
+      "originalUrl": "https://www.edaily.co.kr/news/read?newsId=03345606628984632&mediaCodeNo=257",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.edaily.co.kr/news/read?newsId=03345606628984632&mediaCodeNo=257",
+        "sourceEventDate": "2021-03-18",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "followUpStatus": "노사 합의 보도 확인 · 가결·체결 여부 별도 확인"
     },
     {
       "companyId": "lg-electronics",

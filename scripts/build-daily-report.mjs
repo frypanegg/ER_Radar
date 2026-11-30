@@ -24,8 +24,8 @@ const STAGE_LABELS = {
   S3: "본교섭 진행",
   S4: "교착·조정 경로",
   S5: "잠정합의",
-  S6: "인준·서명 대기",
-  S7: "최종 체결·발효",
+  S6: "잠정합의안 가결",
+  S7: "단체협약 체결",
 };
 
 function stageLabel(stage) {

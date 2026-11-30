@@ -381,7 +381,7 @@ function getBargainingCases(
       sourceTier: record.sourceTier,
       settlementTerms: record.settlementTerms ?? [],
       scope: `원청 노조 · ${record.unionName}`,
-      round: record.stage === "S7" ? "조인·체결 확인" : record.stage === "S6" ? "찬반·인준 확인" : "원문 교섭 확인",
+      round: record.stage === "S7" ? "단체협약 체결 확인" : record.stage === "S6" ? "합의안 가결 확인" : "원문 교섭 확인",
       majorityUnion: "확인중",
       unionMembers: "공개 근거 미확인",
       history: deriveCaseHistory(record),
@@ -439,7 +439,7 @@ const guardrails = [
   {
     label: "잠정합의",
     meaning: "최종 체결 아님",
-    description: "인준·서명·발효 확인 후에만 최종 체결 단계 표시",
+    description: "협약 체결 근거 확인 시 표시 · 가결과 체결, 체결일과 발효일은 구분",
   },
   {
     label: "새 기사 없음",
@@ -1017,7 +1017,7 @@ export default function Home() {
             </details>
             <p className="hero-stage-note">
               <span aria-hidden="true">≠</span>
-              예외 경로 허용 · 조정 후 재교섭, 잠정합의 부결 후 교착, 인준 뒤 서명 대기는 각각 다른 상태
+              단계는 법정 필수 순서가 아닌 확인된 교섭 경과입니다. 투표 예정·진행은 S5, 가결 확인은 S6, 협약 체결 확인은 S7이며 발효일은 별도입니다.
             </p>
           </aside>
         </div>

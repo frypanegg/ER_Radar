@@ -260,7 +260,7 @@ function applyArticleToRecord(record, article, eventDate) {
   // 그 조건은 조합원이 거부한 안이다. 남겨 두면 화면이 거부된 안을 타결 조건으로 보여준다.
   // 2026-09-15 금호타이어(S5→S3)에서 회귀 검증이 이것을 잡았다.
   const settledStages = new Set(["S5", "S6", "S7"]);
-  const { settlementTerms, ...rest } = record;
+  const { settlementTerms, followUpStatus, ...rest } = record;
   const keepsSettlementTerms = settledStages.has(nextStage) && settlementTerms !== undefined;
 
   return {

@@ -479,12 +479,12 @@
         {
           "code": "S6",
           "name": "ratification",
-          "label": "인준·서명 대기"
+          "label": "잠정합의안 가결"
         },
         {
           "code": "S7",
           "name": "signed_effective",
-          "label": "최종 체결·발효"
+          "label": "단체협약 체결"
         }
       ],
       "eventStates": [
@@ -521,8 +521,7 @@
         {
           "code": "S6",
           "patterns": [
-            "잠정\\s*합의안?.{0,14}(?:가결|통과|인준\\s*완료)",
-            "(?:찬반\\s*투표|조합원\\s*투표).{0,12}(?:돌입|진행\\s*중|실시했다|가결|통과)"
+            "(?:잠정\\s*합의안?|임단협|임금협약|단체협약|단체교섭).{0,65}(?:가결|승인|통과|인준\\s*완료)"
           ]
         },
         {
@@ -731,7 +730,7 @@
           },
           {
             "code": "RATIFIED",
-            "label": "인준 완료",
+            "label": "잠정합의안 가결",
             "eventState": "occurred",
             "patterns": [
               "잠정\\s*합의안?.{0,12}(?:가결|통과|인준)"
@@ -739,7 +738,7 @@
           },
           {
             "code": "RATIFICATION_IN_PROGRESS",
-            "label": "인준 투표 중",
+            "label": "합의안 투표 진행 중",
             "eventState": "occurred",
             "patterns": [
               "잠정\\s*합의안?.{0,14}찬반투표.{0,8}(?:실시|진행|투표\\s*중)"
@@ -747,7 +746,7 @@
           },
           {
             "code": "RATIFICATION_SCHEDULED",
-            "label": "인준 예정",
+            "label": "합의안 투표 예정",
             "eventState": "planned",
             "patterns": [
               "잠정\\s*합의안?.{0,14}찬반투표.{0,8}(?:예정|실시|앞두고|열기로)"
