@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-11-30T17:34:47.951Z",
+      "kstDate": "2026-12-01",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-12-01",
+      "primarySource": "google",
+      "consideredArticles": 851,
+      "appliedCount": 1,
+      "skippedCount": 850,
+      "applied": [
+        {
+          "companyId": "posco",
+          "bargainingYear": 2026,
+          "companyLegalName": "주식회사 포스코",
+          "previousStage": "S7",
+          "previousEventDate": "2026-11-28",
+          "nextStage": "S7",
+          "nextEventDate": "2026-11-29",
+          "sourceUrl": "https://yna.co.kr/view/AKR20261129035300053",
+          "sourceName": "연합뉴스",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        }
+      ],
+      "skippedReasonCounts": {
+        "not_eligible_for_status_aggregation": 412,
+        "scope_excluded": 234,
+        "retain_main_state": 8,
+        "not_newer_than_recorded_event": 191,
+        "settled_record_needs_equal_grade_evidence": 4,
+        "stage_downgrade_without_explicit_evidence": 1
+      }
+    },
+    {
       "runAt": "2026-11-29T21:35:17.621Z",
       "kstDate": "2026-11-30",
       "ruleVersion": "1.2.0",
@@ -1827,25 +1860,6 @@
         "stage_unknown": 4,
         "not_newer_than_recorded_event": 193,
         "settled_record_needs_equal_grade_evidence": 2
-      }
-    },
-    {
-      "runAt": "2026-10-03T21:35:19.710Z",
-      "kstDate": "2026-10-04",
-      "ruleVersion": "1.1.0",
-      "batchKstDate": "2026-10-04",
-      "primarySource": "google",
-      "consideredArticles": 637,
-      "appliedCount": 0,
-      "skippedCount": 637,
-      "applied": [],
-      "skippedReasonCounts": {
-        "not_eligible_for_status_aggregation": 248,
-        "scope_excluded": 210,
-        "retain_main_state": 8,
-        "stage_unknown": 14,
-        "not_newer_than_recorded_event": 156,
-        "settled_record_needs_equal_grade_evidence": 1
       }
     }
   ]
