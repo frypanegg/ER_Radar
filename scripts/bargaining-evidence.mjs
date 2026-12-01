@@ -34,19 +34,22 @@ export function delayedTopic(text) {
 // Require a completed predicate attached to the agreement, not a strike vote or forecast.
 export function agreementOutcome(text) {
   if (/지난해|작년|당시|앞서|당초|지난\s*\d+\s*(?:년|월)/u.test(text)) return null;
-  const clauses=text.split(/[…;,]|\.{2,}/u);
+  const clauses=text.split(/[…;]|\.{2,}/u);
+  let ratified = null;
+  let tentativeSignature = null;
   for (const clause of clauses) {
-    const agreement=/(?:임단협|임금\s*[·ㆍ및]*\s*단체협약|임금협약|단체협약|단체교섭|잠정\s*합의안|수정\s*(?:잠정\s*)?합의안|재합의안)/u.test(clause);
+    const agreement=/(?:임단협|임금\s*[·ㆍ및]*\s*단체협약|임금\s*협약|임금\s*협상|단체\s*협약|단체\s*교섭|잠정\s*합의안|수정\s*(?:잠정\s*)?합의안|재합의안)/u.test(clause);
     if (!agreement) continue;
-    const signing=/(?:조인식.{0,45}(?:개최했|열었|가졌|진행했)|(?:협약|합의서|합의안|약정서).{0,35}(?:서명|날인)(?:했|했다|하였다|을 마쳤|을 완료| 완료))/u.test(clause);
-    if (signing && !/(?:노조만|사측만|회사만|일방|단독).{0,25}(?:서명|날인)/u.test(clause) && !/예정|계획|전망|조율|하기로|못했|않았|거부|불발/u.test(clause)) return {topic:'agreement_signing',stage:'final_agreement',status:'S7',text:clause};
+    const signing=/(?:조인식.{0,45}(?:개최했|열었|가졌|진행했)|(?:임단협|임금\s*협상|단체\s*협약)\s*조인식\s*$|(?:협약|합의서|합의안|약정서).{0,35}(?:서명|날인|체결)(?:했|했다|하였다|을 마쳤|을 완료| 완료))/u.test(clause);
+    if (signing && /잠정\s*(?:합의|협약)(?:안|서|\(안\))?(?:에|을|를)?\s*(?:노사\s*)?(?:서명|체결)|가서명/u.test(clause)) tentativeSignature = {topic:'tentative_signature',stage:'tentative_agreement',status:'S5',text:clause};
+    if (signing && !/잠정\s*(?:합의|협약)(?:안|서|\(안\))?(?:에|을|를)?\s*(?:노사\s*)?(?:서명|체결)|가서명/u.test(clause) && !/(?:노조만|사측만|회사만|일방|단독).{0,25}(?:서명|날인)/u.test(clause) && !/예정|계획|전망|조율|하기로|못했|않았|거부|불발/u.test(clause)) return {topic:'agreement_signing',stage:'final_agreement',status:'S7',text:clause};
     const vote=/(?:합의안|협약|단체교섭|임단협|수정안|재합의안).{0,65}(?:가결|통과|인준\s*완료)/u.exec(clause);
     if (vote && !/파업|쟁의|노조\s*분리|상급단체|가입|부결/u.test(vote[0]) &&
         !/(?:가결|통과|승인|인준\s*완료).{0,10}(?:예정|전망|예상|추진|위한|촉구|필요|목표|가능|기대|여부|될|되면|된다면|하면|못|않|아니|불발|실패)|가결\s*시/u.test(clause)) {
-      return {topic:'agreement_ratified',stage:'tentative_agreement',status:'S6',text:clause};
+      ratified ??= {topic:'agreement_ratified',stage:'tentative_agreement',status:'S6',text:clause};
     }
   }
-  return null;
+  return ratified ?? tentativeSignature;
 }
 
 const compact = (value) => value.normalize('NFKC').replace(/\s+/gu, '').toLowerCase();
@@ -206,7 +209,7 @@ export function ratificationEvent(text) {
 // Compare the reopening clause with publication time, never collection time:
 // an old announcement must not become a completed event merely as days pass.
 export function plannedBargainingResumption(text, publishedAt) {
-  const clause = text.split(/[…;,]|\.{2,}/u).find(part => /(?:교섭|협상)\s*재개/u.test(part));
+  const clause = text.split(/[…;]|\.{2,}/u).find(part => /(?:교섭|협상)\s*재개/u.test(part));
   if (!clause) return false;
   if (/(?:교섭|협상)\s*재개.{0,12}(?:예정|계획|하기로|키로)/u.test(clause)) return true;
   if (/(?:교섭|협상)\s*재개(?:했다|했|한\s*뒤|에\s*돌입)/u.test(clause)) return false;

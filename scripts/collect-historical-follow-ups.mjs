@@ -1,5 +1,5 @@
 import { belongsToBargainingYear } from '../lib/record-identity.mjs';
-import { agreementFollowUps } from './agreement-follow-up.mjs';
+import { agreementFollowUps, followUpQueries } from './agreement-follow-up.mjs';
 import { resolveGoogleNewsUrl } from './resolve-google-news.mjs';
 
 // Historical searches have their own bounded budget; never displace the current daily run.
@@ -10,10 +10,7 @@ export async function collectHistoricalFollowUps({ records, config, now, fetchNe
   for (const target of targets) {
     const company = config.companies.find(c => c.id === target.companyId);
     if (!company) continue;
-    const queries = [
-      `${company.name} ${target.bargainingYear} (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:${target.since}`,
-      `${company.name} ${target.bargainingYear} (재교섭 OR 재협상 OR 타결) after:${target.since}`,
-    ];
+    const queries = followUpQueries(company, target);
     const review = { ...target, checkedAt: now.toISOString(), queries, candidates: 0, verified: 0, attempted: 0, errors: [] };
     const seen = new Set();
     for (const query of queries) {
@@ -28,7 +25,7 @@ export async function collectHistoricalFollowUps({ records, config, now, fetchNe
           if (!/임금|임단협|단체협약|단체교섭|잠정합의|재교섭/u.test(item.title)) continue;
           if (seen.has(item.url) || !belongsToBargainingYear(item,target) || item.publishedAt.slice(0,10)<target.since) continue;
           seen.add(item.url); review.candidates++;
-          if (resolved >= maxResolutions || queryAttempts >= 1) continue;
+          if (resolved >= maxResolutions || queryAttempts >= (target.days >= 10 ? 2 : 1)) continue;
           resolved++;review.attempted++;queryAttempts++;
           const result = await resolveArticle(item.url,item.title);
           if(result.status !== 'RESOLVED_AND_REACHABLE') { review.errors.push(result.status); continue; }

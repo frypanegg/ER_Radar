@@ -1873,17 +1873,17 @@ function classifyArticle(
   const headline = employerHeadline(record.title, targetCompany, config.companies);
   const evidenceTitle = headline.text;
   const localStage = classifyStage(evidenceTitle, config.taxonomy);
-  const titleTopic = (localStage.stage.code === "final_agreement" ? null : agreementOutcome(evidenceTitle)) ?? delayedTopic(evidenceTitle);
+  const titleTopic = agreementOutcome(evidenceTitle) ?? delayedTopic(evidenceTitle);
   const needsLocalBody = !["tentative_rejected", "rejected_then_action_resumed", "bargaining_resumed"].includes(localStage.eventType) &&
-    !["tentative_agreement", "final_agreement"].includes(localStage.stage.code) &&
-    (headline.multipleEmployers || needsBodyEvidence(evidenceTitle) || /타결|가결|조인|인준/u.test(evidenceTitle));
-  const bodyTopic = !titleTopic && needsLocalBody
+    !["tentative_agreement"].includes(localStage.stage.code) &&
+    (headline.multipleEmployers || needsBodyEvidence(evidenceTitle) || /타결|가결|조인|인준|최종\s*합의/u.test(evidenceTitle));
+  const bodyTopic = needsLocalBody
     ? employerBodyEvidence(record.articleBody, targetCompany, config.companies)
     : null;
-  const subjectEvidence = titleTopic
-    ? { ...titleTopic, basis: "title_subject_predicate" }
-    : bodyTopic;
-  const resolvedEvidenceTitle = bodyTopic?.text ?? evidenceTitle;
+  const subjectEvidence = bodyTopic?.status === "S7" || !titleTopic
+    ? bodyTopic
+    : { ...titleTopic, basis: "title_subject_predicate" };
+  const resolvedEvidenceTitle = subjectEvidence?.text ?? evidenceTitle;
   const stageClassification = classifyStage(resolvedEvidenceTitle, config.taxonomy);
   if (subjectEvidence) {
     const stage = config.taxonomy.stages.find((entry) => entry.code === subjectEvidence.stage);
@@ -1906,7 +1906,7 @@ function classifyArticle(
   }
   // Body evidence also supplies the employment context for this same employer.
   // Re-run the existing scope rules; do not bypass subcontractor/unit exclusions.
-  if (bodyTopic && targetCompany) {
+  if (subjectEvidence?.basis === "publisher_body_subject_predicate" && targetCompany) {
     const scopeText = `${targetCompany.name} ${bodyTopic.text} ${bodyTopic.scopeContext}`;
     companies[0] = classifyCompanyMatch(scopeText, targetCompany, true, config);
   }

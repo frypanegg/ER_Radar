@@ -1,0 +1,198 @@
+{
+  "reviewedAt": "2026-12-02",
+  "changes": [
+    {
+      "companyId": "kakao",
+      "bargainingYear": 2026,
+      "previousStage": "S5",
+      "stage": "S6",
+      "eventDate": "2026-08-07",
+      "sourceUrl": "https://www.donga.com/news/Society/article/all/20260807/134438155/1",
+      "findings": "조합원 투표에서 2026년 임금협약안 가결 확인. 보도 당시 조인식 날짜는 미정으로 서명 완료와 구분한다."
+    },
+    {
+      "companyId": "posco",
+      "bargainingYear": 2026,
+      "previousStage": "S7",
+      "stage": "S6",
+      "eventDate": "2026-11-28",
+      "sourceUrl": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261128_0003887210",
+      "findings": "11월 28일 조합원 투표 찬성률 65.01%로 가결. 타결 보도를 서명 완료로 해석했던 S7을 S6로 정정했다."
+    },
+    {
+      "companyId": "gm-korea",
+      "bargainingYear": 2025,
+      "previousStage": "S7",
+      "stage": "S6",
+      "eventDate": "2025-09-23",
+      "sourceUrl": "https://zdnet.co.kr/view/?no=20250923160544",
+      "findings": "9월 23일 잠정합의안 찬반투표 66.5% 찬성으로 가결. 기사에 서명 완료 근거는 없어 S7을 S6로 정정했다."
+    },
+    {
+      "companyId": "seoul-metro",
+      "bargainingYear": 2021,
+      "previousStage": "S5",
+      "stage": "S6",
+      "eventDate": "2021-10-15",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=3596",
+      "findings": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2021년 임단협 잠정합의안 찬성 68.8%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다."
+    },
+    {
+      "companyId": "seoul-metro",
+      "bargainingYear": 2022,
+      "previousStage": "S5",
+      "stage": "S6",
+      "eventDate": "2022-12-26",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4287",
+      "findings": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2022년 임단협 잠정합의안 찬성 80.95%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다."
+    },
+    {
+      "companyId": "seoul-metro",
+      "bargainingYear": 2023,
+      "previousStage": "S5",
+      "stage": "S6",
+      "eventDate": "2023-12-18",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4664",
+      "findings": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2023년 임단협 잠정합의안 찬성 76.0%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다."
+    },
+    {
+      "companyId": "seoul-metro",
+      "bargainingYear": 2024,
+      "previousStage": "S5",
+      "stage": "S6",
+      "eventDate": "2025-01-06",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5063",
+      "findings": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2024년 임단협 잠정합의안 찬성 70.25%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다. 공고 본문 투표연도에 2024년 오기가 있으나 게시일·하단 공고일은 2025-01-06으로 일치한다."
+    },
+    {
+      "companyId": "seoul-metro",
+      "bargainingYear": 2025,
+      "previousStage": "S5",
+      "stage": "S6",
+      "eventDate": "2026-01-15",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5283",
+      "findings": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2025년 임단협 잠정합의안 찬성 91.46%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다."
+    }
+  ],
+  "remaining": [
+    {
+      "recordId": "lg-display:2021:INTEGRATED:2021-03-18:https://www.edaily.co.kr/news/read?newsId=03345606628984632&mediaCodeNo=257",
+      "bargainingYear": 2021,
+      "unionName": "LG디스플레이 노동조합",
+      "companyId": "lg-display",
+      "companyName": "엘지디스플레이 주식회사",
+      "stage": "S5",
+      "since": "2021-03-18",
+      "days": 2085,
+      "overdue": true,
+      "checkedAt": "2026-12-02",
+      "findings": "당시 임금인상 합의 기사 및 2021~2022 공식 지속가능경영 보고서 확인. 해당 연도 투표·서명일 명시 자료 미발견.",
+      "nextQueries": [
+        "LG디스플레이 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-03-17",
+        "LG디스플레이 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-03-17",
+        "LG디스플레이 2021 (재교섭 OR 재협상 OR 잠정합의) after:2021-03-17",
+        "LG디스플레이 LG디스플레이 노동조합 2021 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2021-03-17",
+        "LG디스플레이 2021 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2021-03-17"
+      ]
+    },
+    {
+      "recordId": "posco:2022:WAGE:2022-08-25:https://biz.sbs.co.kr/article/20000077678",
+      "bargainingYear": 2022,
+      "unionName": "포스코노동조합",
+      "companyId": "posco",
+      "companyName": "주식회사 포스코",
+      "stage": "S5",
+      "since": "2022-08-25",
+      "days": 1560,
+      "overdue": true,
+      "checkedAt": "2026-12-02",
+      "findings": "2022년 8월 잠정합의 기사 이후 같은 법인의 투표·서명 결과 미발견. 포운·포트엘 협력사 결과와 이후 연도 결과는 제외.",
+      "nextQueries": [
+        "포스코 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-08-24",
+        "포스코 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-08-24",
+        "포스코 2022 (재교섭 OR 재협상 OR 잠정합의) after:2022-08-24",
+        "포스코 포스코노동조합 2022 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2022-08-24",
+        "포스코 2022 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2022-08-24"
+      ]
+    },
+    {
+      "recordId": "korean-air:2024:WAGE:2024-08-09:https://www.kdfnews.com/news/articleView.html?idxno=137441",
+      "bargainingYear": 2024,
+      "unionName": "대한항공조종사노동조합",
+      "companyId": "korean-air",
+      "companyName": "주식회사 대한항공",
+      "stage": "S5",
+      "since": "2024-08-09",
+      "days": 845,
+      "overdue": true,
+      "checkedAt": "2026-12-02",
+      "findings": "2024년 조종사 임금협약 잠정합의 건. 2026년 보도는 2024년 단체협약 및 2025년 임금협약이므로 다른 교섭을 합치지 않음.",
+      "nextQueries": [
+        "대한항공 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-08-08",
+        "대한항공 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-08-08",
+        "대한항공 2024 (재교섭 OR 재협상 OR 잠정합의) after:2024-08-08",
+        "대한항공 대한항공조종사노동조합 2024 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2024-08-08",
+        "대한항공 2024 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2024-08-08"
+      ]
+    },
+    {
+      "recordId": "shinhan-bank:2025:INTEGRATED:2026-02-01:https://www.seoul.co.kr/news/economy/2026/02/01/20260201500059",
+      "bargainingYear": 2025,
+      "unionName": "전국금융산업노동조합 신한은행지부",
+      "companyId": "shinhan-bank",
+      "companyName": "주식회사 신한은행",
+      "stage": "S5",
+      "since": "2026-02-01",
+      "days": 304,
+      "overdue": true,
+      "checkedAt": "2026-12-02",
+      "findings": "2026년 2월 은행별 임단협 기사에는 합의 조건만 제시. 전공의노조 업무협약·산별협약과 구별. 자체 투표·서명 공고 미발견.",
+      "nextQueries": [
+        "신한은행 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2026-01-31",
+        "신한은행 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2026-01-31",
+        "신한은행 2025 (재교섭 OR 재협상 OR 잠정합의) after:2026-01-31",
+        "신한은행 전국금융산업노동조합 신한은행지부 2025 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2026-01-31",
+        "신한은행 2025 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2026-01-31"
+      ]
+    },
+    {
+      "recordId": "lg-display:2026:INTEGRATED:2026-04-08",
+      "bargainingYear": 2026,
+      "unionName": "LG디스플레이 노동조합",
+      "companyId": "lg-display",
+      "companyName": "엘지디스플레이 주식회사",
+      "stage": "S5",
+      "since": "2026-04-08",
+      "days": 238,
+      "overdue": true,
+      "checkedAt": "2026-12-02",
+      "findings": "4월 8일 임금인상 공지 보도와 공식 노조 교섭결과 영상 존재 확인. 서명·가결 결과는 확인하지 못함. 영상 본문 판독 필요.",
+      "nextQueries": [
+        "LG디스플레이 2026 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2026-04-07",
+        "LG디스플레이 2026 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2026-04-07",
+        "LG디스플레이 2026 (재교섭 OR 재협상 OR 잠정합의) after:2026-04-07",
+        "LG디스플레이 LG디스플레이 노동조합 2026 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2026-04-07",
+        "LG디스플레이 2026 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2026-04-07"
+      ]
+    },
+    {
+      "recordId": "seoul-metro:2026:INTEGRATED:2026-07-15",
+      "bargainingYear": 2026,
+      "unionName": "서울교통공사 노동조합",
+      "companyId": "seoul-metro",
+      "companyName": "서울교통공사",
+      "stage": "S5",
+      "since": "2026-11-25",
+      "days": 7,
+      "overdue": true,
+      "checkedAt": "2026-12-02",
+      "findings": "11월25일 합의서 서명 보도만으로 최종 협약 체결 확정하지 않음. 노조 공고 게시판 검색에서 올해 인준 결과 미발견. 2021~2025년은 합의 후 약 한 달 뒤 가결 사례 확인.",
+      "nextQueries": [
+        "서울교통공사 2026 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2026-11-24",
+        "서울교통공사 2026 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2026-11-24",
+        "서울교통공사 2026 (재교섭 OR 재협상 OR 잠정합의) after:2026-11-24"
+      ]
+    }
+  ],
+  "method": "언론 본문·노조 공식 게시판·공식 개표 공고 이미지 직접 검토. Gemini는 사용하지 않음."
+}

@@ -31,3 +31,20 @@ test('approval denial, forecasts and one-sided signatures cannot advance the sta
  const oneSided=classify('단체협약에 노조만 서명했다');assert.ok(oneSided.statusCode!=='S7'||oneSided.retainMainState);
  const effectiveLater=classify('단체협약 체결...내년 1월 발효');assert.equal(effectiveLater.retainMainState,false);
 });
+test('settlement wording resolves to a vote result or actual signatures, never automatically S7',()=>{
+ for(const title of ['임금 협상 타결','임금협상 최종 타결','노사 최종 합의']) {
+  const bare=classify(title);assert.notEqual(bare.statusCode,'S7',title);
+  const voted=classify(title,'한화오션 노사는 임단협 잠정합의안을 가결했다.\n노사는 다음 주 조인식을 개최할 예정이다.');
+  assert.equal(voted.statusCode,'S6',title);
+  const signed=classify(title,'한화오션 노사는 임단협 잠정합의안을 가결했다.\n노사는 임금 협약에 서명했다.');
+  assert.equal(signed.statusCode,'S7',title);
+ }
+});
+test('signing a tentative proposal is not execution of the final agreement',()=>{
+ const c=classify('임단협 잠정합의안에 서명했다...내달 인준투표');
+ assert.notEqual(c.statusCode,'S7');
+});
+test('commas between vote percentages do not sever the agreement from the result',()=>{
+ const body='한화오션 노조는 잠정 합의안을 놓고 전체 조합원 찬반 투표를 한 결과 찬성 65.01%, 반대 34.99%로 가결됐다고 밝혔다.';
+ assert.equal(classify('임금 협상 타결',body).statusCode,'S6');
+});

@@ -18,11 +18,19 @@ export function agreementFollowUps(records, today) {
 }
 export function followUpQueries(company, target) {
   if (!target) return [];
-  return [
-    `${company.name} 임단협 (가결 OR 부결 OR 인준 OR 재투표) after:${target.since}`,
-    `${company.name} (임금협약 OR 단체협약 OR 임단협) (조인식 OR 체결 OR 타결) after:${target.since}`,
-    `${company.name} (재교섭 OR 재협상 OR 잠정합의) after:${target.since}`,
+  // Google after: is exclusive; include results published on the agreement day.
+  const after = new Date(Date.parse(target.since)-86400000).toISOString().slice(0,10);
+  const subject = `${company.name} ${target.bargainingYear ?? ''}`.trim();
+  const queries = [
+    `${subject} (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:${after}`,
+    `${subject} (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:${after}`,
+    `${subject} (재교섭 OR 재협상 OR 잠정합의) after:${after}`,
   ];
+  if (target.days >= 10) queries.push(
+    `${company.name} ${target.unionName ?? '노동조합'} ${target.bargainingYear ?? ''} (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:${after}`,
+    `${subject} (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:${after}`,
+  );
+  return queries;
 }
 export function prioritizeFollowUps(pending, targets, limit) {
   const remaining=new Set(pending), queues=targets.map(t=>pending.filter(e=>

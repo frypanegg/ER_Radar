@@ -12,7 +12,7 @@ function article(title,body='',id='hanwha-ocean') {
 test('unfinished agreements are followed daily, including old S6, without advancing on age',()=>{
  const records=[{companyId:'a',stage:'S5',eventDate:'2026-09-10'},{companyId:'b',stage:'S6',eventDate:'2026-11-22'},{companyId:'c',stage:'S7',eventDate:'2026-09-10'}];
  const targets=agreementFollowUps(records,'2026-11-24');assert.equal(targets.length,2);assert.equal(targets[0].overdue,true);assert.equal(targets[1].overdue,false);assert.equal(records[0].stage,'S5');
- assert.ok(followUpQueries({name:'테스트'},targets[0]).every(q=>q.includes('after:2026-09-10')));
+ assert.ok(followUpQueries({name:'테스트'},targets[0]).every(q=>q.includes('after:2026-09-09')));
 });
 test('old unknown follow-up evidence gets a fair share of publisher verification',()=>{
  const entry=(id,date,title,status)=>({record:{publishedAt:date,title},classification:{classification:{companies:[{companyId:id}],statusCode:status}}});
@@ -113,4 +113,17 @@ test('historical collection is year scoped, bounded, and records source failures
  fetchNews:async()=>[{title:'기아 2022년 임단협 합의안 가결',publishedAt:'2023-01-02',url:'https://example.com/a'},{title:'기아 2026년 임단협 합의안 가결',publishedAt:'2026-11-25',url:'https://example.com/b'}],
  resolveArticle:async()=>{attempts++;return {status:'UNREACHABLE'};},classify:()=>{throw new Error('Unverified article must not be classified');}});
  assert.equal(attempts,1);assert.equal(result.articles.length,0);assert.equal(result.reviews[0].bargainingYear,2022);assert.deepEqual(result.reviews[0].errors,['UNREACHABLE']);
+});
+test('overdue follow-up includes the same day, named union and explicit bargaining year',()=>{
+ const queries=followUpQueries({name:'대한항공'},{since:'2024-08-09',days:800,bargainingYear:2024,unionName:'대한항공 조종사노동조합'});
+ assert.equal(queries.length,5);
+ assert.ok(queries.every(q=>q.includes('after:2024-08-08')&&q.includes('2024')));
+ assert.ok(queries.some(q=>q.includes('조종사노동조합')&&q.includes('투표결과')));
+ assert.ok(queries.some(q=>q.includes('서명')));
+});
+test('official union image result is retained for attachment verification, not inferred from its heading',async()=>{
+ const {parseUnionNotice}=await import('../scripts/collect-union-follow-ups.mjs');
+ const notice=parseUnionNotice('<h2 class="article-view-title">2025년 임단협 잠정합의안 개표 결과</h2><span class="article-view-date">2026.01.15</span><!-- 글 본문 --><div><img src="http://www.stlu.kr/upload/ckeditor/result.jpg"></div><!-- 이전/다음글 -->','stlu');
+ assert.equal(notice.date,'2026-01-15');assert.equal(notice.body,'');assert.equal(notice.attachments.length,1);
+ assert.match(notice.title,/2025년/);
 });

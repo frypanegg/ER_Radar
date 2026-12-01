@@ -185,6 +185,11 @@ export function buildReport({
     }
   }
 
+  const attachments = (stats?.officialFollowUps ?? []).flatMap(r=>r.attachmentReviews ?? []);
+  if (attachments.length) {
+    lines.push("", "■ 공식 노조 결과 공고 · 이미지/첨부 확인 필요");
+    for (const item of attachments) lines.push(`  · ${item.title} (${item.date})\n    ${item.url}`);
+  }
   if (stats) {
     lines.push("");
     lines.push("■ 수집 지표");

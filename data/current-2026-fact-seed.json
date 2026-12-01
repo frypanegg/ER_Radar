@@ -633,19 +633,19 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2026,
       "agreementType": "WAGE",
-      "stage": "S5",
-      "eventDate": "2026-08-05",
-      "title": "파업 사태 넘은 카카오, 임금협상 잠정합의...찬반투표 돌입",
-      "factSummary": "진일보 | 전남일보 제목 기준 잠정합의·투표 진행 확인 · 원문 URL 검증 완료 · 본문 인용 없음 · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
+      "stage": "S6",
+      "eventDate": "2026-08-07",
+      "title": "카카오 노사 임금협약안 가결",
+      "factSummary": "조합원 투표에서 2026년 임금협약안 가결 확인. 보도 당시 조인식 날짜는 미정으로 서명 완료와 구분한다.",
       "unionName": "전국화학섬유식품산업노동조합 카카오지회",
       "directEmploymentEvidence": "원문은 카카오와 화섬식품노조 카카오지회를 임금협상 당사자로 적시하고, 판교 본사에서 카카오 소속 직원이 참여한 파업을 같은 교섭의 경과로 기술한다.",
-      "sourceUrl": "https://jnilbo.com/news/articleView.html?idxno=90000054809",
-      "sourceName": "진일보 | 전남일보",
+      "sourceUrl": "https://www.donga.com/news/Society/article/all/20260807/134438155/1",
+      "sourceName": "동아일보",
       "sourceTier": "B",
-      "confidence": 0.8,
+      "confidence": 0.95,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "includeInPrimaryDashboard": true,
-      "annotation": "2026-10-29 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
+      "annotation": "2026-12-02 후속 원문 검증 · 투표 결과와 서명 구분",
       "flowEvents": [
         {
           "date": "2026-06-10",
@@ -674,19 +674,26 @@
           "label": "합의·투표 경과 확인 · 가결 미확인",
           "summary": "진일보 | 전남일보 제목 기준 잠정합의·투표 진행 확인 · 원문 URL 검증 완료 · 본문 인용 없음 · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
           "sourceUrl": "https://jnilbo.com/news/articleView.html?idxno=90000054809"
+        },
+        {
+          "date": "2026-08-07",
+          "stage": "S6",
+          "label": "카카오 노사 임금협약안 가결",
+          "summary": "조합원 투표에서 2026년 임금협약안 가결 확인. 보도 당시 조인식 날짜는 미정으로 서명 완료와 구분한다.",
+          "sourceUrl": "https://www.donga.com/news/Society/article/all/20260807/134438155/1"
         }
       ],
       "id": "kakao:2026:WAGE:2026-07-30",
-      "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
+      "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://jnilbo.com/news/articleView.html?idxno=90000054809",
+      "originalUrl": "https://www.donga.com/news/Society/article/all/20260807/134438155/1",
       "agreementTypeEvidence": "카카오 2026년 임금협상 잠정합의 두 차례 파업을 거친 뒤 노사가 임금협상 잠정합의안을 도출했다고 보도됐다. 조합원 찬반투표 결과는 원문에서 확인되지 않는다.",
       "autoUpdatedAt": "2026-10-28T21:37:41.175Z",
       "stageEvidence": {
         "companyId": "kakao",
-        "text": "파업 사태 넘은 카카오, 임금협상 잠정합의...찬반투표 돌입",
-        "topic": null,
-        "basis": "title_signals"
+        "text": "조합원 투표에서 2026년 임금협약안 가결 확인. 보도 당시 조인식 날짜는 미정으로 서명 완료와 구분한다.",
+        "topic": "agreement_ratified",
+        "basis": "publisher_body_subject_predicate"
       },
       "stageDefinitionReview": {
         "version": 2,
@@ -695,8 +702,7 @@
         "sourceEventDate": "2026-08-05",
         "previousStage": "S6",
         "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
-      },
-      "followUpStatus": "노사 합의 보도 확인 · 가결·체결 여부 별도 확인"
+      }
     },
     {
       "recordId": "gm-korea-2026-integrated-ratification",
@@ -805,22 +811,22 @@
       "companyLegalName": "주식회사 포스코",
       "bargainingYear": 2026,
       "agreementType": "WAGE",
-      "stage": "S7",
-      "eventDate": "2026-11-29",
-      "title": "포스코 임금 협상 타결 소식에 포항시·시의회 \"환영\"",
-      "factSummary": "연합뉴스 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "stage": "S6",
+      "eventDate": "2026-11-28",
+      "title": "포스코 임금교섭 2차 잠정합의안 가결",
+      "factSummary": "11월 28일 조합원 투표 찬성률 65.01%로 가결. 타결 보도를 서명 완료로 해석했던 S7을 S6로 정정했다.",
       "unionName": "한국노총 전국금속노동조합연맹 포스코노동조합",
       "directEmployerId": "posco",
       "coveredWorkerRelation": "DIRECT",
       "directEmploymentEvidence": "포스코 공식 ESG 페이지는 포스코노동조합이 교섭창구 단일화 절차를 거쳐 단체교섭권을 행사하고, 포스코가 매년 임금교섭 및 2년 주기 단체교섭을 한다고 명시한다. 해당 설명은 포스코의 임직원·근로조건 문맥에서 제공된다.",
       "scopeEvidenceUrl": "https://sustainability.posco.co.kr/S91/S91F10/kor/cmspage.do?cmspreview=T&mmcd=1745995965009574",
-      "sourceUrl": "https://yna.co.kr/view/AKR20261129035300053",
-      "sourceName": "연합뉴스",
+      "sourceUrl": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261128_0003887210",
+      "sourceName": "뉴시스",
       "sourceTier": "B",
-      "confidence": 0.8,
+      "confidence": 0.95,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "includeInPrimaryDashboard": true,
-      "annotation": "2026-12-01 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
+      "annotation": "2026-12-02 후속 원문 검증 · 투표 결과와 서명 구분",
       "flowEvents": [
         {
           "date": "2026-06-16",
@@ -1036,9 +1042,9 @@
         },
         {
           "date": "2026-11-28",
-          "stage": "S7",
-          "label": "단체협약 체결",
-          "summary": "진일보 | 전남일보 보도 제목 기준 확인: 포스코 노사 임금협상 최종 타결...조합원 65% 찬성으로 가결",
+          "stage": "S6",
+          "label": "잠정합의안 가결 · 분류 정정",
+          "summary": "11월 28일 조합원 투표 찬성률 65.01%로 가결. 타결 보도를 서명 완료로 해석했던 S7을 S6로 정정했다.",
           "sourceUrl": "https://jnilbo.com/news/articleView.html?idxno=90000087564",
           "transitionEvidence": {
             "statusBasis": "stage_mapping",
@@ -1047,10 +1053,17 @@
           }
         },
         {
+          "date": "2026-11-28",
+          "stage": "S6",
+          "label": "포스코 임금교섭 2차 잠정합의안 가결",
+          "summary": "11월 28일 조합원 투표 찬성률 65.01%로 가결. 타결 보도를 서명 완료로 해석했던 S7을 S6로 정정했다.",
+          "sourceUrl": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261128_0003887210"
+        },
+        {
           "date": "2026-11-29",
-          "stage": "S7",
-          "label": "단체협약 체결",
-          "summary": "연합뉴스 보도 제목 기준 확인: 포스코 임금 협상 타결 소식에 포항시·시의회 \"환영\"",
+          "stage": "S6",
+          "label": "잠정합의안 가결 · 분류 정정",
+          "summary": "11월 28일 조합원 투표 찬성률 65.01%로 가결. 타결 보도를 서명 완료로 해석했던 S7을 S6로 정정했다.",
           "sourceUrl": "https://yna.co.kr/view/AKR20261129035300053",
           "transitionEvidence": {
             "statusBasis": "stage_mapping",
@@ -1060,18 +1073,26 @@
         }
       ],
       "id": "posco:2026:WAGE:2026-07-27",
-      "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
+      "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://yna.co.kr/view/AKR20261129035300053",
+      "originalUrl": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261128_0003887210",
       "agreementTypeEvidence": "포스코 2026년 임금협상 중노위 조정 신청 포스코노동조합은 7월 23일 본교섭 결렬 뒤 7월 27일 중앙노동위원회에 노동쟁의 조정을 신청했다. 기사상 미합의 쟁점은 임금·복지와 현장 안전, 인력·설비 문제이며, 조정 기간에도 교섭을 이어갈 수 있다고 밝혔다.",
       "autoUpdatedAt": "2026-11-30T17:34:47.950Z",
       "stageEvidence": {
         "companyId": "posco",
-        "text": "포스코 임금 협상 타결 소식에 포항시·시의회 \"환영\"",
-        "topic": null,
-        "basis": "title_signals"
+        "text": "11월 28일 조합원 투표 찬성률 65.01%로 가결. 타결 보도를 서명 완료로 해석했던 S7을 S6로 정정했다.",
+        "topic": "agreement_ratified",
+        "basis": "publisher_body_subject_predicate"
       },
-      "sourcePublishedAt": "2026-11-29T05:56:49.000Z"
+      "sourcePublishedAt": "2026-11-29T05:56:49.000Z",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-02",
+        "previousStage": "S7",
+        "sourceEventDate": "2026-11-29",
+        "sourceUrl": "https://yna.co.kr/view/AKR20261129035300053",
+        "reason": "11월 28일 조합원 투표 찬성률 65.01%로 가결. 타결 보도를 서명 완료로 해석했던 S7을 S6로 정정했다."
+      }
     },
     {
       "companyId": "hanwha-ocean",
@@ -2984,23 +3005,23 @@
       "directEmployerId": "gm-korea",
       "bargainingYear": 2025,
       "agreementType": "WAGE",
-      "stage": "S7",
+      "stage": "S6",
       "eventDate": "2025-09-23",
-      "title": "한국GM 노사 임금 교섭 타결...기본급 9만5천원 인상·1750만원 성과급",
-      "factSummary": "지디넷코리아 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "title": "한국GM 2025년 임금교섭 잠정합의안 가결",
+      "factSummary": "9월 23일 잠정합의안 찬반투표 66.5% 찬성으로 가결. 기사에 서명 완료 근거는 없어 S7을 S6로 정정했다.",
       "unionName": "전국금속노동조합 한국GM지부",
       "directEmploymentEvidence": "사건 원문은 한국GM과 한국GM지부의 임금협상을 식별한다. 본 데이터는 직접고용 회사 교섭으로 한정하고 하청·물류노조 사건은 감사기록으로 분리한다.",
       "scopeEvidenceUrl": "https://www.gmno.or.kr/m/bbs/bu_info4_02.php",
       "sourceUrl": "https://zdnet.co.kr/view/?no=20250923160544",
-      "sourceName": "지디넷코리아",
+      "sourceName": "ZDNet Korea",
       "sourceTier": "B",
-      "confidence": 0.8,
+      "confidence": 0.95,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "coveredWorkerRelation": "DIRECT",
       "includeInPrimaryDashboard": true,
-      "annotation": "2026-11-27 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
+      "annotation": "2026-12-02 후속 원문 검증 · 투표 결과와 서명 구분",
       "id": "gm-korea-2025-wage-ratification",
-      "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
+      "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
       "originalUrl": "https://zdnet.co.kr/view/?no=20250923160544",
       "flowEvents": [
@@ -3027,26 +3048,41 @@
         },
         {
           "date": "2025-09-23",
-          "stage": "S7",
-          "label": "단체협약 체결",
-          "summary": "지디넷코리아 보도 제목 기준 확인: 한국GM 노사 임금 교섭 타결...기본급 9만5천원 인상·1750만원 성과급",
+          "stage": "S6",
+          "label": "잠정합의안 가결 · 분류 정정",
+          "summary": "9월 23일 잠정합의안 찬반투표 66.5% 찬성으로 가결. 기사에 서명 완료 근거는 없어 S7을 S6로 정정했다.",
           "sourceUrl": "https://zdnet.co.kr/view/?no=20250923160544",
           "transitionEvidence": {
             "statusBasis": "stage_mapping",
             "eventType": "stage_update",
             "sourceVerified": true
           }
+        },
+        {
+          "date": "2025-09-23",
+          "stage": "S6",
+          "label": "한국GM 2025년 임금교섭 잠정합의안 가결",
+          "summary": "9월 23일 잠정합의안 찬반투표 66.5% 찬성으로 가결. 기사에 서명 완료 근거는 없어 S7을 S6로 정정했다.",
+          "sourceUrl": "https://zdnet.co.kr/view/?no=20250923160544"
         }
       ],
       "sourcePublishedAt": "2025-09-23T07:00:00.000Z",
       "agreementTypeEvidence": "2025년 임금협상 잠정합의안 조합원 가결 전국금속노조 한국GM지부는 2025년 임금협상 잠정합의안이 조합원 투표에서 찬성 66.5%로 통과돼 4개월 교섭을 마무리했다고 밝혔다.",
       "stageEvidence": {
         "companyId": "gm-korea",
-        "text": "한국GM 노사 임금 교섭 타결...기본급 9만5천원 인상·1750만원 성과급",
-        "topic": null,
-        "basis": "title_signals"
+        "text": "9월 23일 잠정합의안 찬반투표 66.5% 찬성으로 가결. 기사에 서명 완료 근거는 없어 S7을 S6로 정정했다.",
+        "topic": "agreement_ratified",
+        "basis": "publisher_body_subject_predicate"
       },
-      "autoUpdatedAt": "2026-11-26T15:54:48.954Z"
+      "autoUpdatedAt": "2026-11-26T15:54:48.954Z",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-02",
+        "previousStage": "S7",
+        "sourceEventDate": "2025-09-23",
+        "sourceUrl": "https://zdnet.co.kr/view/?no=20250923160544",
+        "reason": "9월 23일 잠정합의안 찬반투표 66.5% 찬성으로 가결. 기사에 서명 완료 근거는 없어 S7을 S6로 정정했다."
+      }
     },
     {
       "recordId": "hanwha-ocean-2024-integrated-ratification",
@@ -3403,6 +3439,290 @@
         "basis": "title_subject_predicate"
       },
       "autoUpdatedAt": "2026-11-25T00:23:17.092Z"
+    },
+    {
+      "companyId": "seoul-metro",
+      "companyLegalName": "서울교통공사",
+      "directEmployerId": "seoul-metro",
+      "coveredWorkerRelation": "DIRECT",
+      "bargainingYear": 2021,
+      "agreementType": "INTEGRATED",
+      "stage": "S6",
+      "eventDate": "2021-10-15",
+      "title": "서울교통공사 2021년 임단협 잠정합의안 가결",
+      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2021년 임단협 잠정합의안 찬성 68.8%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+      "unionName": "서울교통공사노조",
+      "agreementTypeEvidence": "서울교통공사 노사가 재정위기 극복을 위한 노사특별합의서를 쓰고 임금·단체협약에 합의했다고 보도됐다.",
+      "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 노조를 교섭 당사자로 적시하고, 합의 내용도 공사 직원의 구조조정 여부다.",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=3596",
+      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
+      "sourceTier": "A",
+      "confidence": 0.99,
+      "scopeClassification": "PRIMARY_DIRECT_UNION",
+      "includeInPrimaryDashboard": true,
+      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
+      "id": "seoul-metro:2021:INTEGRATED:2021-09-13:https://www.labortoday.co.kr/news/articleView.html?idxno=204979",
+      "factualStatus": "VERIFIED_SOURCE",
+      "scopeRuleVersion": "1.1.0",
+      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=3596",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.labortoday.co.kr/news/articleView.html?idxno=204979",
+        "sourceEventDate": "2021-09-13",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "flowEvents": [
+        {
+          "date": "2021-09-13",
+          "stage": "S5",
+          "label": "서울교통공사 2021년 임금·단체협약 합의",
+          "summary": "노사가 재정위기 극복을 위한 노사특별합의서에서 강제적 구조조정을 하지 않기로 하고 예고했던 파업을 철회하면서 임금·단체협약에 합의했다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
+          "sourceUrl": "https://www.labortoday.co.kr/news/articleView.html?idxno=204979"
+        },
+        {
+          "date": "2021-10-15",
+          "stage": "S6",
+          "label": "서울교통공사 2021년 임단협 잠정합의안 가결",
+          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2021년 임단협 잠정합의안 찬성 68.8%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=3596"
+        }
+      ],
+      "stageEvidence": {
+        "companyId": "seoul-metro",
+        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2021년 임단협 잠정합의안 찬성 68.8%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+        "topic": "agreement_ratified",
+        "basis": "official_union_result_image"
+      }
+    },
+    {
+      "companyId": "seoul-metro",
+      "companyLegalName": "서울교통공사",
+      "directEmployerId": "seoul-metro",
+      "coveredWorkerRelation": "DIRECT",
+      "bargainingYear": 2022,
+      "agreementType": "INTEGRATED",
+      "stage": "S6",
+      "eventDate": "2022-12-26",
+      "title": "서울교통공사 2022년 임단협 잠정합의안 가결",
+      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2022년 임단협 잠정합의안 찬성 80.95%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+      "unionName": "서울교통공사노조",
+      "agreementTypeEvidence": "민주노총 서울교통공사노조와 한국노총 통합노조로 구성된 연합교섭단이 사측과 임단협 본교섭을 재개해 타결했다고 보도됐다.",
+      "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 양대 노조의 연합교섭단을 교섭 당사자로 적시한다.",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4287",
+      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
+      "sourceTier": "A",
+      "confidence": 0.99,
+      "scopeClassification": "PRIMARY_DIRECT_UNION",
+      "includeInPrimaryDashboard": true,
+      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
+      "id": "seoul-metro:2022:INTEGRATED:2022-12-01:https://www.munhwa.com/article/11331085",
+      "factualStatus": "VERIFIED_SOURCE",
+      "scopeRuleVersion": "1.1.0",
+      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=4287",
+      "flowEvents": [
+        {
+          "date": "2022-11-30",
+          "stage": "S4",
+          "label": "총파업 돌입",
+          "summary": "양대 노조 연합교섭단이 하루 총파업에 들어갔다.",
+          "sourceUrl": "https://www.munhwa.com/article/11331085"
+        },
+        {
+          "date": "2022-12-01",
+          "stage": "S5",
+          "label": "합의·투표 경과 확인 · 가결 미확인",
+          "summary": "11월 30일 하루 파업 뒤 자정을 넘겨 노사가 임단협 본교섭을 타결했고, 강제적 구조조정을 하지 않기로 하며 2021년 9월 노사특별합의를 유지하기로 했다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
+          "sourceUrl": "https://www.munhwa.com/article/11331085"
+        },
+        {
+          "date": "2022-12-26",
+          "stage": "S6",
+          "label": "서울교통공사 2022년 임단협 잠정합의안 가결",
+          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2022년 임단협 잠정합의안 찬성 80.95%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4287"
+        }
+      ],
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.munhwa.com/article/11331085",
+        "sourceEventDate": "2022-12-01",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "stageEvidence": {
+        "companyId": "seoul-metro",
+        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2022년 임단협 잠정합의안 찬성 80.95%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+        "topic": "agreement_ratified",
+        "basis": "official_union_result_image"
+      }
+    },
+    {
+      "companyLegalName": "서울교통공사",
+      "directEmployerId": "seoul-metro",
+      "coveredWorkerRelation": "DIRECT",
+      "companyId": "seoul-metro",
+      "unionName": "서울교통공사 노동조합",
+      "directEmploymentEvidence": "노동조합 공식 소식지는 서울교통공사 소속 직원으로 구성된 노동조합을 회사와의 교섭 당사자로 적시한다.",
+      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
+      "sourceTier": "A",
+      "scopeClassification": "PRIMARY_DIRECT_UNION",
+      "includeInPrimaryDashboard": true,
+      "bargainingYear": 2023,
+      "agreementType": "CBA",
+      "stage": "S6",
+      "eventDate": "2023-12-18",
+      "title": "서울교통공사 2023년 임단협 잠정합의안 가결",
+      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2023년 임단협 잠정합의안 찬성 76.0%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4664",
+      "confidence": 0.99,
+      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
+      "id": "seoul-metro:2023:CBA:2023-11-27:http://www.stlu.kr/content/news/news_read.php?id=4647",
+      "factualStatus": "VERIFIED_SOURCE",
+      "scopeRuleVersion": "1.1.0",
+      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=4664",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4647",
+        "sourceEventDate": "2023-11-27",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "flowEvents": [
+        {
+          "date": "2023-11-27",
+          "stage": "S5",
+          "label": "서울교통공사 2023년 단체협약 타결",
+          "summary": "노동조합 소식지 22호에 23년도 단체협약 타결이 게시됐다. 직전 호에는 교섭 결렬이 게시됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4647"
+        },
+        {
+          "date": "2023-12-18",
+          "stage": "S6",
+          "label": "서울교통공사 2023년 임단협 잠정합의안 가결",
+          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2023년 임단협 잠정합의안 찬성 76.0%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4664"
+        }
+      ],
+      "stageEvidence": {
+        "companyId": "seoul-metro",
+        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2023년 임단협 잠정합의안 찬성 76.0%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+        "topic": "agreement_ratified",
+        "basis": "official_union_result_image"
+      }
+    },
+    {
+      "companyId": "seoul-metro",
+      "companyLegalName": "서울교통공사",
+      "directEmployerId": "seoul-metro",
+      "coveredWorkerRelation": "DIRECT",
+      "bargainingYear": 2024,
+      "agreementType": "INTEGRATED",
+      "stage": "S6",
+      "eventDate": "2025-01-06",
+      "title": "서울교통공사 2024년 임단협 잠정합의안 가결",
+      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2024년 임단협 잠정합의안 찬성 70.25%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다. 공고 본문 투표연도에 2024년 오기가 있으나 게시일·하단 공고일은 2025-01-06으로 일치한다.",
+      "unionName": "서울교통공사 노동조합 등 공동 교섭단",
+      "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 노동조합을 교섭 당사자로 적시한다.",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5063",
+      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
+      "sourceTier": "A",
+      "confidence": 0.99,
+      "scopeClassification": "PRIMARY_DIRECT_UNION",
+      "includeInPrimaryDashboard": true,
+      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
+      "id": "seoul-metro:2024:INTEGRATED:2024-12-06:https://www.khan.co.kr/article/202412060706001",
+      "factualStatus": "VERIFIED_SOURCE",
+      "scopeRuleVersion": "1.1.0",
+      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=5063",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.khan.co.kr/article/202412060706001",
+        "sourceEventDate": "2024-12-06",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "flowEvents": [
+        {
+          "date": "2024-12-06",
+          "stage": "S5",
+          "label": "서울교통공사 2024년 임금·단체협약 타결",
+          "summary": "노사가 밤샘 교섭 끝에 임단협에 합의해 예정됐던 파업이 철회됐다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
+          "sourceUrl": "https://www.khan.co.kr/article/202412060706001"
+        },
+        {
+          "date": "2025-01-06",
+          "stage": "S6",
+          "label": "서울교통공사 2024년 임단협 잠정합의안 가결",
+          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2024년 임단협 잠정합의안 찬성 70.25%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다. 공고 본문 투표연도에 2024년 오기가 있으나 게시일·하단 공고일은 2025-01-06으로 일치한다.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5063"
+        }
+      ],
+      "stageEvidence": {
+        "companyId": "seoul-metro",
+        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2024년 임단협 잠정합의안 찬성 70.25%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다. 공고 본문 투표연도에 2024년 오기가 있으나 게시일·하단 공고일은 2025-01-06으로 일치한다.",
+        "topic": "agreement_ratified",
+        "basis": "official_union_result_image"
+      }
+    },
+    {
+      "companyId": "seoul-metro",
+      "companyLegalName": "서울교통공사",
+      "directEmployerId": "seoul-metro",
+      "coveredWorkerRelation": "DIRECT",
+      "bargainingYear": 2025,
+      "agreementType": "INTEGRATED",
+      "stage": "S6",
+      "eventDate": "2026-01-15",
+      "title": "서울교통공사 2025년 임단협 잠정합의안 가결",
+      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2025년 임단협 잠정합의안 찬성 91.46%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+      "unionName": "서울교통공사 노동조합",
+      "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 제1노조를 교섭 당사자로 적시한다.",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5283",
+      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
+      "sourceTier": "A",
+      "confidence": 0.99,
+      "scopeClassification": "PRIMARY_DIRECT_UNION",
+      "includeInPrimaryDashboard": true,
+      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
+      "id": "seoul-metro:2025:INTEGRATED:2025-12-12:https://www.seoul.co.kr/news/society/2025/12/12/20251212500007",
+      "factualStatus": "VERIFIED_SOURCE",
+      "scopeRuleVersion": "1.1.0",
+      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=5283",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.seoul.co.kr/news/society/2025/12/12/20251212500007",
+        "sourceEventDate": "2025-12-12",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "flowEvents": [
+        {
+          "date": "2025-12-12",
+          "stage": "S5",
+          "label": "서울교통공사 2025년 임금·단체협약 타결",
+          "summary": "제1노조가 임단협을 타결하면서 예고된 파업이 철회됐다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
+          "sourceUrl": "https://www.seoul.co.kr/news/society/2025/12/12/20251212500007"
+        },
+        {
+          "date": "2026-01-15",
+          "stage": "S6",
+          "label": "서울교통공사 2025년 임단협 잠정합의안 가결",
+          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2025년 임단협 잠정합의안 찬성 91.46%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5283"
+        }
+      ],
+      "stageEvidence": {
+        "companyId": "seoul-metro",
+        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2025년 임단협 잠정합의안 찬성 91.46%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+        "topic": "agreement_ratified",
+        "basis": "official_union_result_image"
+      }
     }
   ]
 }
