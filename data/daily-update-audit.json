@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-12-01T16:49:58.147Z",
+      "kstDate": "2026-12-02",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-12-02",
+      "primarySource": "google",
+      "consideredArticles": 831,
+      "appliedCount": 1,
+      "skippedCount": 830,
+      "applied": [
+        {
+          "companyId": "hanwha-ocean",
+          "bargainingYear": 2024,
+          "companyLegalName": "한화오션 주식회사",
+          "previousStage": "S6",
+          "previousEventDate": "2024-10-09",
+          "nextStage": "S7",
+          "nextEventDate": "2024-10-13",
+          "sourceUrl": "https://www.busan.com/view/busan/view.php?code=2024101310350902933",
+          "sourceName": "부산일보",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        }
+      ],
+      "skippedReasonCounts": {
+        "not_eligible_for_status_aggregation": 400,
+        "scope_excluded": 227,
+        "retain_main_state": 8,
+        "not_newer_than_recorded_event": 187,
+        "stage_downgrade_without_explicit_evidence": 3,
+        "settled_record_needs_equal_grade_evidence": 5
+      }
+    },
+    {
       "runAt": "2026-11-30T17:34:47.951Z",
       "kstDate": "2026-12-01",
       "ruleVersion": "1.2.0",
@@ -1828,38 +1861,6 @@
         "not_newer_than_recorded_event": 194,
         "stage_downgrade_without_explicit_evidence": 1,
         "settled_record_needs_equal_grade_evidence": 1
-      }
-    },
-    {
-      "runAt": "2026-10-04T21:37:30.792Z",
-      "kstDate": "2026-10-05",
-      "ruleVersion": "1.2.0",
-      "batchKstDate": "2026-10-05",
-      "primarySource": "google",
-      "consideredArticles": 695,
-      "appliedCount": 1,
-      "skippedCount": 694,
-      "applied": [
-        {
-          "companyId": "hd-hyundai-heavy-industries",
-          "companyLegalName": "HD현대중공업 주식회사",
-          "previousStage": "S5",
-          "previousEventDate": "2026-09-30",
-          "nextStage": "S5",
-          "nextEventDate": "2026-10-01",
-          "sourceUrl": "https://newspim.com/news/view/20261001000505",
-          "sourceName": "뉴스핌",
-          "confidence": 0.8,
-          "eventsApplied": 1
-        }
-      ],
-      "skippedReasonCounts": {
-        "not_eligible_for_status_aggregation": 265,
-        "scope_excluded": 223,
-        "retain_main_state": 7,
-        "stage_unknown": 4,
-        "not_newer_than_recorded_event": 193,
-        "settled_record_needs_equal_grade_evidence": 2
       }
     }
   ]
