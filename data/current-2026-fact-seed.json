@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "추적 법인 2026년 교섭현황",
   "locale": "ko-KR",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "coverageYear": 2026,
   "publicationPolicy": {
     "primaryUnionScope": "원청 법인 직접고용 노조 교섭만 공개 데이터에 포함한다.",
@@ -811,22 +811,22 @@
       "companyLegalName": "주식회사 포스코",
       "bargainingYear": 2026,
       "agreementType": "WAGE",
-      "stage": "S6",
-      "eventDate": "2026-11-28",
-      "title": "포스코 임금교섭 2차 잠정합의안 가결",
-      "factSummary": "11월 28일 조합원 투표 찬성률 65.01%로 가결. 타결 보도를 서명 완료로 해석했던 S7을 S6로 정정했다.",
+      "stage": "S7",
+      "eventDate": "2026-12-02",
+      "title": "포스코 노사, 단체교섭 조인식...5개월 만에 협상 마무리",
+      "factSummary": "FETV 제목 기준 단체협약 체결 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "한국노총 전국금속노동조합연맹 포스코노동조합",
       "directEmployerId": "posco",
       "coveredWorkerRelation": "DIRECT",
       "directEmploymentEvidence": "포스코 공식 ESG 페이지는 포스코노동조합이 교섭창구 단일화 절차를 거쳐 단체교섭권을 행사하고, 포스코가 매년 임금교섭 및 2년 주기 단체교섭을 한다고 명시한다. 해당 설명은 포스코의 임직원·근로조건 문맥에서 제공된다.",
       "scopeEvidenceUrl": "https://sustainability.posco.co.kr/S91/S91F10/kor/cmspage.do?cmspreview=T&mmcd=1745995965009574",
-      "sourceUrl": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261128_0003887210",
-      "sourceName": "뉴시스",
+      "sourceUrl": "https://fetv.co.kr/news/articleView.html?idxno=314682",
+      "sourceName": "FETV",
       "sourceTier": "B",
-      "confidence": 0.95,
+      "confidence": 0.86,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "includeInPrimaryDashboard": true,
-      "annotation": "2026-12-02 후속 원문 검증 · 투표 결과와 서명 구분",
+      "annotation": "2026-12-03 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
       "flowEvents": [
         {
           "date": "2026-06-16",
@@ -1070,21 +1070,33 @@
             "eventType": "stage_update",
             "sourceVerified": true
           }
+        },
+        {
+          "date": "2026-12-02",
+          "stage": "S7",
+          "label": "단체협약 체결",
+          "summary": "FETV 보도 제목 기준 확인: 포스코 노사, 단체교섭 조인식...5개월 만에 협상 마무리",
+          "sourceUrl": "https://fetv.co.kr/news/articleView.html?idxno=314682",
+          "transitionEvidence": {
+            "statusBasis": "explicit_status_signal",
+            "eventType": "stage_update",
+            "sourceVerified": true
+          }
         }
       ],
       "id": "posco:2026:WAGE:2026-07-27",
-      "factualStatus": "VERIFIED_SOURCE",
+      "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261128_0003887210",
+      "originalUrl": "https://fetv.co.kr/news/articleView.html?idxno=314682",
       "agreementTypeEvidence": "포스코 2026년 임금협상 중노위 조정 신청 포스코노동조합은 7월 23일 본교섭 결렬 뒤 7월 27일 중앙노동위원회에 노동쟁의 조정을 신청했다. 기사상 미합의 쟁점은 임금·복지와 현장 안전, 인력·설비 문제이며, 조정 기간에도 교섭을 이어갈 수 있다고 밝혔다.",
-      "autoUpdatedAt": "2026-11-30T17:34:47.950Z",
+      "autoUpdatedAt": "2026-12-02T17:19:21.390Z",
       "stageEvidence": {
         "companyId": "posco",
-        "text": "11월 28일 조합원 투표 찬성률 65.01%로 가결. 타결 보도를 서명 완료로 해석했던 S7을 S6로 정정했다.",
-        "topic": "agreement_ratified",
-        "basis": "publisher_body_subject_predicate"
+        "text": "포스코 노사, 단체교섭 조인식...5개월 만에 협상 마무리",
+        "topic": null,
+        "basis": "title_signals"
       },
-      "sourcePublishedAt": "2026-11-29T05:56:49.000Z",
+      "sourcePublishedAt": "2026-12-02T08:39:35.000Z",
       "stageDefinitionReview": {
         "version": 2,
         "reviewedAt": "2026-12-02",
@@ -2260,12 +2272,15 @@
       "companyName": "엘지디스플레이 주식회사",
       "stage": "S5",
       "since": "2021-03-18",
-      "days": 2084,
+      "days": 2085,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "LG디스플레이 2021 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2021-03-18",
-        "LG디스플레이 2021 (재교섭 OR 재협상 OR 타결) after:2021-03-18"
+        "LG디스플레이 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-03-17",
+        "LG디스플레이 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-03-17",
+        "LG디스플레이 2021 (재교섭 OR 재협상 OR 잠정합의) after:2021-03-17",
+        "LG디스플레이 LG디스플레이 노동조합 2021 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2021-03-17",
+        "LG디스플레이 2021 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2021-03-17"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2280,12 +2295,15 @@
       "companyName": "SK하이닉스 주식회사",
       "stage": "S6",
       "since": "2021-06-11",
-      "days": 1999,
+      "days": 2000,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "SK하이닉스 2021 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2021-06-11",
-        "SK하이닉스 2021 (재교섭 OR 재협상 OR 타결) after:2021-06-11"
+        "SK하이닉스 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-06-10",
+        "SK하이닉스 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-06-10",
+        "SK하이닉스 2021 (재교섭 OR 재협상 OR 잠정합의) after:2021-06-10",
+        "SK하이닉스 SK하이닉스 이천·청주사업장 전임직 노동조합 2021 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2021-06-10",
+        "SK하이닉스 2021 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2021-06-10"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2300,12 +2318,15 @@
       "companyName": "기아 주식회사",
       "stage": "S6",
       "since": "2021-08-27",
-      "days": 1922,
+      "days": 1923,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "기아 2021 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2021-08-27",
-        "기아 2021 (재교섭 OR 재협상 OR 타결) after:2021-08-27"
+        "기아 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-08-26",
+        "기아 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-08-26",
+        "기아 2021 (재교섭 OR 재협상 OR 잠정합의) after:2021-08-26",
+        "기아 기아 노동조합(원문 표기: 기아 노조) 2021 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2021-08-26",
+        "기아 2021 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2021-08-26"
       ],
       "candidates": 1,
       "verified": 1,
@@ -2318,14 +2339,17 @@
       "unionName": "서울교통공사노조",
       "companyId": "seoul-metro",
       "companyName": "서울교통공사",
-      "stage": "S5",
-      "since": "2021-09-13",
-      "days": 1905,
+      "stage": "S6",
+      "since": "2021-10-15",
+      "days": 1874,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "서울교통공사 2021 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2021-09-13",
-        "서울교통공사 2021 (재교섭 OR 재협상 OR 타결) after:2021-09-13"
+        "서울교통공사 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-10-14",
+        "서울교통공사 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-10-14",
+        "서울교통공사 2021 (재교섭 OR 재협상 OR 잠정합의) after:2021-10-14",
+        "서울교통공사 서울교통공사노조 2021 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2021-10-14",
+        "서울교통공사 2021 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2021-10-14"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2340,12 +2364,15 @@
       "companyName": "한국철도공사",
       "stage": "S6",
       "since": "2021-12-17",
-      "days": 1810,
+      "days": 1811,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "한국철도공사 2021 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2021-12-17",
-        "한국철도공사 2021 (재교섭 OR 재협상 OR 타결) after:2021-12-17"
+        "한국철도공사 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-12-16",
+        "한국철도공사 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-12-16",
+        "한국철도공사 2021 (재교섭 OR 재협상 OR 잠정합의) after:2021-12-16",
+        "한국철도공사 전국철도노동조합 2021 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2021-12-16",
+        "한국철도공사 2021 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2021-12-16"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2360,12 +2387,15 @@
       "companyName": "한화오션 주식회사",
       "stage": "S6",
       "since": "2022-04-19",
-      "days": 1687,
+      "days": 1688,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "한화오션 2021 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2022-04-19",
-        "한화오션 2021 (재교섭 OR 재협상 OR 타결) after:2022-04-19"
+        "한화오션 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-04-18",
+        "한화오션 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-04-18",
+        "한화오션 2021 (재교섭 OR 재협상 OR 잠정합의) after:2022-04-18",
+        "한화오션 전국금속노동조합 경남지부 대우조선지회 2021 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2022-04-18",
+        "한화오션 2021 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2022-04-18"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2380,12 +2410,15 @@
       "companyName": "주식회사 포스코",
       "stage": "S5",
       "since": "2022-08-25",
-      "days": 1559,
+      "days": 1560,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "포스코 2022 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2022-08-25",
-        "포스코 2022 (재교섭 OR 재협상 OR 타결) after:2022-08-25"
+        "포스코 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-08-24",
+        "포스코 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-08-24",
+        "포스코 2022 (재교섭 OR 재협상 OR 잠정합의) after:2022-08-24",
+        "포스코 포스코노동조합 2022 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2022-08-24",
+        "포스코 2022 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2022-08-24"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2400,12 +2433,15 @@
       "companyName": "금호타이어 주식회사",
       "stage": "S6",
       "since": "2022-09-29",
-      "days": 1524,
+      "days": 1525,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "금호타이어 2022 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2022-09-29",
-        "금호타이어 2022 (재교섭 OR 재협상 OR 타결) after:2022-09-29"
+        "금호타이어 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-09-28",
+        "금호타이어 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-09-28",
+        "금호타이어 2022 (재교섭 OR 재협상 OR 잠정합의) after:2022-09-28",
+        "금호타이어 전국금속노동조합 광주전남지부 금호타이어지회 2022 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2022-09-28",
+        "금호타이어 2022 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2022-09-28"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2420,36 +2456,19 @@
       "companyName": "기아 주식회사",
       "stage": "S6",
       "since": "2022-10-18",
-      "days": 1505,
+      "days": 1506,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "기아 2022 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2022-10-18",
-        "기아 2022 (재교섭 OR 재협상 OR 타결) after:2022-10-18"
+        "기아 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-10-17",
+        "기아 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-10-17",
+        "기아 2022 (재교섭 OR 재협상 OR 잠정합의) after:2022-10-17",
+        "기아 전국금속노동조합 기아자동차지부 2022 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2022-10-17",
+        "기아 2022 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2022-10-17"
       ],
       "candidates": 1,
       "verified": 1,
       "attempted": 1,
-      "errors": []
-    },
-    {
-      "recordId": "seoul-metro:2022:INTEGRATED:2022-12-01:https://www.munhwa.com/article/11331085",
-      "bargainingYear": 2022,
-      "unionName": "서울교통공사노조",
-      "companyId": "seoul-metro",
-      "companyName": "서울교통공사",
-      "stage": "S5",
-      "since": "2022-12-01",
-      "days": 1461,
-      "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
-      "queries": [
-        "서울교통공사 2022 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2022-12-01",
-        "서울교통공사 2022 (재교섭 OR 재협상 OR 타결) after:2022-12-01"
-      ],
-      "candidates": 0,
-      "verified": 0,
-      "attempted": 0,
       "errors": []
     },
     {
@@ -2460,12 +2479,15 @@
       "companyName": "한화오션 주식회사",
       "stage": "S6",
       "since": "2022-12-08",
-      "days": 1454,
+      "days": 1455,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "한화오션 2022 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2022-12-08",
-        "한화오션 2022 (재교섭 OR 재협상 OR 타결) after:2022-12-08"
+        "한화오션 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-12-07",
+        "한화오션 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-12-07",
+        "한화오션 2022 (재교섭 OR 재협상 OR 잠정합의) after:2022-12-07",
+        "한화오션 전국금속노동조합 경남지부 대우조선지회 2022 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2022-12-07",
+        "한화오션 2022 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2022-12-07"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2480,12 +2502,38 @@
       "companyName": "한국철도공사",
       "stage": "S6",
       "since": "2022-12-15",
-      "days": 1447,
+      "days": 1448,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "한국철도공사 2022 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2022-12-15",
-        "한국철도공사 2022 (재교섭 OR 재협상 OR 타결) after:2022-12-15"
+        "한국철도공사 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-12-14",
+        "한국철도공사 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-12-14",
+        "한국철도공사 2022 (재교섭 OR 재협상 OR 잠정합의) after:2022-12-14",
+        "한국철도공사 전국철도노동조합 2022 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2022-12-14",
+        "한국철도공사 2022 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2022-12-14"
+      ],
+      "candidates": 0,
+      "verified": 0,
+      "attempted": 0,
+      "errors": []
+    },
+    {
+      "recordId": "seoul-metro:2022:INTEGRATED:2022-12-01:https://www.munhwa.com/article/11331085",
+      "bargainingYear": 2022,
+      "unionName": "서울교통공사노조",
+      "companyId": "seoul-metro",
+      "companyName": "서울교통공사",
+      "stage": "S6",
+      "since": "2022-12-26",
+      "days": 1437,
+      "overdue": true,
+      "checkedAt": "2026-12-02T17:00:12.490Z",
+      "queries": [
+        "서울교통공사 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-12-25",
+        "서울교통공사 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-12-25",
+        "서울교통공사 2022 (재교섭 OR 재협상 OR 잠정합의) after:2022-12-25",
+        "서울교통공사 서울교통공사노조 2022 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2022-12-25",
+        "서울교통공사 2022 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2022-12-25"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2500,12 +2548,15 @@
       "companyName": "SK하이닉스 주식회사",
       "stage": "S6",
       "since": "2023-08-03",
-      "days": 1216,
+      "days": 1217,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "SK하이닉스 2023 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2023-08-03",
-        "SK하이닉스 2023 (재교섭 OR 재협상 OR 타결) after:2023-08-03"
+        "SK하이닉스 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-08-02",
+        "SK하이닉스 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-08-02",
+        "SK하이닉스 2023 (재교섭 OR 재협상 OR 잠정합의) after:2023-08-02",
+        "SK하이닉스 SK하이닉스 생산직 노동조합(원문 표기) 2023 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2023-08-02",
+        "SK하이닉스 2023 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2023-08-02"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2520,12 +2571,15 @@
       "companyName": "현대모비스 주식회사",
       "stage": "S6",
       "since": "2023-09-18",
-      "days": 1170,
+      "days": 1171,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "현대모비스 2023 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2023-09-18",
-        "현대모비스 2023 (재교섭 OR 재협상 OR 타결) after:2023-09-18"
+        "현대모비스 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-09-17",
+        "현대모비스 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-09-17",
+        "현대모비스 2023 (재교섭 OR 재협상 OR 잠정합의) after:2023-09-17",
+        "현대모비스 전국금속노동조합 현대자동차지부 모비스위원회 2023 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2023-09-17",
+        "현대모비스 2023 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2023-09-17"
       ],
       "candidates": 1,
       "verified": 1,
@@ -2540,12 +2594,15 @@
       "companyName": "한국지엠 주식회사",
       "stage": "S6",
       "since": "2023-09-26",
-      "days": 1162,
+      "days": 1163,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "한국GM 2023 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2023-09-26",
-        "한국GM 2023 (재교섭 OR 재협상 OR 타결) after:2023-09-26"
+        "한국GM 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-09-25",
+        "한국GM 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-09-25",
+        "한국GM 2023 (재교섭 OR 재협상 OR 잠정합의) after:2023-09-25",
+        "한국GM 전국금속노동조합 한국GM지부 2023 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2023-09-25",
+        "한국GM 2023 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2023-09-25"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2560,12 +2617,15 @@
       "companyName": "기아 주식회사",
       "stage": "S6",
       "since": "2023-10-20",
-      "days": 1138,
+      "days": 1139,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "기아 2023 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2023-10-20",
-        "기아 2023 (재교섭 OR 재협상 OR 타결) after:2023-10-20"
+        "기아 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-10-19",
+        "기아 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-10-19",
+        "기아 2023 (재교섭 OR 재협상 OR 잠정합의) after:2023-10-19",
+        "기아 기아 노동조합(원문 표기: 기아 노조) 2023 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2023-10-19",
+        "기아 2023 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2023-10-19"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2580,16 +2640,19 @@
       "companyName": "주식회사 포스코",
       "stage": "S6",
       "since": "2023-11-09",
-      "days": 1118,
+      "days": 1119,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "포스코 2023 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2023-11-09",
-        "포스코 2023 (재교섭 OR 재협상 OR 타결) after:2023-11-09"
+        "포스코 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-11-08",
+        "포스코 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-11-08",
+        "포스코 2023 (재교섭 OR 재협상 OR 잠정합의) after:2023-11-08",
+        "포스코 포스코노동조합 2023 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2023-11-08",
+        "포스코 2023 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2023-11-08"
       ],
-      "candidates": 0,
-      "verified": 0,
-      "attempted": 0,
+      "candidates": 1,
+      "verified": 1,
+      "attempted": 1,
       "errors": []
     },
     {
@@ -2598,14 +2661,17 @@
       "unionName": "서울교통공사 노동조합",
       "companyId": "seoul-metro",
       "companyName": "서울교통공사",
-      "stage": "S5",
-      "since": "2023-11-27",
-      "days": 1100,
+      "stage": "S6",
+      "since": "2023-12-18",
+      "days": 1080,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "서울교통공사 2023 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2023-11-27",
-        "서울교통공사 2023 (재교섭 OR 재협상 OR 타결) after:2023-11-27"
+        "서울교통공사 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-12-17",
+        "서울교통공사 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-12-17",
+        "서울교통공사 2023 (재교섭 OR 재협상 OR 잠정합의) after:2023-12-17",
+        "서울교통공사 서울교통공사 노동조합 2023 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2023-12-17",
+        "서울교통공사 2023 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2023-12-17"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2620,12 +2686,15 @@
       "companyName": "현대모비스 주식회사",
       "stage": "S6",
       "since": "2024-07-12",
-      "days": 872,
+      "days": 873,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "현대모비스 2024 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2024-07-12",
-        "현대모비스 2024 (재교섭 OR 재협상 OR 타결) after:2024-07-12"
+        "현대모비스 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-07-11",
+        "현대모비스 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-07-11",
+        "현대모비스 2024 (재교섭 OR 재협상 OR 잠정합의) after:2024-07-11",
+        "현대모비스 전국금속노동조합 현대자동차지부 모비스위원회 2024 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2024-07-11",
+        "현대모비스 2024 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2024-07-11"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2640,12 +2709,15 @@
       "companyName": "주식회사 대한항공",
       "stage": "S5",
       "since": "2024-08-09",
-      "days": 844,
+      "days": 845,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "대한항공 2024 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2024-08-09",
-        "대한항공 2024 (재교섭 OR 재협상 OR 타결) after:2024-08-09"
+        "대한항공 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-08-08",
+        "대한항공 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-08-08",
+        "대한항공 2024 (재교섭 OR 재협상 OR 잠정합의) after:2024-08-08",
+        "대한항공 대한항공조종사노동조합 2024 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2024-08-08",
+        "대한항공 2024 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2024-08-08"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2660,12 +2732,15 @@
       "companyName": "한국지엠 주식회사",
       "stage": "S6",
       "since": "2024-09-04",
-      "days": 818,
+      "days": 819,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "한국GM 2024 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2024-09-04",
-        "한국GM 2024 (재교섭 OR 재협상 OR 타결) after:2024-09-04"
+        "한국GM 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-09-03",
+        "한국GM 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-09-03",
+        "한국GM 2024 (재교섭 OR 재협상 OR 잠정합의) after:2024-09-03",
+        "한국GM 전국금속노동조합 한국GM지부 2024 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2024-09-03",
+        "한국GM 2024 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2024-09-03"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2680,39 +2755,20 @@
       "companyName": "기아 주식회사",
       "stage": "S6",
       "since": "2024-10-08",
-      "days": 784,
+      "days": 785,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "기아 2024 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2024-10-08",
-        "기아 2024 (재교섭 OR 재협상 OR 타결) after:2024-10-08"
+        "기아 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-10-07",
+        "기아 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-10-07",
+        "기아 2024 (재교섭 OR 재협상 OR 잠정합의) after:2024-10-07",
+        "기아 기아 노동조합(원문 표기: 기아 노조) 2024 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2024-10-07",
+        "기아 2024 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2024-10-07"
       ],
       "candidates": 0,
       "verified": 0,
       "attempted": 0,
       "errors": []
-    },
-    {
-      "recordId": "hanwha-ocean-2024-integrated-ratification",
-      "bargainingYear": 2024,
-      "unionName": "전국금속노동조합 경남지부 한화오션지회",
-      "companyId": "hanwha-ocean",
-      "companyName": "한화오션 주식회사",
-      "stage": "S6",
-      "since": "2024-10-09",
-      "days": 783,
-      "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
-      "queries": [
-        "한화오션 2024 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2024-10-09",
-        "한화오션 2024 (재교섭 OR 재협상 OR 타결) after:2024-10-09"
-      ],
-      "candidates": 3,
-      "verified": 1,
-      "attempted": 2,
-      "errors": [
-        "RESOLVED_UNREACHABLE"
-      ]
     },
     {
       "recordId": "sk-hynix:2024:INTEGRATED:2024-10-28:https://www.newsis.com/view/NISX20241028_0002936269",
@@ -2722,12 +2778,15 @@
       "companyName": "SK하이닉스 주식회사",
       "stage": "S6",
       "since": "2024-10-28",
-      "days": 764,
+      "days": 765,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "SK하이닉스 2024 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2024-10-28",
-        "SK하이닉스 2024 (재교섭 OR 재협상 OR 타결) after:2024-10-28"
+        "SK하이닉스 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-10-27",
+        "SK하이닉스 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-10-27",
+        "SK하이닉스 2024 (재교섭 OR 재협상 OR 잠정합의) after:2024-10-27",
+        "SK하이닉스 SK하이닉스 전임직 노동조합 2024 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2024-10-27",
+        "SK하이닉스 2024 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2024-10-27"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2742,32 +2801,15 @@
       "companyName": "주식회사 카카오",
       "stage": "S6",
       "since": "2024-11-21",
-      "days": 740,
+      "days": 741,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "카카오 2024 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2024-11-21",
-        "카카오 2024 (재교섭 OR 재협상 OR 타결) after:2024-11-21"
-      ],
-      "candidates": 0,
-      "verified": 0,
-      "attempted": 0,
-      "errors": []
-    },
-    {
-      "recordId": "seoul-metro:2024:INTEGRATED:2024-12-06:https://www.khan.co.kr/article/202412060706001",
-      "bargainingYear": 2024,
-      "unionName": "서울교통공사 노동조합 등 공동 교섭단",
-      "companyId": "seoul-metro",
-      "companyName": "서울교통공사",
-      "stage": "S5",
-      "since": "2024-12-06",
-      "days": 725,
-      "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
-      "queries": [
-        "서울교통공사 2024 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2024-12-06",
-        "서울교통공사 2024 (재교섭 OR 재협상 OR 타결) after:2024-12-06"
+        "카카오 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-11-20",
+        "카카오 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-11-20",
+        "카카오 2024 (재교섭 OR 재협상 OR 잠정합의) after:2024-11-20",
+        "카카오 전국화학섬유식품산업노동조합 카카오지회 2024 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2024-11-20",
+        "카카오 2024 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2024-11-20"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2782,12 +2824,38 @@
       "companyName": "한국철도공사",
       "stage": "S6",
       "since": "2024-12-20",
-      "days": 711,
+      "days": 712,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "한국철도공사 2024 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2024-12-20",
-        "한국철도공사 2024 (재교섭 OR 재협상 OR 타결) after:2024-12-20"
+        "한국철도공사 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-12-19",
+        "한국철도공사 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-12-19",
+        "한국철도공사 2024 (재교섭 OR 재협상 OR 잠정합의) after:2024-12-19",
+        "한국철도공사 전국철도노동조합 2024 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2024-12-19",
+        "한국철도공사 2024 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2024-12-19"
+      ],
+      "candidates": 0,
+      "verified": 0,
+      "attempted": 0,
+      "errors": []
+    },
+    {
+      "recordId": "seoul-metro:2024:INTEGRATED:2024-12-06:https://www.khan.co.kr/article/202412060706001",
+      "bargainingYear": 2024,
+      "unionName": "서울교통공사 노동조합 등 공동 교섭단",
+      "companyId": "seoul-metro",
+      "companyName": "서울교통공사",
+      "stage": "S6",
+      "since": "2025-01-06",
+      "days": 695,
+      "overdue": true,
+      "checkedAt": "2026-12-02T17:00:12.490Z",
+      "queries": [
+        "서울교통공사 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-01-05",
+        "서울교통공사 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-01-05",
+        "서울교통공사 2024 (재교섭 OR 재협상 OR 잠정합의) after:2025-01-05",
+        "서울교통공사 서울교통공사 노동조합 등 공동 교섭단 2024 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2025-01-05",
+        "서울교통공사 2024 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2025-01-05"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2802,12 +2870,15 @@
       "companyName": "현대제철 주식회사",
       "stage": "S6",
       "since": "2025-04-14",
-      "days": 596,
+      "days": 597,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "현대제철 2024 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2025-04-14",
-        "현대제철 2024 (재교섭 OR 재협상 OR 타결) after:2025-04-14"
+        "현대제철 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-04-13",
+        "현대제철 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-04-13",
+        "현대제철 2024 (재교섭 OR 재협상 OR 잠정합의) after:2025-04-13",
+        "현대제철 전국금속노동조합 현대제철 5개 지회 2024 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2025-04-13",
+        "현대제철 2024 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2025-04-13"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2822,19 +2893,43 @@
       "companyName": "SK하이닉스 주식회사",
       "stage": "S6",
       "since": "2025-09-04",
-      "days": 453,
+      "days": 454,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "SK하이닉스 2025 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2025-09-04",
-        "SK하이닉스 2025 (재교섭 OR 재협상 OR 타결) after:2025-09-04"
+        "SK하이닉스 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-09-03",
+        "SK하이닉스 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-09-03",
+        "SK하이닉스 2025 (재교섭 OR 재협상 OR 잠정합의) after:2025-09-03",
+        "SK하이닉스 SK하이닉스 사업장 노동조합 3곳(원문 표기) 2025 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2025-09-03",
+        "SK하이닉스 2025 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2025-09-03"
       ],
-      "candidates": 6,
+      "candidates": 7,
+      "verified": 5,
+      "attempted": 5,
+      "errors": []
+    },
+    {
+      "recordId": "gm-korea-2025-wage-ratification",
+      "bargainingYear": 2025,
+      "unionName": "전국금속노동조합 한국GM지부",
+      "companyId": "gm-korea",
+      "companyName": "한국지엠 주식회사",
+      "stage": "S6",
+      "since": "2025-09-23",
+      "days": 435,
+      "overdue": true,
+      "checkedAt": "2026-12-02T17:00:12.490Z",
+      "queries": [
+        "한국GM 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-09-22",
+        "한국GM 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-09-22",
+        "한국GM 2025 (재교섭 OR 재협상 OR 잠정합의) after:2025-09-22",
+        "한국GM 전국금속노동조합 한국GM지부 2025 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2025-09-22",
+        "한국GM 2025 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2025-09-22"
+      ],
+      "candidates": 1,
       "verified": 1,
-      "attempted": 2,
-      "errors": [
-        "RESOLVED_TITLE_MISMATCH"
-      ]
+      "attempted": 1,
+      "errors": []
     },
     {
       "recordId": "kia:2025:INTEGRATED:2025-09-30:https://www.koreadaily.com/article/20250930013125231",
@@ -2844,16 +2939,19 @@
       "companyName": "기아 주식회사",
       "stage": "S6",
       "since": "2025-09-30",
-      "days": 427,
+      "days": 428,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "기아 2025 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2025-09-30",
-        "기아 2025 (재교섭 OR 재협상 OR 타결) after:2025-09-30"
+        "기아 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-09-29",
+        "기아 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-09-29",
+        "기아 2025 (재교섭 OR 재협상 OR 잠정합의) after:2025-09-29",
+        "기아 전국금속노동조합 기아자동차지부 2025 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2025-09-29",
+        "기아 2025 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2025-09-29"
       ],
-      "candidates": 6,
-      "verified": 1,
-      "attempted": 2,
+      "candidates": 5,
+      "verified": 4,
+      "attempted": 5,
       "errors": [
         "RESOLVED_UNREACHABLE"
       ]
@@ -2866,16 +2964,19 @@
       "companyName": "현대모비스 주식회사",
       "stage": "S6",
       "since": "2025-10-17",
-      "days": 410,
+      "days": 411,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "현대모비스 2025 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2025-10-17",
-        "현대모비스 2025 (재교섭 OR 재협상 OR 타결) after:2025-10-17"
+        "현대모비스 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-10-16",
+        "현대모비스 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-10-16",
+        "현대모비스 2025 (재교섭 OR 재협상 OR 잠정합의) after:2025-10-16",
+        "현대모비스 전국금속노동조합 현대자동차지부 모비스위원회 2025 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2025-10-16",
+        "현대모비스 2025 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2025-10-16"
       ],
       "candidates": 3,
-      "verified": 1,
-      "attempted": 1,
+      "verified": 3,
+      "attempted": 3,
       "errors": []
     },
     {
@@ -2886,16 +2987,19 @@
       "companyName": "현대제철 주식회사",
       "stage": "S6",
       "since": "2025-11-04",
-      "days": 392,
+      "days": 393,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "현대제철 2025 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2025-11-04",
-        "현대제철 2025 (재교섭 OR 재협상 OR 타결) after:2025-11-04"
+        "현대제철 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-11-03",
+        "현대제철 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-11-03",
+        "현대제철 2025 (재교섭 OR 재협상 OR 잠정합의) after:2025-11-03",
+        "현대제철 전국금속노동조합 현대제철 5개 지회 2025 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2025-11-03",
+        "현대제철 2025 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2025-11-03"
       ],
       "candidates": 3,
-      "verified": 1,
-      "attempted": 2,
+      "verified": 2,
+      "attempted": 3,
       "errors": [
         "RESOLVED_UNREACHABLE"
       ]
@@ -2906,18 +3010,21 @@
       "unionName": "서울교통공사 노동조합",
       "companyId": "seoul-metro",
       "companyName": "서울교통공사",
-      "stage": "S5",
-      "since": "2025-12-12",
-      "days": 354,
+      "stage": "S6",
+      "since": "2026-01-15",
+      "days": 321,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "서울교통공사 2025 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2025-12-12",
-        "서울교통공사 2025 (재교섭 OR 재협상 OR 타결) after:2025-12-12"
+        "서울교통공사 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2026-01-14",
+        "서울교통공사 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2026-01-14",
+        "서울교통공사 2025 (재교섭 OR 재협상 OR 잠정합의) after:2026-01-14",
+        "서울교통공사 서울교통공사 노동조합 2025 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2026-01-14",
+        "서울교통공사 2025 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2026-01-14"
       ],
-      "candidates": 3,
-      "verified": 2,
-      "attempted": 2,
+      "candidates": 0,
+      "verified": 0,
+      "attempted": 0,
       "errors": []
     },
     {
@@ -2928,12 +3035,15 @@
       "companyName": "주식회사 신한은행",
       "stage": "S5",
       "since": "2026-02-01",
-      "days": 303,
+      "days": 304,
       "overdue": true,
-      "checkedAt": "2026-12-01T16:33:05.894Z",
+      "checkedAt": "2026-12-02T17:00:12.490Z",
       "queries": [
-        "신한은행 2025 (임단협 OR 임금협약 OR 단체협약) (가결 OR 부결 OR 체결 OR 조인식) after:2026-02-01",
-        "신한은행 2025 (재교섭 OR 재협상 OR 타결) after:2026-02-01"
+        "신한은행 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2026-01-31",
+        "신한은행 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2026-01-31",
+        "신한은행 2025 (재교섭 OR 재협상 OR 잠정합의) after:2026-01-31",
+        "신한은행 전국금융산업노동조합 신한은행지부 2025 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2026-01-31",
+        "신한은행 2025 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2026-01-31"
       ],
       "candidates": 0,
       "verified": 0,
@@ -2996,6 +3106,61 @@
           }
         }
       ]
+    },
+    {
+      "companyId": "seoul-metro",
+      "companyLegalName": "서울교통공사",
+      "directEmployerId": "seoul-metro",
+      "coveredWorkerRelation": "DIRECT",
+      "bargainingYear": 2025,
+      "agreementType": "INTEGRATED",
+      "stage": "S6",
+      "eventDate": "2026-01-15",
+      "title": "서울교통공사 2025년 임단협 잠정합의안 가결",
+      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2025년 임단협 잠정합의안 찬성 91.46%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+      "unionName": "서울교통공사 노동조합",
+      "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 제1노조를 교섭 당사자로 적시한다.",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5283",
+      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
+      "sourceTier": "A",
+      "confidence": 0.99,
+      "scopeClassification": "PRIMARY_DIRECT_UNION",
+      "includeInPrimaryDashboard": true,
+      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
+      "id": "seoul-metro:2025:INTEGRATED:2025-12-12:https://www.seoul.co.kr/news/society/2025/12/12/20251212500007",
+      "factualStatus": "VERIFIED_SOURCE",
+      "scopeRuleVersion": "1.1.0",
+      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=5283",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.seoul.co.kr/news/society/2025/12/12/20251212500007",
+        "sourceEventDate": "2025-12-12",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "flowEvents": [
+        {
+          "date": "2025-12-12",
+          "stage": "S5",
+          "label": "서울교통공사 2025년 임금·단체협약 타결",
+          "summary": "제1노조가 임단협을 타결하면서 예고된 파업이 철회됐다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
+          "sourceUrl": "https://www.seoul.co.kr/news/society/2025/12/12/20251212500007"
+        },
+        {
+          "date": "2026-01-15",
+          "stage": "S6",
+          "label": "서울교통공사 2025년 임단협 잠정합의안 가결",
+          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2025년 임단협 잠정합의안 찬성 91.46%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5283"
+        }
+      ],
+      "stageEvidence": {
+        "companyId": "seoul-metro",
+        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2025년 임단협 잠정합의안 찬성 91.46%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+        "topic": "agreement_ratified",
+        "basis": "official_union_result_image"
+      }
     },
     {
       "recordId": "gm-korea-2025-wage-ratification",
@@ -3082,6 +3247,61 @@
         "sourceEventDate": "2025-09-23",
         "sourceUrl": "https://zdnet.co.kr/view/?no=20250923160544",
         "reason": "9월 23일 잠정합의안 찬반투표 66.5% 찬성으로 가결. 기사에 서명 완료 근거는 없어 S7을 S6로 정정했다."
+      }
+    },
+    {
+      "companyId": "seoul-metro",
+      "companyLegalName": "서울교통공사",
+      "directEmployerId": "seoul-metro",
+      "coveredWorkerRelation": "DIRECT",
+      "bargainingYear": 2024,
+      "agreementType": "INTEGRATED",
+      "stage": "S6",
+      "eventDate": "2025-01-06",
+      "title": "서울교통공사 2024년 임단협 잠정합의안 가결",
+      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2024년 임단협 잠정합의안 찬성 70.25%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다. 공고 본문 투표연도에 2024년 오기가 있으나 게시일·하단 공고일은 2025-01-06으로 일치한다.",
+      "unionName": "서울교통공사 노동조합 등 공동 교섭단",
+      "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 노동조합을 교섭 당사자로 적시한다.",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5063",
+      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
+      "sourceTier": "A",
+      "confidence": 0.99,
+      "scopeClassification": "PRIMARY_DIRECT_UNION",
+      "includeInPrimaryDashboard": true,
+      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
+      "id": "seoul-metro:2024:INTEGRATED:2024-12-06:https://www.khan.co.kr/article/202412060706001",
+      "factualStatus": "VERIFIED_SOURCE",
+      "scopeRuleVersion": "1.1.0",
+      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=5063",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.khan.co.kr/article/202412060706001",
+        "sourceEventDate": "2024-12-06",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "flowEvents": [
+        {
+          "date": "2024-12-06",
+          "stage": "S5",
+          "label": "서울교통공사 2024년 임금·단체협약 타결",
+          "summary": "노사가 밤샘 교섭 끝에 임단협에 합의해 예정됐던 파업이 철회됐다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
+          "sourceUrl": "https://www.khan.co.kr/article/202412060706001"
+        },
+        {
+          "date": "2025-01-06",
+          "stage": "S6",
+          "label": "서울교통공사 2024년 임단협 잠정합의안 가결",
+          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2024년 임단협 잠정합의안 찬성 70.25%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다. 공고 본문 투표연도에 2024년 오기가 있으나 게시일·하단 공고일은 2025-01-06으로 일치한다.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5063"
+        }
+      ],
+      "stageEvidence": {
+        "companyId": "seoul-metro",
+        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2024년 임단협 잠정합의안 찬성 70.25%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다. 공고 본문 투표연도에 2024년 오기가 있으나 게시일·하단 공고일은 2025-01-06으로 일치한다.",
+        "topic": "agreement_ratified",
+        "basis": "official_union_result_image"
       }
     },
     {
@@ -3311,6 +3531,61 @@
       "autoUpdatedAt": "2026-11-25T00:23:17.092Z"
     },
     {
+      "companyLegalName": "서울교통공사",
+      "directEmployerId": "seoul-metro",
+      "coveredWorkerRelation": "DIRECT",
+      "companyId": "seoul-metro",
+      "unionName": "서울교통공사 노동조합",
+      "directEmploymentEvidence": "노동조합 공식 소식지는 서울교통공사 소속 직원으로 구성된 노동조합을 회사와의 교섭 당사자로 적시한다.",
+      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
+      "sourceTier": "A",
+      "scopeClassification": "PRIMARY_DIRECT_UNION",
+      "includeInPrimaryDashboard": true,
+      "bargainingYear": 2023,
+      "agreementType": "CBA",
+      "stage": "S6",
+      "eventDate": "2023-12-18",
+      "title": "서울교통공사 2023년 임단협 잠정합의안 가결",
+      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2023년 임단협 잠정합의안 찬성 76.0%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4664",
+      "confidence": 0.99,
+      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
+      "id": "seoul-metro:2023:CBA:2023-11-27:http://www.stlu.kr/content/news/news_read.php?id=4647",
+      "factualStatus": "VERIFIED_SOURCE",
+      "scopeRuleVersion": "1.1.0",
+      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=4664",
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4647",
+        "sourceEventDate": "2023-11-27",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "flowEvents": [
+        {
+          "date": "2023-11-27",
+          "stage": "S5",
+          "label": "서울교통공사 2023년 단체협약 타결",
+          "summary": "노동조합 소식지 22호에 23년도 단체협약 타결이 게시됐다. 직전 호에는 교섭 결렬이 게시됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4647"
+        },
+        {
+          "date": "2023-12-18",
+          "stage": "S6",
+          "label": "서울교통공사 2023년 임단협 잠정합의안 가결",
+          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2023년 임단협 잠정합의안 찬성 76.0%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4664"
+        }
+      ],
+      "stageEvidence": {
+        "companyId": "seoul-metro",
+        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2023년 임단협 잠정합의안 찬성 76.0%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+        "topic": "agreement_ratified",
+        "basis": "official_union_result_image"
+      }
+    },
+    {
       "companyId": "posco",
       "companyLegalName": "주식회사 포스코",
       "bargainingYear": 2023,
@@ -3365,6 +3640,69 @@
         "basis": "title_subject_predicate"
       },
       "autoUpdatedAt": "2026-11-25T00:23:17.092Z"
+    },
+    {
+      "companyId": "seoul-metro",
+      "companyLegalName": "서울교통공사",
+      "directEmployerId": "seoul-metro",
+      "coveredWorkerRelation": "DIRECT",
+      "bargainingYear": 2022,
+      "agreementType": "INTEGRATED",
+      "stage": "S6",
+      "eventDate": "2022-12-26",
+      "title": "서울교통공사 2022년 임단협 잠정합의안 가결",
+      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2022년 임단협 잠정합의안 찬성 80.95%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+      "unionName": "서울교통공사노조",
+      "agreementTypeEvidence": "민주노총 서울교통공사노조와 한국노총 통합노조로 구성된 연합교섭단이 사측과 임단협 본교섭을 재개해 타결했다고 보도됐다.",
+      "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 양대 노조의 연합교섭단을 교섭 당사자로 적시한다.",
+      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4287",
+      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
+      "sourceTier": "A",
+      "confidence": 0.99,
+      "scopeClassification": "PRIMARY_DIRECT_UNION",
+      "includeInPrimaryDashboard": true,
+      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
+      "id": "seoul-metro:2022:INTEGRATED:2022-12-01:https://www.munhwa.com/article/11331085",
+      "factualStatus": "VERIFIED_SOURCE",
+      "scopeRuleVersion": "1.1.0",
+      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=4287",
+      "flowEvents": [
+        {
+          "date": "2022-11-30",
+          "stage": "S4",
+          "label": "총파업 돌입",
+          "summary": "양대 노조 연합교섭단이 하루 총파업에 들어갔다.",
+          "sourceUrl": "https://www.munhwa.com/article/11331085"
+        },
+        {
+          "date": "2022-12-01",
+          "stage": "S5",
+          "label": "합의·투표 경과 확인 · 가결 미확인",
+          "summary": "11월 30일 하루 파업 뒤 자정을 넘겨 노사가 임단협 본교섭을 타결했고, 강제적 구조조정을 하지 않기로 하며 2021년 9월 노사특별합의를 유지하기로 했다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
+          "sourceUrl": "https://www.munhwa.com/article/11331085"
+        },
+        {
+          "date": "2022-12-26",
+          "stage": "S6",
+          "label": "서울교통공사 2022년 임단협 잠정합의안 가결",
+          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2022년 임단협 잠정합의안 찬성 80.95%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4287"
+        }
+      ],
+      "stageDefinitionReview": {
+        "version": 2,
+        "reviewedAt": "2026-12-01",
+        "sourceUrl": "https://www.munhwa.com/article/11331085",
+        "sourceEventDate": "2022-12-01",
+        "previousStage": "S6",
+        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
+      },
+      "stageEvidence": {
+        "companyId": "seoul-metro",
+        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2022년 임단협 잠정합의안 찬성 80.95%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
+        "topic": "agreement_ratified",
+        "basis": "official_union_result_image"
+      }
     },
     {
       "companyId": "kia",
@@ -3492,234 +3830,6 @@
       "stageEvidence": {
         "companyId": "seoul-metro",
         "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2021년 임단협 잠정합의안 찬성 68.8%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
-        "topic": "agreement_ratified",
-        "basis": "official_union_result_image"
-      }
-    },
-    {
-      "companyId": "seoul-metro",
-      "companyLegalName": "서울교통공사",
-      "directEmployerId": "seoul-metro",
-      "coveredWorkerRelation": "DIRECT",
-      "bargainingYear": 2022,
-      "agreementType": "INTEGRATED",
-      "stage": "S6",
-      "eventDate": "2022-12-26",
-      "title": "서울교통공사 2022년 임단협 잠정합의안 가결",
-      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2022년 임단협 잠정합의안 찬성 80.95%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
-      "unionName": "서울교통공사노조",
-      "agreementTypeEvidence": "민주노총 서울교통공사노조와 한국노총 통합노조로 구성된 연합교섭단이 사측과 임단협 본교섭을 재개해 타결했다고 보도됐다.",
-      "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 양대 노조의 연합교섭단을 교섭 당사자로 적시한다.",
-      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4287",
-      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
-      "sourceTier": "A",
-      "confidence": 0.99,
-      "scopeClassification": "PRIMARY_DIRECT_UNION",
-      "includeInPrimaryDashboard": true,
-      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
-      "id": "seoul-metro:2022:INTEGRATED:2022-12-01:https://www.munhwa.com/article/11331085",
-      "factualStatus": "VERIFIED_SOURCE",
-      "scopeRuleVersion": "1.1.0",
-      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=4287",
-      "flowEvents": [
-        {
-          "date": "2022-11-30",
-          "stage": "S4",
-          "label": "총파업 돌입",
-          "summary": "양대 노조 연합교섭단이 하루 총파업에 들어갔다.",
-          "sourceUrl": "https://www.munhwa.com/article/11331085"
-        },
-        {
-          "date": "2022-12-01",
-          "stage": "S5",
-          "label": "합의·투표 경과 확인 · 가결 미확인",
-          "summary": "11월 30일 하루 파업 뒤 자정을 넘겨 노사가 임단협 본교섭을 타결했고, 강제적 구조조정을 하지 않기로 하며 2021년 9월 노사특별합의를 유지하기로 했다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
-          "sourceUrl": "https://www.munhwa.com/article/11331085"
-        },
-        {
-          "date": "2022-12-26",
-          "stage": "S6",
-          "label": "서울교통공사 2022년 임단협 잠정합의안 가결",
-          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2022년 임단협 잠정합의안 찬성 80.95%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
-          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4287"
-        }
-      ],
-      "stageDefinitionReview": {
-        "version": 2,
-        "reviewedAt": "2026-12-01",
-        "sourceUrl": "https://www.munhwa.com/article/11331085",
-        "sourceEventDate": "2022-12-01",
-        "previousStage": "S6",
-        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
-      },
-      "stageEvidence": {
-        "companyId": "seoul-metro",
-        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2022년 임단협 잠정합의안 찬성 80.95%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
-        "topic": "agreement_ratified",
-        "basis": "official_union_result_image"
-      }
-    },
-    {
-      "companyLegalName": "서울교통공사",
-      "directEmployerId": "seoul-metro",
-      "coveredWorkerRelation": "DIRECT",
-      "companyId": "seoul-metro",
-      "unionName": "서울교통공사 노동조합",
-      "directEmploymentEvidence": "노동조합 공식 소식지는 서울교통공사 소속 직원으로 구성된 노동조합을 회사와의 교섭 당사자로 적시한다.",
-      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
-      "sourceTier": "A",
-      "scopeClassification": "PRIMARY_DIRECT_UNION",
-      "includeInPrimaryDashboard": true,
-      "bargainingYear": 2023,
-      "agreementType": "CBA",
-      "stage": "S6",
-      "eventDate": "2023-12-18",
-      "title": "서울교통공사 2023년 임단협 잠정합의안 가결",
-      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2023년 임단협 잠정합의안 찬성 76.0%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
-      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4664",
-      "confidence": 0.99,
-      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
-      "id": "seoul-metro:2023:CBA:2023-11-27:http://www.stlu.kr/content/news/news_read.php?id=4647",
-      "factualStatus": "VERIFIED_SOURCE",
-      "scopeRuleVersion": "1.1.0",
-      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=4664",
-      "stageDefinitionReview": {
-        "version": 2,
-        "reviewedAt": "2026-12-01",
-        "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4647",
-        "sourceEventDate": "2023-11-27",
-        "previousStage": "S6",
-        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
-      },
-      "flowEvents": [
-        {
-          "date": "2023-11-27",
-          "stage": "S5",
-          "label": "서울교통공사 2023년 단체협약 타결",
-          "summary": "노동조합 소식지 22호에 23년도 단체협약 타결이 게시됐다. 직전 호에는 교섭 결렬이 게시됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
-          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4647"
-        },
-        {
-          "date": "2023-12-18",
-          "stage": "S6",
-          "label": "서울교통공사 2023년 임단협 잠정합의안 가결",
-          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2023년 임단협 잠정합의안 찬성 76.0%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
-          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=4664"
-        }
-      ],
-      "stageEvidence": {
-        "companyId": "seoul-metro",
-        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2023년 임단협 잠정합의안 찬성 76.0%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
-        "topic": "agreement_ratified",
-        "basis": "official_union_result_image"
-      }
-    },
-    {
-      "companyId": "seoul-metro",
-      "companyLegalName": "서울교통공사",
-      "directEmployerId": "seoul-metro",
-      "coveredWorkerRelation": "DIRECT",
-      "bargainingYear": 2024,
-      "agreementType": "INTEGRATED",
-      "stage": "S6",
-      "eventDate": "2025-01-06",
-      "title": "서울교통공사 2024년 임단협 잠정합의안 가결",
-      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2024년 임단협 잠정합의안 찬성 70.25%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다. 공고 본문 투표연도에 2024년 오기가 있으나 게시일·하단 공고일은 2025-01-06으로 일치한다.",
-      "unionName": "서울교통공사 노동조합 등 공동 교섭단",
-      "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 노동조합을 교섭 당사자로 적시한다.",
-      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5063",
-      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
-      "sourceTier": "A",
-      "confidence": 0.99,
-      "scopeClassification": "PRIMARY_DIRECT_UNION",
-      "includeInPrimaryDashboard": true,
-      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
-      "id": "seoul-metro:2024:INTEGRATED:2024-12-06:https://www.khan.co.kr/article/202412060706001",
-      "factualStatus": "VERIFIED_SOURCE",
-      "scopeRuleVersion": "1.1.0",
-      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=5063",
-      "stageDefinitionReview": {
-        "version": 2,
-        "reviewedAt": "2026-12-01",
-        "sourceUrl": "https://www.khan.co.kr/article/202412060706001",
-        "sourceEventDate": "2024-12-06",
-        "previousStage": "S6",
-        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
-      },
-      "flowEvents": [
-        {
-          "date": "2024-12-06",
-          "stage": "S5",
-          "label": "서울교통공사 2024년 임금·단체협약 타결",
-          "summary": "노사가 밤샘 교섭 끝에 임단협에 합의해 예정됐던 파업이 철회됐다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
-          "sourceUrl": "https://www.khan.co.kr/article/202412060706001"
-        },
-        {
-          "date": "2025-01-06",
-          "stage": "S6",
-          "label": "서울교통공사 2024년 임단협 잠정합의안 가결",
-          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2024년 임단협 잠정합의안 찬성 70.25%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다. 공고 본문 투표연도에 2024년 오기가 있으나 게시일·하단 공고일은 2025-01-06으로 일치한다.",
-          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5063"
-        }
-      ],
-      "stageEvidence": {
-        "companyId": "seoul-metro",
-        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2024년 임단협 잠정합의안 찬성 70.25%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다. 공고 본문 투표연도에 2024년 오기가 있으나 게시일·하단 공고일은 2025-01-06으로 일치한다.",
-        "topic": "agreement_ratified",
-        "basis": "official_union_result_image"
-      }
-    },
-    {
-      "companyId": "seoul-metro",
-      "companyLegalName": "서울교통공사",
-      "directEmployerId": "seoul-metro",
-      "coveredWorkerRelation": "DIRECT",
-      "bargainingYear": 2025,
-      "agreementType": "INTEGRATED",
-      "stage": "S6",
-      "eventDate": "2026-01-15",
-      "title": "서울교통공사 2025년 임단협 잠정합의안 가결",
-      "factSummary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2025년 임단협 잠정합의안 찬성 91.46%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
-      "unionName": "서울교통공사 노동조합",
-      "directEmploymentEvidence": "원문은 서울교통공사와 그 소속 직원으로 구성된 제1노조를 교섭 당사자로 적시한다.",
-      "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5283",
-      "sourceName": "서울교통공사노동조합 중앙선거관리위원회",
-      "sourceTier": "A",
-      "confidence": 0.99,
-      "scopeClassification": "PRIMARY_DIRECT_UNION",
-      "includeInPrimaryDashboard": true,
-      "annotation": "2026-12-02 공식 공고 이미지 결과표 직접 검증",
-      "id": "seoul-metro:2025:INTEGRATED:2025-12-12:https://www.seoul.co.kr/news/society/2025/12/12/20251212500007",
-      "factualStatus": "VERIFIED_SOURCE",
-      "scopeRuleVersion": "1.1.0",
-      "originalUrl": "http://www.stlu.kr/content/news/news_read.php?id=5283",
-      "stageDefinitionReview": {
-        "version": 2,
-        "reviewedAt": "2026-12-01",
-        "sourceUrl": "https://www.seoul.co.kr/news/society/2025/12/12/20251212500007",
-        "sourceEventDate": "2025-12-12",
-        "previousStage": "S6",
-        "reason": "기존 S6는 투표 진행·합의 보도까지 포함했다. 가결 결과가 명시된 사건만 S6로 분류하도록 정정."
-      },
-      "flowEvents": [
-        {
-          "date": "2025-12-12",
-          "stage": "S5",
-          "label": "서울교통공사 2025년 임금·단체협약 타결",
-          "summary": "제1노조가 임단협을 타결하면서 예고된 파업이 철회됐다고 보도됐다. · 가결·체결 결과는 이 근거에서 확인되지 않음. 표시 단계는 마지막 확인 범위이며 현재도 미체결이라는 의미가 아님.",
-          "sourceUrl": "https://www.seoul.co.kr/news/society/2025/12/12/20251212500007"
-        },
-        {
-          "date": "2026-01-15",
-          "stage": "S6",
-          "label": "서울교통공사 2025년 임단협 잠정합의안 가결",
-          "summary": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2025년 임단협 잠정합의안 찬성 91.46%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
-          "sourceUrl": "http://www.stlu.kr/content/news/news_read.php?id=5283"
-        }
-      ],
-      "stageEvidence": {
-        "companyId": "seoul-metro",
-        "text": "서울교통공사노동조합 중앙선거관리위원회 공식 개표 공고의 결과표를 확인했다. 2025년 임단협 잠정합의안 찬성 91.46%로 가결. 잠정합의안 서명과 최종 협약 서명을 구분한다.",
         "topic": "agreement_ratified",
         "basis": "official_union_result_image"
       }
