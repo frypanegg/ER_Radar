@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-12-04T21:40:16.161Z",
+      "kstDate": "2026-12-05",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-12-05",
+      "primarySource": "google",
+      "consideredArticles": 895,
+      "appliedCount": 1,
+      "skippedCount": 894,
+      "applied": [
+        {
+          "companyId": "seoul-metro",
+          "bargainingYear": 2026,
+          "companyLegalName": "서울교통공사",
+          "previousStage": "S5",
+          "previousEventDate": "2026-11-25",
+          "nextStage": "S7",
+          "nextEventDate": "2026-11-25",
+          "sourceUrl": "https://yna.co.kr/view/AKR20261125004253004",
+          "sourceName": "연합뉴스",
+          "confidence": 0.84,
+          "eventsApplied": 1
+        }
+      ],
+      "skippedReasonCounts": {
+        "not_eligible_for_status_aggregation": 433,
+        "scope_excluded": 252,
+        "retain_main_state": 8,
+        "not_newer_than_recorded_event": 195,
+        "settled_record_needs_equal_grade_evidence": 3,
+        "stage_downgrade_without_explicit_evidence": 3
+      }
+    },
+    {
       "runAt": "2026-12-03T21:26:44.987Z",
       "kstDate": "2026-12-04",
       "ruleVersion": "1.2.0",
@@ -1827,39 +1860,6 @@
         "not_newer_than_recorded_event": 202,
         "stage_downgrade_without_explicit_evidence": 1,
         "settled_record_needs_equal_grade_evidence": 2
-      }
-    },
-    {
-      "runAt": "2026-10-07T21:37:56.975Z",
-      "kstDate": "2026-10-08",
-      "ruleVersion": "1.2.0",
-      "batchKstDate": "2026-10-08",
-      "primarySource": "google",
-      "consideredArticles": 692,
-      "appliedCount": 1,
-      "skippedCount": 691,
-      "applied": [
-        {
-          "companyId": "posco",
-          "companyLegalName": "주식회사 포스코",
-          "previousStage": "S4",
-          "previousEventDate": "2026-09-18",
-          "nextStage": "S3",
-          "nextEventDate": "2026-10-02",
-          "sourceUrl": "https://m-i.kr/news/articleView.html?idxno=2002483",
-          "sourceName": "매일일보",
-          "confidence": 0.91,
-          "eventsApplied": 1
-        }
-      ],
-      "skippedReasonCounts": {
-        "not_eligible_for_status_aggregation": 272,
-        "scope_excluded": 213,
-        "retain_main_state": 8,
-        "stage_unknown": 1,
-        "not_newer_than_recorded_event": 195,
-        "stage_downgrade_without_explicit_evidence": 1,
-        "settled_record_needs_equal_grade_evidence": 1
       }
     }
   ]
