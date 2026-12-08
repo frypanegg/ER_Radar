@@ -2,6 +2,52 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-12-08T17:20:46.108Z",
+      "kstDate": "2026-12-09",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-12-09",
+      "primarySource": "google",
+      "consideredArticles": 872,
+      "appliedCount": 2,
+      "skippedCount": 870,
+      "applied": [
+        {
+          "companyId": "korail",
+          "bargainingYear": 2026,
+          "companyLegalName": "한국철도공사",
+          "previousStage": "S4",
+          "previousEventDate": "2026-10-17",
+          "nextStage": "S3",
+          "nextEventDate": "2026-12-08",
+          "sourceUrl": "https://laborplus.co.kr/news/articleView.html?idxno=41977",
+          "sourceName": "참여와혁신",
+          "confidence": 0.91,
+          "eventsApplied": 1
+        },
+        {
+          "companyId": "lg-chem",
+          "bargainingYear": 2026,
+          "companyLegalName": "주식회사 엘지화학",
+          "previousStage": "S3",
+          "previousEventDate": "2026-08-13",
+          "nextStage": "S5",
+          "nextEventDate": "2026-11-06",
+          "sourceUrl": "https://hankooki.com/news/articleView.html?idxno=347860",
+          "sourceName": "한국아이닷컴",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        }
+      ],
+      "skippedReasonCounts": {
+        "scope_excluded": 246,
+        "not_eligible_for_status_aggregation": 405,
+        "retain_main_state": 9,
+        "not_newer_than_recorded_event": 198,
+        "stage_downgrade_without_explicit_evidence": 8,
+        "settled_record_needs_equal_grade_evidence": 4
+      }
+    },
+    {
       "runAt": "2026-12-07T17:43:49.017Z",
       "kstDate": "2026-12-08",
       "ruleVersion": "1.2.0",
@@ -1827,25 +1873,6 @@
         "not_newer_than_recorded_event": 198,
         "stage_downgrade_without_explicit_evidence": 1,
         "settled_record_needs_equal_grade_evidence": 1
-      }
-    },
-    {
-      "runAt": "2026-10-11T21:36:53.786Z",
-      "kstDate": "2026-10-12",
-      "ruleVersion": "1.2.0",
-      "batchKstDate": "2026-10-12",
-      "primarySource": "google",
-      "consideredArticles": 705,
-      "appliedCount": 0,
-      "skippedCount": 705,
-      "applied": [],
-      "skippedReasonCounts": {
-        "not_eligible_for_status_aggregation": 274,
-        "scope_excluded": 225,
-        "retain_main_state": 5,
-        "not_newer_than_recorded_event": 198,
-        "stage_downgrade_without_explicit_evidence": 1,
-        "settled_record_needs_equal_grade_evidence": 2
       }
     }
   ]
