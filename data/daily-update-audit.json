@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-12-09T19:33:16.558Z",
+      "kstDate": "2026-12-10",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-12-10",
+      "primarySource": "google",
+      "consideredArticles": 871,
+      "appliedCount": 1,
+      "skippedCount": 870,
+      "applied": [
+        {
+          "companyId": "korail",
+          "bargainingYear": 2026,
+          "companyLegalName": "한국철도공사",
+          "previousStage": "S3",
+          "previousEventDate": "2026-12-08",
+          "nextStage": "S4",
+          "nextEventDate": "2026-12-09",
+          "sourceUrl": "https://donga.com/news/Economy/article/all/20261209/135173147/1",
+          "sourceName": "동아일보",
+          "confidence": 0.8,
+          "eventsApplied": 1
+        }
+      ],
+      "skippedReasonCounts": {
+        "scope_excluded": 241,
+        "not_eligible_for_status_aggregation": 410,
+        "retain_main_state": 7,
+        "not_newer_than_recorded_event": 204,
+        "stage_downgrade_without_explicit_evidence": 3,
+        "settled_record_needs_equal_grade_evidence": 5
+      }
+    },
+    {
       "runAt": "2026-12-08T17:20:46.108Z",
       "kstDate": "2026-12-09",
       "ruleVersion": "1.2.0",
@@ -1854,25 +1887,6 @@
         "not_newer_than_recorded_event": 202,
         "stage_downgrade_without_explicit_evidence": 1,
         "settled_record_needs_equal_grade_evidence": 2
-      }
-    },
-    {
-      "runAt": "2026-10-12T21:34:54.933Z",
-      "kstDate": "2026-10-13",
-      "ruleVersion": "1.2.0",
-      "batchKstDate": "2026-10-13",
-      "primarySource": "google",
-      "consideredArticles": 712,
-      "appliedCount": 0,
-      "skippedCount": 712,
-      "applied": [],
-      "skippedReasonCounts": {
-        "scope_excluded": 241,
-        "not_eligible_for_status_aggregation": 265,
-        "retain_main_state": 6,
-        "not_newer_than_recorded_event": 198,
-        "stage_downgrade_without_explicit_evidence": 1,
-        "settled_record_needs_equal_grade_evidence": 1
       }
     }
   ]
