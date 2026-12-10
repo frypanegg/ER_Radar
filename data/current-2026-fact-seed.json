@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "추적 법인 2026년 교섭현황",
   "locale": "ko-KR",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "coverageYear": 2026,
   "publicationPolicy": {
     "primaryUnionScope": "원청 법인 직접고용 노조 교섭만 공개 데이터에 포함한다.",
@@ -596,19 +596,19 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2026,
       "agreementType": "INTEGRATED",
-      "stage": "S4",
-      "eventDate": "2026-12-09",
-      "title": "코레일 노사 벼랑끝 교섭...결렬되면 10일 9시부터 총파업",
-      "factSummary": "동아일보 제목 기준 교착·조정 경로 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "stage": "S5",
+      "eventDate": "2026-12-10",
+      "title": "철도 총파업 피했다...코레일 노사, 2026 임단협 잠정합의",
+      "factSummary": "한국철도일보 제목 기준 잠정합의 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
       "unionName": "전국철도노동조합",
       "directEmploymentEvidence": "노동조합 공식 게시물은 철도공사를 교섭 상대로 적시하고, 승진제도·임금 등 철도공사 소속 직원의 근로조건을 교섭 의제로 기술한다.",
-      "sourceUrl": "https://donga.com/news/Economy/article/all/20261209/135173147/1",
-      "sourceName": "동아일보",
+      "sourceUrl": "https://korearailroad.kr/news/articleView.html?idxno=228692",
+      "sourceName": "한국철도일보",
       "sourceTier": "B",
       "confidence": 0.8,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "includeInPrimaryDashboard": true,
-      "annotation": "2026-12-10 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
+      "annotation": "2026-12-11 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
       "flowEvents": [
         {
           "date": "2026-07-14",
@@ -654,21 +654,33 @@
             "eventType": "stage_update",
             "sourceVerified": true
           }
+        },
+        {
+          "date": "2026-12-10",
+          "stage": "S5",
+          "label": "잠정합의",
+          "summary": "한국철도일보 보도 제목 기준 확인: 철도 총파업 피했다...코레일 노사, 2026 임단협 잠정합의",
+          "sourceUrl": "https://korearailroad.kr/news/articleView.html?idxno=228692",
+          "transitionEvidence": {
+            "statusBasis": "stage_mapping",
+            "eventType": "stage_update",
+            "sourceVerified": true
+          }
         }
       ],
       "id": "korail:2026:INTEGRATED:2026-08-04",
       "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://donga.com/news/Economy/article/all/20261209/135173147/1",
+      "originalUrl": "https://korearailroad.kr/news/articleView.html?idxno=228692",
       "agreementTypeEvidence": "한국철도공사 2026년 임금 및 단체협약 제1차 본교섭 2026년 임금 및 단체협약 제1차 본교섭이 8월 4일 서울본부에서 열렸다고 노동조합이 게시했다. 7월 14일 임금교섭을 시작으로 실무교섭이 각각 세 차례 진행됐다.",
       "stageEvidence": {
         "companyId": "korail",
-        "text": "코레일 노사 벼랑끝 교섭...결렬되면 10일 9시부터 총파업",
+        "text": "철도 총파업 피했다...코레일 노사, 2026 임단협 잠정합의",
         "topic": null,
         "basis": "title_signals"
       },
-      "autoUpdatedAt": "2026-12-09T19:33:16.557Z",
-      "sourcePublishedAt": "2026-12-09T13:01:00.000Z"
+      "autoUpdatedAt": "2026-12-10T21:30:22.672Z",
+      "sourcePublishedAt": "2026-12-10T01:33:42.000Z"
     },
     {
       "companyId": "kakao",
@@ -2329,9 +2341,9 @@
       "companyName": "엘지디스플레이 주식회사",
       "stage": "S5",
       "since": "2021-03-18",
-      "days": 2092,
+      "days": 2093,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "LG디스플레이 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-03-17",
         "LG디스플레이 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-03-17",
@@ -2352,9 +2364,9 @@
       "companyName": "SK하이닉스 주식회사",
       "stage": "S6",
       "since": "2021-06-11",
-      "days": 2007,
+      "days": 2008,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "SK하이닉스 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-06-10",
         "SK하이닉스 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-06-10",
@@ -2375,9 +2387,9 @@
       "companyName": "기아 주식회사",
       "stage": "S6",
       "since": "2021-08-27",
-      "days": 1930,
+      "days": 1931,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "기아 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-08-26",
         "기아 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-08-26",
@@ -2385,9 +2397,9 @@
         "기아 기아 노동조합(원문 표기: 기아 노조) 2021 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2021-08-26",
         "기아 2021 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2021-08-26"
       ],
-      "candidates": 0,
-      "verified": 0,
-      "attempted": 0,
+      "candidates": 1,
+      "verified": 1,
+      "attempted": 1,
       "errors": []
     },
     {
@@ -2398,9 +2410,9 @@
       "companyName": "서울교통공사",
       "stage": "S6",
       "since": "2021-10-15",
-      "days": 1881,
+      "days": 1882,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "서울교통공사 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-10-14",
         "서울교통공사 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-10-14",
@@ -2421,9 +2433,9 @@
       "companyName": "한국철도공사",
       "stage": "S6",
       "since": "2021-12-17",
-      "days": 1818,
+      "days": 1819,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "한국철도공사 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2021-12-16",
         "한국철도공사 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2021-12-16",
@@ -2444,9 +2456,9 @@
       "companyName": "한화오션 주식회사",
       "stage": "S6",
       "since": "2022-04-19",
-      "days": 1695,
+      "days": 1696,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "한화오션 2021 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-04-18",
         "한화오션 2021 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-04-18",
@@ -2467,9 +2479,9 @@
       "companyName": "주식회사 포스코",
       "stage": "S5",
       "since": "2022-08-25",
-      "days": 1567,
+      "days": 1568,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "포스코 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-08-24",
         "포스코 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-08-24",
@@ -2490,9 +2502,9 @@
       "companyName": "금호타이어 주식회사",
       "stage": "S6",
       "since": "2022-09-29",
-      "days": 1532,
+      "days": 1533,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "금호타이어 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-09-28",
         "금호타이어 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-09-28",
@@ -2513,9 +2525,9 @@
       "companyName": "기아 주식회사",
       "stage": "S6",
       "since": "2022-10-18",
-      "days": 1513,
+      "days": 1514,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "기아 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-10-17",
         "기아 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-10-17",
@@ -2536,9 +2548,9 @@
       "companyName": "한화오션 주식회사",
       "stage": "S6",
       "since": "2022-12-08",
-      "days": 1462,
+      "days": 1463,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "한화오션 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-12-07",
         "한화오션 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-12-07",
@@ -2559,9 +2571,9 @@
       "companyName": "한국철도공사",
       "stage": "S6",
       "since": "2022-12-15",
-      "days": 1455,
+      "days": 1456,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "한국철도공사 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-12-14",
         "한국철도공사 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-12-14",
@@ -2582,9 +2594,9 @@
       "companyName": "서울교통공사",
       "stage": "S6",
       "since": "2022-12-26",
-      "days": 1444,
+      "days": 1445,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "서울교통공사 2022 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2022-12-25",
         "서울교통공사 2022 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2022-12-25",
@@ -2605,9 +2617,9 @@
       "companyName": "SK하이닉스 주식회사",
       "stage": "S6",
       "since": "2023-08-03",
-      "days": 1224,
+      "days": 1225,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "SK하이닉스 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-08-02",
         "SK하이닉스 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-08-02",
@@ -2618,9 +2630,7 @@
       "candidates": 0,
       "verified": 0,
       "attempted": 0,
-      "errors": [
-        "HTTP 429 Too Many Requests"
-      ]
+      "errors": []
     },
     {
       "recordId": "hyundai-mobis-2023-integrated-ratification",
@@ -2630,9 +2640,9 @@
       "companyName": "현대모비스 주식회사",
       "stage": "S6",
       "since": "2023-09-18",
-      "days": 1178,
+      "days": 1179,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "현대모비스 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-09-17",
         "현대모비스 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-09-17",
@@ -2641,11 +2651,9 @@
         "현대모비스 2023 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2023-09-17"
       ],
       "candidates": 1,
-      "verified": 0,
+      "verified": 1,
       "attempted": 1,
-      "errors": [
-        "SIGNATURE_NOT_FOUND"
-      ]
+      "errors": []
     },
     {
       "recordId": "gm-korea-2023-wage-ratification",
@@ -2655,9 +2663,9 @@
       "companyName": "한국지엠 주식회사",
       "stage": "S6",
       "since": "2023-09-26",
-      "days": 1170,
+      "days": 1171,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "한국GM 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-09-25",
         "한국GM 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-09-25",
@@ -2678,9 +2686,9 @@
       "companyName": "기아 주식회사",
       "stage": "S6",
       "since": "2023-10-20",
-      "days": 1146,
+      "days": 1147,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "기아 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-10-19",
         "기아 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-10-19",
@@ -2701,9 +2709,9 @@
       "companyName": "주식회사 포스코",
       "stage": "S6",
       "since": "2023-11-09",
-      "days": 1126,
+      "days": 1127,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "포스코 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-11-08",
         "포스코 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-11-08",
@@ -2724,9 +2732,9 @@
       "companyName": "서울교통공사",
       "stage": "S6",
       "since": "2023-12-18",
-      "days": 1087,
+      "days": 1088,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "서울교통공사 2023 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2023-12-17",
         "서울교통공사 2023 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2023-12-17",
@@ -2747,9 +2755,9 @@
       "companyName": "현대모비스 주식회사",
       "stage": "S6",
       "since": "2024-07-12",
-      "days": 880,
+      "days": 881,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "현대모비스 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-07-11",
         "현대모비스 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-07-11",
@@ -2770,9 +2778,9 @@
       "companyName": "주식회사 대한항공",
       "stage": "S5",
       "since": "2024-08-09",
-      "days": 852,
+      "days": 853,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "대한항공 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-08-08",
         "대한항공 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-08-08",
@@ -2793,9 +2801,9 @@
       "companyName": "한국지엠 주식회사",
       "stage": "S6",
       "since": "2024-09-04",
-      "days": 826,
+      "days": 827,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "한국GM 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-09-03",
         "한국GM 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-09-03",
@@ -2816,9 +2824,9 @@
       "companyName": "기아 주식회사",
       "stage": "S6",
       "since": "2024-10-08",
-      "days": 792,
+      "days": 793,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "기아 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-10-07",
         "기아 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-10-07",
@@ -2839,9 +2847,9 @@
       "companyName": "SK하이닉스 주식회사",
       "stage": "S6",
       "since": "2024-10-28",
-      "days": 772,
+      "days": 773,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "SK하이닉스 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-10-27",
         "SK하이닉스 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-10-27",
@@ -2862,9 +2870,9 @@
       "companyName": "주식회사 카카오",
       "stage": "S6",
       "since": "2024-11-21",
-      "days": 748,
+      "days": 749,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "카카오 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-11-20",
         "카카오 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-11-20",
@@ -2885,9 +2893,9 @@
       "companyName": "한국철도공사",
       "stage": "S6",
       "since": "2024-12-20",
-      "days": 719,
+      "days": 720,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "한국철도공사 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2024-12-19",
         "한국철도공사 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2024-12-19",
@@ -2908,9 +2916,9 @@
       "companyName": "서울교통공사",
       "stage": "S6",
       "since": "2025-01-06",
-      "days": 702,
+      "days": 703,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "서울교통공사 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-01-05",
         "서울교통공사 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-01-05",
@@ -2931,9 +2939,9 @@
       "companyName": "현대제철 주식회사",
       "stage": "S6",
       "since": "2025-04-14",
-      "days": 604,
+      "days": 605,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "현대제철 2024 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-04-13",
         "현대제철 2024 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-04-13",
@@ -2954,9 +2962,9 @@
       "companyName": "SK하이닉스 주식회사",
       "stage": "S6",
       "since": "2025-09-04",
-      "days": 461,
+      "days": 462,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "SK하이닉스 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-09-03",
         "SK하이닉스 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-09-03",
@@ -2977,9 +2985,9 @@
       "companyName": "한국지엠 주식회사",
       "stage": "S6",
       "since": "2025-09-23",
-      "days": 442,
+      "days": 443,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "한국GM 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-09-22",
         "한국GM 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-09-22",
@@ -3000,9 +3008,9 @@
       "companyName": "기아 주식회사",
       "stage": "S6",
       "since": "2025-09-30",
-      "days": 435,
+      "days": 436,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "기아 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-09-29",
         "기아 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-09-29",
@@ -3010,10 +3018,12 @@
         "기아 전국금속노동조합 기아자동차지부 2025 (교섭결과 OR 투표결과 OR 합의서 OR 협약서) after:2025-09-29",
         "기아 2025 (임금 OR 임단협) (찬성률 OR 조인 OR 최종합의) after:2025-09-29"
       ],
-      "candidates": 4,
-      "verified": 3,
-      "attempted": 3,
-      "errors": []
+      "candidates": 5,
+      "verified": 4,
+      "attempted": 5,
+      "errors": [
+        "RESOLVED_UNREACHABLE"
+      ]
     },
     {
       "recordId": "hyundai-mobis-2025-integrated-ratification",
@@ -3023,9 +3033,9 @@
       "companyName": "현대모비스 주식회사",
       "stage": "S6",
       "since": "2025-10-17",
-      "days": 418,
+      "days": 419,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "현대모비스 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-10-16",
         "현대모비스 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-10-16",
@@ -3046,9 +3056,9 @@
       "companyName": "현대제철 주식회사",
       "stage": "S6",
       "since": "2025-11-04",
-      "days": 400,
+      "days": 401,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "현대제철 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2025-11-03",
         "현대제철 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2025-11-03",
@@ -3069,9 +3079,9 @@
       "companyName": "서울교통공사",
       "stage": "S6",
       "since": "2026-01-15",
-      "days": 328,
+      "days": 329,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "서울교통공사 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2026-01-14",
         "서울교통공사 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2026-01-14",
@@ -3092,9 +3102,9 @@
       "companyName": "주식회사 신한은행",
       "stage": "S5",
       "since": "2026-02-01",
-      "days": 311,
+      "days": 312,
       "overdue": true,
-      "checkedAt": "2026-12-09T19:17:06.170Z",
+      "checkedAt": "2026-12-10T21:12:54.153Z",
       "queries": [
         "신한은행 2025 (임단협 OR 임금협상 OR 임금교섭 OR 단체협약) (가결 OR 부결 OR 인준 OR 재투표) after:2026-01-31",
         "신한은행 2025 (임금협약 OR 단체협약 OR 임단협) (조인식 OR 서명 OR 체결 OR 타결) after:2026-01-31",
