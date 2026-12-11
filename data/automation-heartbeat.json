@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "note": "스케줄 워크플로 자동 비활성화를 막기 위한 실행 흔적",
-  "lastRunAt": "2026-12-10T21:30:31.133Z",
-  "lastRunKstDate": "2026-12-11",
-  "lastRunId": "48648654322",
+  "lastRunAt": "2026-12-11T15:59:48.007Z",
+  "lastRunKstDate": "2026-12-12",
+  "lastRunId": "48816084450",
   "lastRunTrigger": "schedule",
   "lastLauncher": "schedule",
   "lastCloudflareLaunchKstDate": "2026-12-07",
