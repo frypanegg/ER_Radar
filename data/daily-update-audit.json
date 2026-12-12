@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-12-12T15:20:43.391Z",
+      "kstDate": "2026-12-13",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-12-13",
+      "primarySource": "google",
+      "consideredArticles": 887,
+      "appliedCount": 0,
+      "skippedCount": 887,
+      "applied": [],
+      "skippedReasonCounts": {
+        "not_eligible_for_status_aggregation": 431,
+        "scope_excluded": 248,
+        "retain_main_state": 7,
+        "not_newer_than_recorded_event": 194,
+        "stage_downgrade_without_explicit_evidence": 3,
+        "settled_record_needs_equal_grade_evidence": 4
+      }
+    },
+    {
       "runAt": "2026-12-11T15:59:32.643Z",
       "kstDate": "2026-12-12",
       "ruleVersion": "1.2.0",
@@ -1806,51 +1825,6 @@
         "scope_excluded": 218,
         "retain_main_state": 6,
         "not_newer_than_recorded_event": 201
-      }
-    },
-    {
-      "runAt": "2026-10-15T21:34:03.151Z",
-      "kstDate": "2026-10-16",
-      "ruleVersion": "1.2.0",
-      "batchKstDate": "2026-10-16",
-      "primarySource": "google",
-      "consideredArticles": 710,
-      "appliedCount": 2,
-      "skippedCount": 708,
-      "applied": [
-        {
-          "companyId": "seoul-metro",
-          "companyLegalName": "서울교통공사",
-          "previousStage": "S4",
-          "previousEventDate": "2026-09-30",
-          "nextStage": "S4",
-          "nextEventDate": "2026-10-15",
-          "sourceUrl": "https://korearailroad.kr/news/articleView.html?idxno=205883",
-          "sourceName": "한국철도일보",
-          "confidence": 0.8,
-          "eventsApplied": 1
-        },
-        {
-          "companyId": "korail",
-          "companyLegalName": "한국철도공사",
-          "previousStage": "S3",
-          "previousEventDate": "2026-08-04",
-          "nextStage": "S4",
-          "nextEventDate": "2026-10-13",
-          "sourceUrl": "https://labortoday.co.kr/news/articleView.html?idxno=237214",
-          "sourceName": "매일노동뉴스",
-          "confidence": 0.8,
-          "eventsApplied": 1
-        }
-      ],
-      "skippedReasonCounts": {
-        "not_eligible_for_status_aggregation": 279,
-        "stage_unknown": 1,
-        "scope_excluded": 221,
-        "retain_main_state": 5,
-        "stage_downgrade_without_explicit_evidence": 3,
-        "not_newer_than_recorded_event": 198,
-        "settled_record_needs_equal_grade_evidence": 1
       }
     }
   ]
