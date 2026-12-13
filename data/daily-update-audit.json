@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-12-13T20:33:30.874Z",
+      "kstDate": "2026-12-14",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-12-14",
+      "primarySource": "google",
+      "consideredArticles": 882,
+      "appliedCount": 0,
+      "skippedCount": 882,
+      "applied": [],
+      "skippedReasonCounts": {
+        "scope_excluded": 248,
+        "not_eligible_for_status_aggregation": 424,
+        "retain_main_state": 8,
+        "not_newer_than_recorded_event": 194,
+        "stage_downgrade_without_explicit_evidence": 3,
+        "settled_record_needs_equal_grade_evidence": 5
+      }
+    },
+    {
       "runAt": "2026-12-12T15:20:43.391Z",
       "kstDate": "2026-12-13",
       "ruleVersion": "1.2.0",
@@ -1807,24 +1826,6 @@
         "stage_unknown": 5,
         "retain_main_state": 5,
         "not_newer_than_recorded_event": 191
-      }
-    },
-    {
-      "runAt": "2026-10-16T21:36:16.503Z",
-      "kstDate": "2026-10-17",
-      "ruleVersion": "1.2.0",
-      "batchKstDate": "2026-10-17",
-      "primarySource": "google",
-      "consideredArticles": 707,
-      "appliedCount": 0,
-      "skippedCount": 707,
-      "applied": [],
-      "skippedReasonCounts": {
-        "not_eligible_for_status_aggregation": 277,
-        "stage_unknown": 5,
-        "scope_excluded": 218,
-        "retain_main_state": 6,
-        "not_newer_than_recorded_event": 201
       }
     }
   ]
