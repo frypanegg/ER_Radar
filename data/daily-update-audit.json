@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-12-14T21:39:59.270Z",
+      "kstDate": "2026-12-15",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-12-15",
+      "primarySource": "google",
+      "consideredArticles": 882,
+      "appliedCount": 0,
+      "skippedCount": 882,
+      "applied": [],
+      "skippedReasonCounts": {
+        "scope_excluded": 252,
+        "not_eligible_for_status_aggregation": 431,
+        "retain_main_state": 6,
+        "not_newer_than_recorded_event": 187,
+        "stage_downgrade_without_explicit_evidence": 3,
+        "settled_record_needs_equal_grade_evidence": 3
+      }
+    },
+    {
       "runAt": "2026-12-13T20:33:30.874Z",
       "kstDate": "2026-12-14",
       "ruleVersion": "1.2.0",
@@ -1795,37 +1814,6 @@
         "not_newer_than_recorded_event": 188,
         "stage_downgrade_without_explicit_evidence": 1,
         "settled_record_needs_equal_grade_evidence": 1
-      }
-    },
-    {
-      "runAt": "2026-10-17T21:35:12.569Z",
-      "kstDate": "2026-10-18",
-      "ruleVersion": "1.2.0",
-      "batchKstDate": "2026-10-18",
-      "primarySource": "google",
-      "consideredArticles": 702,
-      "appliedCount": 1,
-      "skippedCount": 701,
-      "applied": [
-        {
-          "companyId": "korail",
-          "companyLegalName": "한국철도공사",
-          "previousStage": "S4",
-          "previousEventDate": "2026-10-13",
-          "nextStage": "S4",
-          "nextEventDate": "2026-10-17",
-          "sourceUrl": "https://labortoday.co.kr/news/articleView.html?idxno=237214",
-          "sourceName": "매일노동뉴스",
-          "confidence": 0.8,
-          "eventsApplied": 1
-        }
-      ],
-      "skippedReasonCounts": {
-        "not_eligible_for_status_aggregation": 285,
-        "scope_excluded": 215,
-        "stage_unknown": 5,
-        "retain_main_state": 5,
-        "not_newer_than_recorded_event": 191
       }
     }
   ]
