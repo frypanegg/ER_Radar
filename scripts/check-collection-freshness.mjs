@@ -16,6 +16,16 @@ export function kstDate(instant) {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" }).format(instant);
 }
 
+// Main launch 06:20 KST + 60 minutes for queueing and the 30-minute job budget.
+// Before 07:20, yesterday is the most recent collection whose deadline has passed.
+export function expectedCollectionDate(now) {
+  const kst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+  if (kst.getUTCHours() * 60 + kst.getUTCMinutes() < 7 * 60 + 20) {
+    kst.setUTCDate(kst.getUTCDate() - 1);
+  }
+  return kst.toISOString().slice(0, 10);
+}
+
 /** Cloudflare 발사대가 이 일수 이상 조용하면 고장으로 본다. */
 const LAUNCHER_STALE_DAYS = 3;
 
@@ -30,7 +40,7 @@ function dayDifference(fromKstDate, toKstDate) {
  * 실행 흔적과 공개 페이지의 신선도를 판정한다. 네트워크·파일 접근 없이 순수하게
  * 판단하므로 회귀 테스트에서 그대로 호출한다.
  */
-export function evaluateFreshness({ heartbeat, todayKstDate, liveHtml = null }) {
+export function evaluateFreshness({ heartbeat, todayKstDate, expectedKstDate = todayKstDate, liveHtml = null }) {
   const problems = [];
   const issueKinds = new Set();
   const addProblem = (kind, message) => { issueKinds.add(kind); problems.push(message); };
@@ -39,12 +49,12 @@ export function evaluateFreshness({ heartbeat, todayKstDate, liveHtml = null }) 
   if (!lastRunKstDate) {
     addProblem("collection", "실행 흔적에 lastRunKstDate가 없습니다. 자동화가 한 번도 기록을 남기지 않았습니다.");
   } else {
-    const lag = dayDifference(lastRunKstDate, todayKstDate);
+    const lag = dayDifference(lastRunKstDate, expectedKstDate);
     if (lag === null) {
       addProblem("collection", `실행 흔적의 날짜를 해석할 수 없습니다: ${lastRunKstDate}`);
     } else if (lag > 0) {
       addProblem("collection",
-        `마지막 수집이 ${lastRunKstDate}입니다. 오늘(${todayKstDate}) 기준 ${lag}일 지연됐습니다.`,
+        `마지막 수집이 ${lastRunKstDate}입니다. 수집 완료 기준일(${expectedKstDate}) 대비 ${lag}일 지연됐습니다.`,
       );
     }
   }
@@ -65,7 +75,7 @@ export function evaluateFreshness({ heartbeat, todayKstDate, liveHtml = null }) 
   // 뒤로 조용해진 경우만 잡는다. 기록이 없다는 사실 자체는 일일 메일에 매일 적힌다.
   const lastLaunch = heartbeat?.lastCloudflareLaunchKstDate ?? null;
   if (lastLaunch) {
-    const launchLag = dayDifference(lastLaunch, todayKstDate);
+    const launchLag = dayDifference(lastLaunch, expectedKstDate);
     if (launchLag !== null && launchLag >= LAUNCHER_STALE_DAYS) {
       addProblem("launcher",
         `Cloudflare 발사대가 ${lastLaunch} 이후 워크플로를 깨우지 못했습니다(${launchLag}일). ` +
@@ -84,12 +94,12 @@ export function evaluateFreshness({ heartbeat, todayKstDate, liveHtml = null }) 
     }
   }
 
-  return { fresh: problems.length === 0, problems, issueKinds: [...issueKinds], lastRunKstDate, todayKstDate };
+  return { fresh: problems.length === 0, problems, issueKinds: [...issueKinds], lastRunKstDate, todayKstDate, expectedKstDate };
 }
 
 async function fetchLiveHtml(url) {
   try {
-    const response = await fetch(url, { headers: { accept: "text/html" } });
+    const response = await fetch(url, { headers: { accept: "text/html" }, signal: AbortSignal.timeout(15000) });
     if (!response.ok) return { html: null, error: `HTTP ${response.status}` };
     return { html: await response.text(), error: null };
   } catch (error) {
@@ -102,7 +112,9 @@ async function main() {
   const liveUrl = liveIndex >= 0 ? process.argv[liveIndex + 1] : null;
 
   const heartbeat = JSON.parse(await readFile(HEARTBEAT_PATH, "utf8"));
-  const todayKstDate = kstDate(new Date());
+  const now = new Date();
+  const todayKstDate = kstDate(now);
+  const expectedKstDate = expectedCollectionDate(now);
 
   let liveHtml = null;
   if (liveUrl) {
@@ -114,9 +126,10 @@ async function main() {
     liveHtml = html;
   }
 
-  const result = evaluateFreshness({ heartbeat, todayKstDate, liveHtml });
+  const result = evaluateFreshness({ heartbeat, todayKstDate, expectedKstDate, liveHtml });
 
   console.log(`오늘(KST): ${result.todayKstDate}`);
+  console.log(`수집 완료 기준일(KST): ${result.expectedKstDate} · 매일 07:20부터 당일 수집 요구`);
   console.log(`마지막 수집(KST): ${result.lastRunKstDate ?? "없음"}`);
   console.log(`마지막 실행 결과: ${heartbeat.lastRunOutcome ?? "없음"} · 트리거: ${heartbeat.lastRunTrigger ?? "없음"}`);
 

@@ -8,8 +8,13 @@ name: 수집 지연 감시
 # 완전히 독립적인 감시는 저장소 밖(Cloudflare Cron 등)에 두어야 한다.
 on:
   schedule:
-    - cron: "23 4 * * *" # KST 13:23 · 당일 예비 스케줄 세 번이 모두 지난 뒤
+    - cron: "23 6 * * *" # KST 15:23 · 당일 예비 스케줄 세 번이 모두 지난 뒤
   workflow_dispatch:
+    inputs:
+      notify:
+        description: "문제 감지 시 별도 알림 메일 발송"
+        type: boolean
+        default: true
 
 concurrency:
   group: collection-staleness-alarm
@@ -24,6 +29,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-node@v5
         with:
@@ -45,7 +52,7 @@ jobs:
           grep -a '^::error::' tmp/freshness.log | sed 's/^::error:://' > tmp/freshness-problems.txt || true
 
       - name: 지연 알림 메일 발송
-        if: steps.freshness.outputs.status != '0'
+        if: steps.freshness.outputs.status != '0' && (github.event_name != 'workflow_dispatch' || inputs.notify)
         env:
           MAIL_SMTP_USER: ${{ secrets.MAIL_SMTP_USER }}
           MAIL_SMTP_PASSWORD: ${{ secrets.MAIL_SMTP_PASSWORD }}
