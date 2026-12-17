@@ -18,6 +18,10 @@ on:
         description: "같은 KST 날짜에 이미 수집했어도 다시 수집하고 재배포"
         type: boolean
         default: false
+      notify:
+        description: "수집 결과 메일 발송"
+        type: boolean
+        default: true
       trigger_source:
         description: "누가 깨웠는지. Cloudflare cron은 cloudflare-cron을 넘긴다"
         type: string
@@ -269,7 +273,7 @@ jobs:
       # curl로 직접 SMTP를 쓴다. 이 작업은 저장소 쓰기 권한을 갖고 있어서 서드파티
       # 액션을 끌어들이지 않는 편이 안전하다.
       - name: 수집 결과 메일 발송
-        if: always() && steps.guard.outputs.needed == 'true'
+        if: always() && steps.guard.outputs.needed == 'true' && (github.event_name != 'workflow_dispatch' || inputs.notify)
         env:
           MAIL_SMTP_USER: ${{ secrets.MAIL_SMTP_USER }}
           MAIL_SMTP_PASSWORD: ${{ secrets.MAIL_SMTP_PASSWORD }}

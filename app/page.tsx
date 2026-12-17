@@ -23,6 +23,7 @@ import framework from "../data/negotiation-framework.json";
 import historicalSeed from "../data/historical-fact-seed.json";
 import currentSeed from "../data/current-2026-fact-seed.json";
 import automationHeartbeat from "../data/automation-heartbeat.json";
+import { expectedCollectionDate } from "../lib/collection-deadline.mjs";
 import { describeCollectionLag, resolveCurrentAsOf } from "../lib/collection-freshness.mjs";
 import { historicalWithUpdates, followUpNotice } from "../lib/record-identity.mjs";
 import { formatDate } from "../lib/display-format.mjs";
@@ -699,10 +700,15 @@ export default function Home() {
   const [correctionMessage, setCorrectionMessage] = useState("");
   const [isSubmittingCorrection, setIsSubmittingCorrection] = useState(false);
   const todayKstDate = useSyncExternalStore(emptySubscribe, readTodayKstDate, () => null);
+  const expectedKstDate = useSyncExternalStore(
+    (onChange) => { const timer = setInterval(onChange, 60_000); return () => clearInterval(timer); },
+    () => expectedCollectionDate(new Date()),
+    () => null,
+  );
   const collectionLag = useMemo(
     () =>
-      todayKstDate ? describeCollectionLag({ heartbeat: automationHeartbeat, todayKstDate }) : null,
-    [todayKstDate],
+      todayKstDate ? describeCollectionLag({ heartbeat: automationHeartbeat, todayKstDate, expectedKstDate: expectedKstDate ?? todayKstDate }) : null,
+    [todayKstDate, expectedKstDate],
   );
   // DB 공개 행이 도착하면 그것으로 갈아탄다. 서버 스냅샷은 시드이므로 하이드레이션이 어긋나지 않는다.
   const factState = useSyncExternalStore(

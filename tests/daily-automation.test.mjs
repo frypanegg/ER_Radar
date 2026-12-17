@@ -767,7 +767,10 @@ test("수집이 멈추면 감시 워크플로가 실패로 드러낸다", async 
   // 저장소 흔적만 보지 않고 공개 페이지까지 확인해 배포 중단도 잡는다.
   assert.match(alarm, /--live\s+https:\/\//);
   // 지연이면 메일을 보내고, 그와 별개로 워크플로도 실패시킨다.
-  assert.match(alarm, /steps\.freshness\.outputs\.status != '0'[\s\S]{0,600}--mode staleness/);
+  const mailStep = alarm.split('- name: 지연 알림 메일 발송')[1]?.split('- name: 판정 결과 반영')[0];
+  assert.ok(mailStep, '지연 메일 단계가 있어야 함');
+  assert.match(mailStep, /if: steps\.freshness\.outputs\.status != '0'/);
+  assert.match(mailStep, /--mode staleness/);
   assert.match(alarm, /판정 결과 반영[\s\S]{0,200}exit 1/);
 });
 

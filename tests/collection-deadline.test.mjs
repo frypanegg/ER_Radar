@@ -23,3 +23,11 @@ test('deadline handles month and year boundaries and already completed early run
  assert.equal(expectedCollectionDate(new Date('2026-11-30T21:20:00Z')),'2026-11-30');
  assert.equal(check('2026-12-16T15:28:01Z',{lastRunKstDate:'2026-12-17',lastRunOutcome:'success'}).fresh,true);
 });
+test('dashboard uses the same deadline and never hides a verification failure',async()=>{
+ const {describeCollectionLag}=await import('../lib/collection-freshness.mjs');
+ const input={heartbeat:{lastRunKstDate:'2026-12-16',lastRunOutcome:'success'},todayKstDate:'2026-12-17',expectedKstDate:'2026-12-16'};
+ assert.equal(describeCollectionLag(input).tone,'fresh');
+ assert.match(describeCollectionLag(input).text,/다음 수집 예정/);
+ assert.equal(describeCollectionLag({...input,expectedKstDate:'2026-12-17'}).tone,'warn');
+ assert.match(describeCollectionLag({...input,heartbeat:{...input.heartbeat,lastRunOutcome:'failure',collectOutcome:'success',verifyOutcome:'failure'}}).text,/검증에 막혀/);
+});
