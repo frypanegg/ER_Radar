@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-12-20T21:37:40.976Z",
+      "kstDate": "2026-12-21",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-12-21",
+      "primarySource": "google",
+      "consideredArticles": 901,
+      "appliedCount": 0,
+      "skippedCount": 901,
+      "applied": [],
+      "skippedReasonCounts": {
+        "scope_excluded": 285,
+        "not_eligible_for_status_aggregation": 420,
+        "retain_main_state": 9,
+        "not_newer_than_recorded_event": 177,
+        "settled_record_needs_equal_grade_evidence": 6,
+        "stage_downgrade_without_explicit_evidence": 4
+      }
+    },
+    {
       "runAt": "2026-12-19T21:39:49.094Z",
       "kstDate": "2026-12-20",
       "ruleVersion": "1.2.0",
@@ -1763,39 +1782,6 @@
         "not_newer_than_recorded_event": 173,
         "settled_record_needs_equal_grade_evidence": 3,
         "stage_downgrade_without_explicit_evidence": 1
-      }
-    },
-    {
-      "runAt": "2026-10-23T21:36:27.462Z",
-      "kstDate": "2026-10-24",
-      "ruleVersion": "1.2.0",
-      "batchKstDate": "2026-10-24",
-      "primarySource": "google",
-      "consideredArticles": 730,
-      "appliedCount": 1,
-      "skippedCount": 729,
-      "applied": [
-        {
-          "companyId": "hd-hyundai-heavy-industries",
-          "companyLegalName": "HD현대중공업 주식회사",
-          "previousStage": "S5",
-          "previousEventDate": "2026-10-01",
-          "nextStage": "S5",
-          "nextEventDate": "2026-10-23",
-          "sourceUrl": "https://fntimes.com/html/view.php?ud=20261023164716750fa6b69a559_18",
-          "sourceName": "한국금융신문",
-          "confidence": 0.91,
-          "eventsApplied": 1
-        }
-      ],
-      "skippedReasonCounts": {
-        "scope_excluded": 242,
-        "not_eligible_for_status_aggregation": 276,
-        "stage_unknown": 10,
-        "retain_main_state": 6,
-        "not_newer_than_recorded_event": 191,
-        "stage_downgrade_without_explicit_evidence": 2,
-        "settled_record_needs_equal_grade_evidence": 2
       }
     }
   ]
