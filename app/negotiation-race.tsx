@@ -1,17 +1,14 @@
 "use client";
 
-/* eslint-disable jsx-a11y/no-noninteractive-tabindex -- Named scroll region needs keyboard focus. */
-
-import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  Flag,
-  Pause,
-  Play,
-  ArrowUpRight,
-  RotateCcw,
-  ChevronLeft,
-  ChevronRight,
-} from "lucide-react";
+  useCallback,
+  useEffect,
+  useId,
+  useMemo,
+  useState,
+  type CSSProperties,
+} from "react";
+import { Flag, Pause, Play, ArrowUpRight, RotateCcw } from "lucide-react";
 import {
   deriveRaceState,
   raceReplay,
@@ -185,6 +182,7 @@ const poses: Record<
 };
 function Runner({ companyId, pose }: { companyId: string; pose: RacePose }) {
   const p = poses[pose];
+  const headClip = useId();
   return (
     <svg
       viewBox="0 0 160 160"
@@ -192,7 +190,7 @@ function Runner({ companyId, pose }: { companyId: string; pose: RacePose }) {
       aria-hidden="true"
     >
       <defs>
-        <clipPath id={`ci-head-${companyId}`} clipPathUnits="userSpaceOnUse">
+        <clipPath id={`ci-head-${headClip}`} clipPathUnits="userSpaceOnUse">
           <circle cx={p.head[0]} cy={p.head[1]} r="18.5" />
         </clipPath>
       </defs>
@@ -262,7 +260,7 @@ function Runner({ companyId, pose }: { companyId: string; pose: RacePose }) {
           width="32"
           height="32"
           preserveAspectRatio="xMidYMid meet"
-          clipPath={`url(#ci-head-${companyId})`}
+          clipPath={`url(#ci-head-${headClip})`}
         />
       </g>
       {pose === "cry" && (
@@ -336,20 +334,44 @@ export function NegotiationRace({
   companies,
   year,
   asOf,
+  selectedCompanyId,
   onSelect,
+  onOpenDetails,
 }: {
   companies: RaceCompany[];
   year: number;
   asOf: string;
+  selectedCompanyId: string;
   onSelect: (companyId: string) => void;
+  onOpenDetails: () => void;
 }) {
-  const trackRef = useRef<HTMLDivElement>(null);
-  const selectedRef = useRef<HTMLButtonElement>(null);
   const [paused, setPaused] = useState(false);
-  const [activeId, setActiveId] = useState("samsung-biologics");
-  const [replayIndex, setReplayIndex] = useState<number | null>(null);
   const active =
-    companies.find((c) => c.companyId === activeId) ?? companies[0];
+    companies.find((c) => c.companyId === selectedCompanyId) ?? companies[0];
+  const [replay, setReplay] = useState<{
+    companyId: string;
+    year: number;
+    index: number;
+  } | null>(null);
+  // 선택은 부모 URL 상태만 공유한다. 다른 회사·다른 연도의 재생은 이어 붙이지 않는다.
+  const replayIndex =
+    replay?.companyId === active?.companyId && replay?.year === year
+      ? replay.index
+      : null;
+  const activeCompanyId = active?.companyId;
+  if (replay && (replay.companyId !== activeCompanyId || replay.year !== year)) {
+    setReplay(null);
+  }
+  const setReplayIndex = useCallback(
+    (index: number | null) => {
+      setReplay(
+        index === null || !activeCompanyId
+          ? null
+          : { companyId: activeCompanyId, year, index },
+      );
+    },
+    [activeCompanyId, year],
+  );
   const states = useMemo(
     () =>
       new Map(companies.map((c) => [c.companyId, deriveRaceState(c, asOf)])),
@@ -370,7 +392,7 @@ export function NegotiationRace({
       1900,
     );
     return () => clearTimeout(timer);
-  }, [replayIndex, frames.length, paused]);
+  }, [replayIndex, frames.length, paused, setReplayIndex]);
   // 연도/데이터가 바뀌면 재생 프레임이 유효할 때만 사용한다.
   const frame = replayIndex !== null ? frames[replayIndex] : null;
   const current = active ? states.get(active.companyId) : null;
@@ -381,20 +403,21 @@ export function NegotiationRace({
       companies.some((c) => zone.codes.includes(c.stage)) ||
       (replayStage && zone.codes.includes(replayStage)),
   );
-  // 재생으로 선수가 뒤로 돌아가도 같은 수평 트랙에서 계속 따라간다.
-  useEffect(() => {
-    if (replayIndex !== null)
-      selectedRef.current?.scrollIntoView({
-        behavior: "smooth",
-        block: "nearest",
-        inline: "center",
-      });
-  }, [replayIndex]);
-  const moveTrack = (direction: number) =>
-    trackRef.current?.scrollBy({
-      left: direction * trackRef.current.clientWidth * 0.75,
-      behavior: "smooth",
-    });
+  const raceCompanies = visibleZones.flatMap((zone) =>
+    companies
+      .filter((company) =>
+        zone.codes.includes(
+          company.companyId === active?.companyId && replayStage
+            ? replayStage
+            : company.stage,
+        ),
+      )
+      .sort(
+        (a, b) =>
+          a.stage.localeCompare(b.stage) ||
+          a.companyId.localeCompare(b.companyId),
+      ),
+  );
   const counts = {
     finish: companies.filter((c) => c.stage === "S7").length,
     rejected: [...states.values()].filter((s) => s.rejectionCount > 0).length,
@@ -447,146 +470,89 @@ export function NegotiationRace({
             · 다른 선수는 현재 위치
           </p>
         )}
-        <div className="race-track-toolbar">
-          <nav className="race-stage-jumps" aria-label="레이스 구간 바로 보기">
-            {visibleZones.map((zone) => (
-              <button
-                type="button"
-                key={zone.id}
-                onClick={() => {
-                  const region = trackRef.current;
-                  const target = region?.querySelector<HTMLElement>(
-                    `.zone-${zone.id}`,
-                  );
-                  if (region && target)
-                    region.scrollTo({
-                      left: target.offsetLeft,
-                      behavior: "smooth",
-                    });
-                }}
-              >
-                {zone.title}
-                <span>
-                  {companies.filter((c) => zone.codes.includes(c.stage)).length}
-                </span>
-              </button>
-            ))}
-          </nav>
-          <div className="race-pan-buttons">
-            <button
-              type="button"
-              aria-label="트랙 왼쪽 보기"
-              onClick={() => moveTrack(-1)}
-            >
-              <ChevronLeft size={18} />
-            </button>
-            <button
-              type="button"
-              aria-label="트랙 오른쪽 보기"
-              onClick={() => moveTrack(1)}
-            >
-              <ChevronRight size={18} />
-            </button>
-          </div>
+        <div
+          className="race-stage-summary"
+          role="list"
+          aria-label="교섭 구간별 기업 수"
+        >
+          {visibleZones.map((zone) => (
+            <span key={zone.id} role="listitem">
+              {zone.title}
+              <b>
+                {companies.filter((c) => zone.codes.includes(c.stage)).length}
+              </b>
+            </span>
+          ))}
         </div>
         <p className="race-scroll-hint">
-          모두 같은 지면 위에 있습니다 · 좌우로 움직이거나 구간 이름을 눌러
-          살펴보세요
+          전체 기업을 한눈에 · 회사를 선택하면 아래 대시보드도 함께 바뀝니다
         </p>
-        {/* 키보드로도 가로 트랙을 스크롤할 수 있는 명명된 영역. */}
         <div
           className="race-scroll"
-          ref={trackRef}
-          role="region"
-          aria-label={`${year}년 기업별 교섭 레이싱 트랙. 가로 스크롤 가능`}
-          tabIndex={0}
+          role="group"
+          aria-label={`${year}년 전체 기업 교섭 트랙`}
         >
-          <div className="race-track">
-            {visibleZones.map((zone) => {
-              const members = companies
-                .filter((c) =>
-                  zone.codes.includes(
-                    c.companyId === active.companyId && replayStage
-                      ? replayStage
-                      : c.stage,
-                  ),
-                )
-                .sort(
-                  (a, b) =>
-                    a.stage.localeCompare(b.stage) ||
-                    a.companyId.localeCompare(b.companyId),
-                );
+          <div
+            className="race-track"
+            style={{ "--race-columns": companies.length } as CSSProperties}
+          >
+            {raceCompanies.map((company, index) => {
+              const selected = company.companyId === active.companyId;
+              const state =
+                selected && frame
+                  ? frame.state
+                  : states.get(company.companyId)!;
+              const stage =
+                selected && replayStage ? replayStage : company.stage;
               return (
-                <div key={zone.id} className={`race-zone zone-${zone.id}`}>
-                  <div className="race-zone-header">
-                    <span>{zone.tag}</span>
-                    <strong>{zone.title}</strong>
-                    <small>{zone.sub}</small>
-                    <b>{members.length}</b>
-                  </div>
-                  <div className="race-zone-runners">
-                    {members.map((company) => {
-                      const selected = company.companyId === active.companyId;
-                      const state =
-                        selected && frame
-                          ? frame.state
-                          : states.get(company.companyId)!;
-                      const stage =
-                        selected && replayStage ? replayStage : company.stage;
-                      return (
-                        <button
-                          key={company.companyId}
-                          ref={selected ? selectedRef : undefined}
-                          type="button"
-                          className={`race-athlete ${selected ? "is-selected" : ""} ${stage === "S4" ? "in-adjustment" : ""}`}
-                          aria-pressed={selected}
-                          aria-label={`${shortName(company.name)} · ${stage} · ${state.caption}`}
-                          title={`${shortName(company.name)} · ${state.caption}`}
-                          onClick={() => {
-                            setActiveId(company.companyId);
-                            setReplayIndex(null);
-                          }}
-                        >
-                          <Runner
-                            companyId={company.companyId}
-                            pose={state.pose}
-                          />
-                          <strong>{shortName(company.name)}</strong>
-                          <span className="race-athlete-caption">
-                            {state.caption}
-                          </span>
-                          {state.rejectionCount > 0 && (
-                            <span
-                              className="race-history-dot"
-                              title={`합의안 부결 ${state.rejectionCount}회 이력`}
-                            >
-                              ↶{state.rejectionCount}
-                            </span>
-                          )}
-                        </button>
-                      );
-                    })}
-                    {members.length === 0 && (
-                      <span className="race-empty">—</span>
-                    )}
-                  </div>
-                </div>
+                <button
+                  key={company.companyId}
+                  type="button"
+                  className={`race-athlete ${selected ? "is-selected" : ""} ${stage === "S4" ? "in-adjustment" : ""} ${index % 2 === 0 ? "name-above" : "name-below"}`}
+                  aria-pressed={selected}
+                  aria-label={`${shortName(company.name)} · ${stage} · ${state.caption}`}
+                  title={`${shortName(company.name)} · ${state.caption}`}
+                  onClick={() => {
+                    setReplayIndex(null);
+                    onSelect(company.companyId);
+                  }}
+                >
+                  <Runner companyId={company.companyId} pose={state.pose} />
+                  <strong>{shortName(company.name)}</strong>
+                  <span className="race-athlete-caption">{state.caption}</span>
+                  {state.rejectionCount > 0 && (
+                    <span
+                      className="race-history-dot"
+                      title={`합의안 부결 ${state.rejectionCount}회 이력`}
+                    >
+                      ↶{state.rejectionCount}
+                    </span>
+                  )}
+                </button>
               );
             })}
           </div>
         </div>
         <div className="race-inspector" aria-live="polite">
           <div className="race-inspector-main">
-            <span className="race-live-tag">
-              {frame ? "경과 재생" : "현재 모습"}
+            <span className="race-selected-pose">
+              <Runner
+                companyId={active.companyId}
+                pose={shown?.pose ?? "unknown"}
+              />
             </span>
-            <strong>{shortName(active.name)}</strong>
-            <span>{shown?.caption}</span>
-            <small>
-              {shown?.evidenceDate
-                ? `${shown.evidenceDate} 확인`
-                : "근거 확인 중"}
-            </small>
+            <div className="race-selected-copy">
+              <span className="race-live-tag">
+                {frame ? "경과 재생" : "현재 모습"}
+              </span>
+              <strong>{shortName(active.name)}</strong>
+              <span>{shown?.caption}</span>
+              <small>
+                {shown?.evidenceDate
+                  ? `${shown.evidenceDate} 확인`
+                  : "근거 확인 중"}
+              </small>
+            </div>
           </div>
           <div className="race-inspector-actions">
             <button
@@ -600,7 +566,7 @@ export function NegotiationRace({
               {playing ? <Pause size={14} /> : <RotateCcw size={14} />}
               {playing ? "재생 종료" : "올해 경과 재생"}
             </button>
-            <button type="button" onClick={() => onSelect(active.companyId)}>
+            <button type="button" onClick={onOpenDetails}>
               교섭 상세 <ArrowUpRight size={14} />
             </button>
           </div>

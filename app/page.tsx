@@ -1001,15 +1001,15 @@ export default function Home() {
         </div>
       </section>
 
-      <NegotiationRace companies={caseExamples} year={selectedYear}
+      <NegotiationRace companies={caseExamples} year={selectedYear} selectedCompanyId={selectedCase.companyId}
         asOf={selectedYear === currentYear ? currentAsOf : caseExamples.reduce(
           (latest, item) => item.flowEvents.reduce((date, event) => event.date <= currentAsOf && event.date > date ? event.date : date, latest),
           `${selectedYear}-12-31`,
         )}
         onSelect={(companyId) => {
           setUrlValue({ c: companyId, stage: null, industry: null, q: null });
-          document.getElementById("board")?.scrollIntoView({ behavior: "smooth" });
-        }} />
+        }}
+        onOpenDetails={() => document.getElementById("board")?.scrollIntoView({ behavior: "smooth" })} />
 
       <section className="dashboard-section" id="board">
         <div className="container">
