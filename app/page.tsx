@@ -40,6 +40,7 @@ import {
   type CaseHistory,
 } from "./bargaining-history";
 import { toKeyPoints } from "./key-points";
+import { NegotiationRace } from "./negotiation-race";
 
 type AgreementType = "WAGE" | "INTEGRATED" | "CBA" | "SUPPLEMENTAL" | "UNKNOWN";
 type BargainingFlowEvent = {
@@ -993,41 +994,22 @@ export default function Home() {
             <p className="hero-footnote"><CircleAlert size={15} /> 교섭 단계 · 완료율 아닌 기사 원문으로 확인한 현재 좌표</p>
           </div>
 
-          {/* 통상적인 교섭 단계 모델. 특정 회사의 좌표가 아니라 이 화면이 쓰는 축을
-              읽는 자리라 고정 표시다. 회사별 현재 단계는 아래 목록과 상세가 맡는다.
-              별도 섹션으로 두기에는 내용이 얇아 제목 옆으로 붙였다. */}
-          <aside className="hero-stage-model" aria-labelledby="hero-stage-model-title">
-            <div className="hero-stage-model-head">
-              <p id="hero-stage-model-title">교섭 단계 모델</p>
-              <span>정렬 좌표 · 진행률 아님</span>
-            </div>
-            <ol className="hero-stage-track">
-              {stageMeta.map((stage) => (
-                <li key={stage.code}>
-                  <span className="hero-stage-dot" aria-hidden="true" />
-                  <span className="hero-stage-code">{stage.code}</span>
-                  <strong>{stage.shortLabel}</strong>
-                </li>
-              ))}
-            </ol>
-            <details className="hero-stage-glossary">
-              <summary>단계 설명 보기</summary>
-              <dl>
-                {stageMeta.map((stage) => (
-                  <div key={stage.code}>
-                    <dt><span className="hero-stage-code">{stage.code}</span> {stage.label}</dt>
-                    <dd>{stage.description}</dd>
-                  </div>
-                ))}
-              </dl>
-            </details>
-            <p className="hero-stage-note">
-              <span aria-hidden="true">≠</span>
-              단계는 법정 필수 순서가 아닌 확인된 교섭 경과입니다. 투표 예정·진행은 S5, 가결 확인은 S6, 협약 체결 확인은 S7이며 발효일은 별도입니다.
-            </p>
-          </aside>
+          <details className="race-framework-glossary">
+            <summary>교섭 단계 기준 보기</summary>
+            <dl>{stageMeta.map(stage => <div key={stage.code}><dt>{stage.code} · {stage.label}</dt><dd>{stage.description}</dd></div>)}</dl>
+          </details>
         </div>
       </section>
+
+      <NegotiationRace companies={caseExamples} year={selectedYear}
+        asOf={selectedYear === currentYear ? currentAsOf : caseExamples.reduce(
+          (latest, item) => item.flowEvents.reduce((date, event) => event.date <= currentAsOf && event.date > date ? event.date : date, latest),
+          `${selectedYear}-12-31`,
+        )}
+        onSelect={(companyId) => {
+          setUrlValue({ c: companyId, stage: null, industry: null, q: null });
+          document.getElementById("board")?.scrollIntoView({ behavior: "smooth" });
+        }} />
 
       <section className="dashboard-section" id="board">
         <div className="container">

@@ -1,0 +1,121 @@
+{
+  "hyundai-motor": {
+    "domain": "hyundai.com",
+    "source": "https://www.google.com/s2/favicons?domain=hyundai.com&sz=128",
+    "bytes": 721
+  },
+  "kia": {
+    "domain": "kia.com",
+    "source": "https://www.google.com/s2/favicons?domain=kia.com&sz=128",
+    "bytes": 391
+  },
+  "samsung-electronics": {
+    "domain": "samsung.com",
+    "source": "https://www.samsung.com/sec/",
+    "note": "Inline header wordmark SVG"
+  },
+  "hd-hyundai-heavy-industries": {
+    "domain": "hd-hhi.com",
+    "source": "https://hd-hhi.com/favicon.svg",
+    "bytes": 822
+  },
+  "posco": {
+    "domain": "posco.com",
+    "source": "https://www.posco.co.kr/homepage/docs/kor7/jsp/resources/images/common/logo_foot.jpg",
+    "bytes": 18222
+  },
+  "sk-hynix": {
+    "domain": "skhynix.com",
+    "source": "https://mis-prod-koce-skhynixhomepage-cdn-01-ep.azureedge.net/img/common/img_logo.png",
+    "bytes": 2296
+  },
+  "hyundai-mobis": {
+    "domain": "mobis.com",
+    "source": "https://www.mobis.com/resources/img/renew/common/logo.png",
+    "bytes": 6514
+  },
+  "hanwha-ocean": {
+    "domain": "hanwhaocean.com",
+    "source": "https://www.hanwhaocean.com/images/common/icon_ci_hanwha.svg",
+    "bytes": 1431
+  },
+  "hyundai-steel": {
+    "domain": "hyundai-steel.com",
+    "source": "https://www.hyundai-steel.com/resources/images/img_logo.png",
+    "bytes": 1381
+  },
+  "gm-korea": {
+    "domain": "gm.com",
+    "source": "https://www.google.com/s2/favicons?domain=gm.com&sz=128",
+    "bytes": 686
+  },
+  "lg-electronics": {
+    "domain": "lge.co.kr",
+    "source": "https://www.google.com/s2/favicons?domain=lge.co.kr&sz=128",
+    "bytes": 1607
+  },
+  "doosan-enerbility": {
+    "domain": "doosanenerbility.com",
+    "source": "https://www.doosanenerbility.com/images/sub/about/ci-img01-2022.png",
+    "bytes": 5853
+  },
+  "samsung-biologics": {
+    "domain": "samsungbiologics.com",
+    "source": "https://samsungbiologics.com/resources/front/en/images/logo.svg"
+  },
+  "korean-air": {
+    "domain": "koreanair.com",
+    "source": "https://www.google.com/s2/favicons?domain=koreanair.com&sz=128",
+    "bytes": 1702
+  },
+  "kb-kookmin-bank": {
+    "domain": "kbstar.com",
+    "source": "https://www.google.com/s2/favicons?domain=kbstar.com&sz=128",
+    "bytes": 3922
+  },
+  "shinhan-bank": {
+    "domain": "shinhan.com",
+    "source": "https://www.google.com/s2/favicons?domain=shinhan.com&sz=128",
+    "bytes": 1454
+  },
+  "coupang": {
+    "domain": "coupang.com",
+    "source": "https://www.google.com/s2/favicons?domain=coupang.com&sz=128",
+    "bytes": 2345
+  },
+  "kakao": {
+    "domain": "kakaocorp.com",
+    "source": "https://www.google.com/s2/favicons?domain=kakaocorp.com&sz=128",
+    "bytes": 398
+  },
+  "korail": {
+    "domain": "korail.com",
+    "source": "https://info.korail.com/common/images/favicon/apple-icon-180x180.png",
+    "bytes": 17701
+  },
+  "lg-uplus": {
+    "domain": "lguplus.com",
+    "source": "https://www.google.com/s2/favicons?domain=lguplus.com&sz=128",
+    "bytes": 1458
+  },
+  "lg-chem": {
+    "domain": "lgchem.com",
+    "source": "https://www.google.com/s2/favicons?domain=lgchem.com&sz=128",
+    "bytes": 854
+  },
+  "kumho-tire": {
+    "domain": "kumhotire.com",
+    "source": "https://www.kumhotire.com/resources/images/common/menu_logo.svg",
+    "bytes": 29103
+  },
+  "seoul-metro": {
+    "domain": "seoulmetro.co.kr",
+    "source": "https://www.seoulmetro.co.kr/images/layout/logo.svg",
+    "bytes": 5640
+  },
+  "lg-display": {
+    "domain": "lgdisplay.com",
+    "source": "https://www.google.com/s2/favicons?domain=lgdisplay.com&sz=128",
+    "bytes": 3033
+  }
+}

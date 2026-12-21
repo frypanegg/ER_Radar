@@ -206,29 +206,21 @@ test("교섭 경과와 종결·이월 상태를 함께 보여준다", async () =
   assert.match(html, /hero-brand/);
 });
 
-test("교섭 단계 모델은 제목 옆에 두고 별도 섹션으로 두지 않는다", async () => {
-  // 단계 축은 특정 회사의 좌표가 아니라 이 화면이 쓰는 축을 읽는 자리다. 그것만으로
-  // 한 섹션과 메뉴 항목을 차지할 만큼의 내용이 아니어서 제목 옆으로 옮겼다.
+test("상단 레이스에 기업별 선수를 표시하고 단계 설명은 접어 둔다", async () => {
   const html = await (await render()).text();
-
-  assert.match(html, /hero-stage-model/, "단계 모델이 히어로에 있어야 한다");
-  assert.match(html, /hero-stage-track/);
-
-  // 10개 단계가 순서대로 다 나와야 축으로 읽힌다.
+  assert.match(html, /올해 교섭, 어디까지 달렸을까/);
+  assert.match(html, /class="negotiation-race/);
+  const tracking = JSON.parse(await readFile(new URL("../data/historical-fact-seed.json", import.meta.url), "utf8")).trackingCompanies;
+  assert.equal((html.match(/class="race-athlete /g) ?? []).length, tracking.length);
+  assert.match(html, /체결 라운지/);
+  assert.match(html, /올해 경과 재생/);
+  assert.match(html, /pose-sleep/);
+  assert.match(html, /<details class="race-framework-glossary"(?![^>]*\bopen\b)/);
   for (const code of ["U", "S0", "S1", "S2", "S3", "S4", "S5", "S6", "S7"]) {
-    assert.match(html, new RegExp(`hero-stage-code">${code}<`), `${code}가 있어야 한다`);
+    assert.match(html, new RegExp(`<dt>${code}`));
   }
-
-  // 설명은 기본으로 접어 둔다. 펼치지 않아도 읽히면 섹션을 옮긴 뜻이 없어진다.
-  assert.match(html, /<details class="hero-stage-glossary"(?![^>]*\bopen\b)/);
-  assert.match(html, /단계 설명 보기/);
-
-  // 옛 섹션과 메뉴 항목은 남지 않아야 한다.
-  assert.doesNotMatch(html, /framework-section/);
-  assert.doesNotMatch(html, /id="framework"/);
-  assert.doesNotMatch(html, /단계 프레임워크/);
-  assert.doesNotMatch(html, /stage-dictionary/);
-  assert.doesNotMatch(html, /단계는 정렬 좌표/);
+  assert.match(html, /거리·속도는 진행률이나 성과 순위가 아니며/);
+  assert.doesNotMatch(html, /framework-section|id="framework"/);
 });
 
 test("교섭현황이 없는 단계 버튼은 눌리지 않는다", async () => {
