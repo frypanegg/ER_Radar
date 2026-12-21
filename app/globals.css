@@ -3415,29 +3415,35 @@ button:focus-visible,
   transform: translateX(-50%);
   font-size: 15px;
   font-weight: 750;
-  line-height: 1.3;
+  line-height: 1.1;
   text-align: center;
+  text-wrap: balance;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
 .race-athlete.name-above > strong {
-  top: 16px;
+  top: 2px;
+  height: 50px;
+  align-content: center;
 }
 .race-athlete.name-below > strong {
   top: 137px;
+}
+.race-name-part {
+  display: inline-block;
 }
 .race-athlete:first-child > strong {
   left: 0;
   width: calc(160% - 4px);
   transform: none;
-  text-align: left;
+  text-align: center;
 }
 .race-athlete:last-child > strong {
   left: auto;
   right: 0;
   width: calc(160% - 4px);
   transform: none;
-  text-align: right;
+  text-align: center;
 }
 .race-athlete:before {
   content: "";
@@ -3786,7 +3792,8 @@ button:focus-visible,
     font-size: 14px;
   }
   .race-athlete.name-above > strong {
-    top: 1px;
+    top: 0;
+    height: 46px;
   }
   .race-athlete.name-below > strong {
     top: 103px;
@@ -3804,14 +3811,14 @@ button:focus-visible,
     right: auto;
     width: calc(160% - 4px);
     transform: none;
-    text-align: left;
+    text-align: center;
   }
   .race-athlete:nth-child(8n) > strong {
     left: auto;
     right: 0;
     width: calc(160% - 4px);
     transform: none;
-    text-align: right;
+    text-align: center;
   }
   .race-athlete.is-finished .race-runner {
     left: calc(var(--finish-mobile-left) + var(--finish-mobile-shift));

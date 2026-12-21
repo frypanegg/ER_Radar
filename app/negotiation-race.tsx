@@ -1,6 +1,7 @@
 "use client";
 
 import {
+  Fragment,
   useCallback,
   useEffect,
   useId,
@@ -16,6 +17,13 @@ import {
   type RacePose,
   type RaceState,
 } from "./race-state";
+
+import {
+  compareRaceRunners,
+  orderedRaceEvents,
+  raceCompanyNameParts,
+  stageArrivalDate,
+} from "./race-layout";
 
 export type RaceCompany = {
   companyId: string;
@@ -406,20 +414,22 @@ export function NegotiationRace({
       companies.some((c) => zone.codes.includes(c.stage)) ||
       (replayStage && zone.codes.includes(replayStage)),
   );
+  const displayCompanies = companies.map((company) =>
+    company.companyId === active?.companyId && frame
+      ? {
+          ...company,
+          stage: frame.event.stage,
+          flowEvents: orderedRaceEvents(company.flowEvents, asOf).slice(
+            0,
+            frame.event.order + 1,
+          ),
+        }
+      : company,
+  );
   const raceCompanies = visibleZones.flatMap((zone) =>
-    companies
-      .filter((company) =>
-        zone.codes.includes(
-          company.companyId === active?.companyId && replayStage
-            ? replayStage
-            : company.stage,
-        ),
-      )
-      .sort(
-        (a, b) =>
-          a.stage.localeCompare(b.stage) ||
-          a.companyId.localeCompare(b.companyId),
-      ),
+    displayCompanies
+      .filter((company) => zone.codes.includes(company.stage))
+      .sort((a, b) => compareRaceRunners(a, b, asOf)),
   );
   const firstFinished = raceCompanies.findIndex(
     (company) =>
@@ -512,6 +522,9 @@ export function NegotiationRace({
                       : undefined
                   }
                   className={`race-athlete ${finished ? "is-finished" : ""} ${selected ? "is-selected" : ""} ${stage === "S4" ? "in-adjustment" : ""} ${index % 2 === 0 ? "name-above" : "name-below"}`}
+                  data-arrival-date={
+                    stageArrivalDate(company, asOf) ?? undefined
+                  }
                   aria-pressed={selected}
                   aria-label={`${shortName(company.name)} · ${stage} · ${state.caption}`}
                   title={`${shortName(company.name)} · ${state.caption}`}
@@ -544,7 +557,16 @@ export function NegotiationRace({
                     </svg>
                   )}
                   <Runner companyId={company.companyId} pose={state.pose} />
-                  <strong>{shortName(company.name)}</strong>
+                  <strong>
+                    {raceCompanyNameParts(company.companyId, company.name).map(
+                      (part, partIndex) => (
+                        <Fragment key={partIndex}>
+                          {partIndex > 0 && <wbr />}
+                          <span className="race-name-part">{part}</span>
+                        </Fragment>
+                      ),
+                    )}
+                  </strong>
                   <span className="race-athlete-caption">{state.caption}</span>
                   {state.rejectionCount > 0 && (
                     <span
