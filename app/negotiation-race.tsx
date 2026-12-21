@@ -2,8 +2,16 @@
 
 /* eslint-disable jsx-a11y/no-noninteractive-tabindex -- Named scroll region needs keyboard focus. */
 
-import { useEffect, useMemo, useState } from "react";
-import { Flag, Pause, Play, ArrowUpRight, RotateCcw } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  Flag,
+  Pause,
+  Play,
+  ArrowUpRight,
+  RotateCcw,
+  ChevronLeft,
+  ChevronRight,
+} from "lucide-react";
 import {
   deriveRaceState,
   raceReplay,
@@ -45,7 +53,7 @@ const zones = [
     id: "race",
     codes: ["S3", "S4"],
     title: "교섭 트랙",
-    sub: "본교섭 · 옆길은 조정 구역",
+    sub: "본교섭 · 교착·조정",
     tag: "S3 / S4",
   },
   {
@@ -73,132 +81,167 @@ const zones = [
 const shortName = (name: string) =>
   name.replace(/주식회사|\(주\)|㈜/g, "").trim();
 
-// 좌표 자체가 자세다. 움직임을 꺼도 팔·다리 모양과 소품으로 상태가 읽힌다.
+// 큰 관절 각도와 다른 무게중심으로 정지 화면에서도 자세를 구분한다.
 const poses: Record<
   RacePose,
   { head: [number, number]; body: string; arms: string; legs: string }
 > = {
   unknown: {
-    head: [46, 22],
-    body: "M46 37 L46 55",
-    arms: "M46 42 L31 49 L29 40 M46 42 L60 36 L67 25",
-    legs: "M46 55 L36 73 M46 55 L56 73",
+    head: [79, 37],
+    body: "M79 59 L79 101",
+    arms: "M79 71 L51 89 L43 68 M79 71 L105 54 L116 32",
+    legs: "M79 101 L60 140 M79 101 L96 140",
   },
   wait: {
-    head: [46, 22],
-    body: "M46 37 L46 55",
-    arms: "M46 42 L32 53 M46 42 L60 53",
-    legs: "M46 55 L38 73 M46 55 L54 73",
+    head: [79, 35],
+    body: "M79 57 L79 101",
+    arms: "M79 71 L55 101 M79 71 L103 101",
+    legs: "M79 101 L64 140 M79 101 L94 140",
   },
   tie: {
-    head: [54, 35],
-    body: "M49 48 L38 57",
-    arms: "M48 49 L60 60 L65 69 M48 49 L53 64 L65 69",
-    legs: "M38 57 L29 69 L43 72 M38 57 L55 58 L65 72",
+    head: [91, 77],
+    body: "M74 91 L49 109",
+    arms: "M75 94 L99 117 L111 134 M75 94 L85 120 L111 134",
+    legs: "M49 109 L31 135 L57 140 M49 109 L84 108 L107 140",
   },
   ready: {
-    head: [60, 35],
-    body: "M48 43 L32 54",
-    arms: "M48 43 L62 58 L67 74 M48 43 L52 60 L54 74",
-    legs: "M32 54 L20 67 L12 70 M32 54 L39 66 L31 74",
+    head: [113, 72],
+    body: "M91 84 L53 100",
+    arms: "M91 84 L112 111 L123 140 M91 84 L96 113 L99 140",
+    legs: "M53 100 L29 126 L13 132 M53 100 L67 126 L52 140",
   },
   run: {
-    head: [53, 20],
-    body: "M48 35 L42 52",
-    arms: "M47 39 L34 36 L28 24 M47 39 L60 49 L69 40",
-    legs: "M42 52 L28 58 L17 48 M42 52 L56 62 L52 75",
+    head: [101, 34],
+    body: "M89 55 L69 94",
+    arms: "M84 64 L55 51 L50 26 M84 64 L112 87 L136 62",
+    legs: "M69 94 L39 110 L15 90 M69 94 L103 110 L92 140",
   },
   stuck: {
-    head: [46, 23],
-    body: "M46 38 L46 55",
-    arms: "M46 42 L30 46 L37 55 M46 42 L62 46 L55 55",
-    legs: "M46 55 L34 73 M46 55 L58 73",
+    head: [66, 70],
+    body: "M68 92 L72 119",
+    arms: "M68 98 L100 98 L104 118 M68 98 L43 116 L62 121",
+    legs: "M72 119 L108 118 L126 140 M72 119 L61 140 L88 140",
   },
   cry: {
-    head: [63, 53],
-    body: "M49 55 L29 58",
-    arms: "M49 55 L61 68 L77 69 M49 55 L58 73 L73 73",
-    legs: "M29 58 L19 70 L34 73 M29 58 L14 60 L9 73",
+    head: [118, 114],
+    body: "M96 118 Q70 76 44 109",
+    arms: "M94 119 L108 138 L145 138 M94 119 L111 100 L132 113",
+    legs: "M44 109 L50 138 L14 138 M44 109 L28 128 L7 128",
   },
   trudge: {
-    head: [52, 28],
-    body: "M47 42 L41 56",
-    arms: "M45 45 L35 59 M45 45 L57 58",
-    legs: "M41 56 L29 74 M41 56 L51 70 L62 73",
+    head: [93, 54],
+    body: "M78 75 L64 104",
+    arms: "M75 82 L48 111 M75 82 L96 112",
+    legs: "M64 104 L44 140 L29 140 M64 104 L86 133 L108 140",
   },
   crawl: {
-    head: [68, 42],
-    body: "M54 50 L32 49",
-    arms: "M54 50 L62 62 L71 72 M54 50 L48 64 L57 73",
-    legs: "M32 49 L21 62 L29 73 M32 49 L14 54 L11 72",
+    head: [125, 68],
+    body: "M103 89 L54 87",
+    arms: "M103 89 L119 111 L121 140 M103 89 L89 113 L97 140",
+    legs: "M54 87 L34 116 L51 140 M54 87 L20 100 L14 140",
   },
   rise: {
-    head: [51, 28],
-    body: "M46 42 L37 55",
-    arms: "M45 45 L55 57 L50 64 M45 45 L28 50 L24 39",
-    legs: "M37 55 L24 70 L36 73 M37 55 L52 59 L61 73",
+    head: [93, 56],
+    body: "M80 76 L61 104",
+    arms: "M79 85 L102 103 L93 116 M79 85 L47 84 L37 61",
+    legs: "M61 104 L35 136 L57 140 M61 104 L94 111 L112 140",
   },
   careful: {
-    head: [48, 22],
-    body: "M46 37 L42 55",
-    arms: "M46 42 L60 40 L63 49 M46 42 L55 52 L65 49",
-    legs: "M42 55 L35 73 M42 55 L53 64 L62 69",
+    head: [79, 39],
+    body: "M79 61 L72 104",
+    arms: "M78 74 L104 69 L109 91 M78 74 L92 99 L113 93",
+    legs: "M72 104 L61 140 M72 104 L94 122 L112 132",
   },
   agree: {
-    head: [49, 20],
-    body: "M46 35 L40 53",
-    arms: "M46 39 L59 31 L62 20 M46 39 L30 45 L22 35",
-    legs: "M40 53 L26 61 L14 57 M40 53 L54 62 L51 75",
+    head: [86, 32],
+    body: "M78 54 L62 93",
+    arms: "M76 65 L108 45 L118 18 M76 65 L45 78 L28 57",
+    legs: "M62 93 L34 116 L12 108 M62 93 L94 113 L84 140",
   },
   approved: {
-    head: [46, 23],
-    body: "M46 38 L46 55",
-    arms: "M46 42 L31 30 L24 17 M46 42 L61 30 L68 14",
-    legs: "M46 55 L34 73 M46 55 L58 73",
+    head: [80, 40],
+    body: "M80 62 L80 102",
+    arms: "M80 74 L51 50 L39 25 M80 74 L111 47 L124 18",
+    legs: "M80 102 L58 140 M80 102 L103 140",
   },
   win: {
-    head: [46, 19],
-    body: "M46 34 L46 52",
-    arms: "M46 38 L28 26 L20 12 M46 38 L64 26 L72 12",
-    legs: "M46 52 L30 67 L20 62 M46 52 L61 67 L72 62",
+    head: [80, 31],
+    body: "M80 53 L80 94",
+    arms: "M80 65 L47 36 L33 11 M80 65 L114 36 L128 11",
+    legs: "M80 94 L48 124 L25 113 M80 94 L112 124 L136 113",
   },
   rest: {
-    head: [41, 31],
-    body: "M41 46 L38 60",
-    arms: "M41 49 L55 57 L64 49 M41 49 L27 57",
-    legs: "M38 60 L56 61 L66 74 M38 60 L38 73 L52 73",
+    head: [56, 73],
+    body: "M60 95 L67 119",
+    arms: "M62 101 L95 111 L108 87 M62 101 L38 115",
+    legs: "M67 119 L102 117 L126 140 M67 119 L61 140 L86 140",
   },
   sleep: {
-    head: [70, 52],
-    body: "M55 58 L34 61",
-    arms: "M53 58 L58 69 L74 69 M53 58 L46 68 L37 65",
-    legs: "M34 61 L20 65 L8 62 M34 61 L23 73 L10 73",
+    head: [123, 114],
+    body: "M100 123 L60 124",
+    arms: "M100 123 L117 135 L145 135 M100 123 L82 134 L67 129",
+    legs: "M60 124 L35 132 L8 132 M60 124 L36 140 L10 140",
   },
 };
 function Runner({ companyId, pose }: { companyId: string; pose: RacePose }) {
   const p = poses[pose];
   return (
     <svg
-      viewBox="0 0 94 86"
+      viewBox="0 0 160 160"
       className={`race-runner pose-${pose}`}
       aria-hidden="true"
     >
+      <defs>
+        <clipPath id={`ci-head-${companyId}`} clipPathUnits="userSpaceOnUse">
+          <circle cx={p.head[0]} cy={p.head[1]} r="18.5" />
+        </clipPath>
+      </defs>
       <ellipse
-        cx="47"
-        cy="78"
-        rx="31"
-        ry="3"
+        cx="80"
+        cy="146"
+        rx="65"
+        ry="4"
         fill="currentColor"
-        opacity=".1"
+        opacity=".09"
       />
       {pose === "sleep" && (
-        <rect x="62" y="65" width="26" height="9" rx="4" fill="#c8dfc4" />
+        <>
+          <rect
+            x="106"
+            y="133"
+            width="47"
+            height="14"
+            rx="7"
+            fill="#fff9e9"
+            stroke="#a9bd9c"
+            strokeWidth="2"
+          />
+          <path
+            d="M16 145 H102"
+            stroke="#b1c5a5"
+            strokeWidth="5"
+            strokeLinecap="round"
+          />
+        </>
+      )}
+      {pose === "cry" && (
+        <ellipse cx="135" cy="144" rx="19" ry="3" fill="#88cde6" opacity=".6" />
+      )}
+      {(pose === "run" || pose === "agree") && (
+        <g
+          className="runner-speed"
+          stroke="#9cae9a"
+          strokeWidth="3"
+          strokeLinecap="round"
+        >
+          <path d="M14 48 H33 M7 60 H25 M15 72 H31" />
+        </g>
       )}
       <g
         className="runner-body"
         fill="none"
         stroke="currentColor"
-        strokeWidth="3.3"
+        strokeWidth="6"
         strokeLinecap="round"
         strokeLinejoin="round"
       >
@@ -208,44 +251,45 @@ function Runner({ companyId, pose }: { companyId: string; pose: RacePose }) {
         <circle
           cx={p.head[0]}
           cy={p.head[1]}
-          r="15.5"
+          r="21"
           fill="white"
-          strokeWidth="1.4"
+          strokeWidth="2.4"
         />
         <image
           href={`/company-ci/${companyId}.png`}
-          x={p.head[0] - 11}
-          y={p.head[1] - 11}
-          width="22"
-          height="22"
+          x={p.head[0] - 16}
+          y={p.head[1] - 16}
+          width="32"
+          height="32"
           preserveAspectRatio="xMidYMid meet"
+          clipPath={`url(#ci-head-${companyId})`}
         />
       </g>
       {pose === "cry" && (
-        <g className="runner-tears" fill="#58b8de">
-          <path d="M78 51 q-6 8 0 9 q6-1 0-9" />
-          <path d="M85 60 q-5 7 0 8 q5-1 0-8" />
+        <g className="runner-tears" fill="#42a9d1">
+          <path d="M143 112 q-7 11 0 12 q7-1 0-12" />
+          <path d="M150 125 q-5 8 0 9 q5-1 0-9" />
         </g>
       )}
       {pose === "sleep" && (
         <text
           className="runner-zzz"
-          x="62"
-          y="27"
+          x="111"
+          y="73"
           fill="#658861"
-          fontSize="13"
-          fontWeight="800"
+          fontSize="23"
+          fontWeight="900"
         >
           Zzz
         </text>
       )}
       {pose === "unknown" && (
-        <text x="68" y="20" fill="#8995a0" fontSize="17" fontWeight="800">
+        <text x="120" y="30" fill="#8995a0" fontSize="24" fontWeight="800">
           ?
         </text>
       )}
       {pose === "stuck" && (
-        <text x="72" y="31" fill="#bd7842" fontSize="15">
+        <text x="105" y="69" fill="#bd7842" fontSize="24" fontWeight="800">
           …
         </text>
       )}
@@ -253,24 +297,35 @@ function Runner({ companyId, pose }: { companyId: string; pose: RacePose }) {
         <g
           transform={
             pose === "agree"
-              ? "translate(57 6) rotate(8)"
-              : "translate(58 38) rotate(-8)"
+              ? "translate(111 5) rotate(8)"
+              : "translate(100 68) rotate(-8)"
           }
         >
-          <rect width="15" height="20" rx="2" fill="#fff9e2" stroke="#c7a457" />
-          <path d="M3 6 h9 M3 10 h9 M3 14 h6" stroke="#c7a457" />
+          <rect
+            width="26"
+            height="34"
+            rx="3"
+            fill="#fff3ce"
+            stroke="#bf9441"
+            strokeWidth="2"
+          />
+          <path
+            d="M6 10 h14 M6 17 h14 M6 24 h10"
+            stroke="#bf9441"
+            strokeWidth="2"
+          />
         </g>
       )}
       {pose === "approved" && (
-        <text x="65" y="15" fill="#309575" fontSize="20" fontWeight="900">
+        <text x="118" y="25" fill="#309575" fontSize="30" fontWeight="900">
           ✓
         </text>
       )}
       {pose === "win" && (
         <g fill="#dfa84e">
-          <circle cx="12" cy="20" r="2" />
-          <circle cx="80" cy="31" r="2" />
-          <path d="M28 4 l2 5 M65 4 l-2 5" stroke="#dfa84e" strokeWidth="2" />
+          <circle cx="14" cy="32" r="3" />
+          <circle cx="147" cy="50" r="3" />
+          <path d="M51 8 l4 8 M111 8 l-4 8" stroke="#dfa84e" strokeWidth="3" />
         </g>
       )}
     </svg>
@@ -288,8 +343,10 @@ export function NegotiationRace({
   asOf: string;
   onSelect: (companyId: string) => void;
 }) {
+  const trackRef = useRef<HTMLDivElement>(null);
+  const selectedRef = useRef<HTMLButtonElement>(null);
   const [paused, setPaused] = useState(false);
-  const [activeId, setActiveId] = useState("posco");
+  const [activeId, setActiveId] = useState("samsung-biologics");
   const [replayIndex, setReplayIndex] = useState<number | null>(null);
   const active =
     companies.find((c) => c.companyId === activeId) ?? companies[0];
@@ -324,15 +381,20 @@ export function NegotiationRace({
       companies.some((c) => zone.codes.includes(c.stage)) ||
       (replayStage && zone.codes.includes(replayStage)),
   );
-  const zoneWidths: Record<string, number> = {
-    unknown: 85,
-    start: 100,
-    ready: 105,
-    race: 250,
-    agreement: 150,
-    approved: 200,
-    finish: 350,
-  };
+  // 재생으로 선수가 뒤로 돌아가도 같은 수평 트랙에서 계속 따라간다.
+  useEffect(() => {
+    if (replayIndex !== null)
+      selectedRef.current?.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+        inline: "center",
+      });
+  }, [replayIndex]);
+  const moveTrack = (direction: number) =>
+    trackRef.current?.scrollBy({
+      left: direction * trackRef.current.clientWidth * 0.75,
+      behavior: "smooth",
+    });
   const counts = {
     finish: companies.filter((c) => c.stage === "S7").length,
     rejected: [...states.values()].filter((s) => s.rejectionCount > 0).length,
@@ -385,31 +447,61 @@ export function NegotiationRace({
             · 다른 선수는 현재 위치
           </p>
         )}
+        <div className="race-track-toolbar">
+          <nav className="race-stage-jumps" aria-label="레이스 구간 바로 보기">
+            {visibleZones.map((zone) => (
+              <button
+                type="button"
+                key={zone.id}
+                onClick={() => {
+                  const region = trackRef.current;
+                  const target = region?.querySelector<HTMLElement>(
+                    `.zone-${zone.id}`,
+                  );
+                  if (region && target)
+                    region.scrollTo({
+                      left: target.offsetLeft,
+                      behavior: "smooth",
+                    });
+                }}
+              >
+                {zone.title}
+                <span>
+                  {companies.filter((c) => zone.codes.includes(c.stage)).length}
+                </span>
+              </button>
+            ))}
+          </nav>
+          <div className="race-pan-buttons">
+            <button
+              type="button"
+              aria-label="트랙 왼쪽 보기"
+              onClick={() => moveTrack(-1)}
+            >
+              <ChevronLeft size={18} />
+            </button>
+            <button
+              type="button"
+              aria-label="트랙 오른쪽 보기"
+              onClick={() => moveTrack(1)}
+            >
+              <ChevronRight size={18} />
+            </button>
+          </div>
+        </div>
         <p className="race-scroll-hint">
-          좌우로 넘겨 전체 트랙 보기 → · 선수를 누르면 경과를 볼 수 있어요
+          모두 같은 지면 위에 있습니다 · 좌우로 움직이거나 구간 이름을 눌러
+          살펴보세요
         </p>
         {/* 키보드로도 가로 트랙을 스크롤할 수 있는 명명된 영역. */}
         <div
           className="race-scroll"
+          ref={trackRef}
           role="region"
           aria-label={`${year}년 기업별 교섭 레이싱 트랙. 가로 스크롤 가능`}
           tabIndex={0}
         >
-          <div
-            className="race-track"
-            style={{
-              gridTemplateColumns: visibleZones
-                .map(
-                  (zone) =>
-                    `minmax(${zoneWidths[zone.id]}px, ${zoneWidths[zone.id]}fr)`,
-                )
-                .join(" "),
-              minWidth: visibleZones.reduce(
-                (total, zone) => total + zoneWidths[zone.id],
-                0,
-              ),
-            }}
-          >
+          <div className="race-track">
             {visibleZones.map((zone) => {
               const members = companies
                 .filter((c) =>
@@ -419,7 +511,11 @@ export function NegotiationRace({
                       : c.stage,
                   ),
                 )
-                .sort((a, b) => a.companyId.localeCompare(b.companyId));
+                .sort(
+                  (a, b) =>
+                    a.stage.localeCompare(b.stage) ||
+                    a.companyId.localeCompare(b.companyId),
+                );
               return (
                 <div key={zone.id} className={`race-zone zone-${zone.id}`}>
                   <div className="race-zone-header">
@@ -440,6 +536,7 @@ export function NegotiationRace({
                       return (
                         <button
                           key={company.companyId}
+                          ref={selected ? selectedRef : undefined}
                           type="button"
                           className={`race-athlete ${selected ? "is-selected" : ""} ${stage === "S4" ? "in-adjustment" : ""}`}
                           aria-pressed={selected}
@@ -450,11 +547,6 @@ export function NegotiationRace({
                             setReplayIndex(null);
                           }}
                         >
-                          {stage === "S4" && (
-                            <span className="race-adjustment-tag">
-                              조정 구역
-                            </span>
-                          )}
                           <Runner
                             companyId={company.companyId}
                             pose={state.pose}
