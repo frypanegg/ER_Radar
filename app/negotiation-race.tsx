@@ -359,7 +359,10 @@ export function NegotiationRace({
       ? replay.index
       : null;
   const activeCompanyId = active?.companyId;
-  if (replay && (replay.companyId !== activeCompanyId || replay.year !== year)) {
+  if (
+    replay &&
+    (replay.companyId !== activeCompanyId || replay.year !== year)
+  ) {
     setReplay(null);
   }
   const setReplayIndex = useCallback(
@@ -418,10 +421,12 @@ export function NegotiationRace({
           a.companyId.localeCompare(b.companyId),
       ),
   );
-  const counts = {
-    finish: companies.filter((c) => c.stage === "S7").length,
-    rejected: [...states.values()].filter((s) => s.rejectionCount > 0).length,
-  };
+  const firstFinished = raceCompanies.findIndex(
+    (company) =>
+      (company.companyId === active?.companyId && replayStage
+        ? replayStage
+        : company.stage) === "S7",
+  );
   if (!active) return null;
   return (
     <section
@@ -435,10 +440,6 @@ export function NegotiationRace({
               <Flag size={13} /> {year} BARGAINING RACE
             </p>
             <h2 id="race-title">올해 교섭, 어디까지 달렸을까?</h2>
-            <p className="race-description">
-              한 번에 도착한 회사도, 다시 출발한 회사도. 선수들의 자세에 올해의
-              이야기가 담겨 있습니다.
-            </p>
           </div>
           <button
             className="race-motion-button"
@@ -451,25 +452,10 @@ export function NegotiationRace({
           </button>
         </div>
         <div className="race-scoreboard">
-          <span>
-            <b>{companies.length}</b>개 기업 출전
-          </span>
-          <span>
-            <b>{counts.finish}</b>개 기업 체결
-          </span>
-          <span>
-            <b>{counts.rejected}</b>개 기업 합의안 부결 이력
-          </span>
           <span className="race-asof">
-            {year}년 교섭 · 기준 {asOf}
+            {year} · {asOf}
           </span>
         </div>
-        {frame && (
-          <p className="race-playback-note">
-            {shortName(active.name)} 경과 재생 중 · {frame.event.date} 당시 모습
-            · 다른 선수는 현재 위치
-          </p>
-        )}
         <div
           className="race-stage-summary"
           role="list"
@@ -484,9 +470,7 @@ export function NegotiationRace({
             </span>
           ))}
         </div>
-        <p className="race-scroll-hint">
-          전체 기업을 한눈에 · 회사를 선택하면 아래 대시보드도 함께 바뀝니다
-        </p>
+
         <div
           className="race-scroll"
           role="group"
@@ -504,11 +488,30 @@ export function NegotiationRace({
                   : states.get(company.companyId)!;
               const stage =
                 selected && replayStage ? replayStage : company.stage;
+              const finished = stage === "S7";
+              const finishIndex = index - firstFinished;
+              const mobileFinishIndex =
+                (index % 8) -
+                (Math.floor(index / 8) === Math.floor(firstFinished / 8)
+                  ? firstFinished % 8
+                  : 0);
+              const finishMarker =
+                finished && (finishIndex === 0 || index % 8 === 0);
               return (
                 <button
                   key={company.companyId}
                   type="button"
-                  className={`race-athlete ${selected ? "is-selected" : ""} ${stage === "S4" ? "in-adjustment" : ""} ${index % 2 === 0 ? "name-above" : "name-below"}`}
+                  style={
+                    finished
+                      ? ({
+                          "--finish-left": `${50 - finishIndex * 100}%`,
+                          "--finish-shift": `${finishIndex * 9}px`,
+                          "--finish-mobile-left": `${50 - mobileFinishIndex * 100}%`,
+                          "--finish-mobile-shift": `${mobileFinishIndex * 9}px`,
+                        } as CSSProperties)
+                      : undefined
+                  }
+                  className={`race-athlete ${finished ? "is-finished" : ""} ${selected ? "is-selected" : ""} ${stage === "S4" ? "in-adjustment" : ""} ${index % 2 === 0 ? "name-above" : "name-below"}`}
                   aria-pressed={selected}
                   aria-label={`${shortName(company.name)} · ${stage} · ${state.caption}`}
                   title={`${shortName(company.name)} · ${state.caption}`}
@@ -517,6 +520,29 @@ export function NegotiationRace({
                     onSelect(company.companyId);
                   }}
                 >
+                  {finishMarker && (
+                    <svg
+                      className={`race-finish-ribbon ${finishIndex > 0 ? "mobile-finish-marker" : ""}`}
+                      viewBox="0 0 28 54"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M3 53 V7 M25 53 V3"
+                        stroke="#819277"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                      />
+                      <path
+                        d="M3 20 Q13 27 25 16 L25 23 Q13 34 3 27 Z"
+                        fill="#ce6461"
+                      />
+                      <path
+                        d="M7 22 L10 29 M16 23 L19 26"
+                        stroke="#fff4e7"
+                        strokeWidth="2"
+                      />
+                    </svg>
+                  )}
                   <Runner companyId={company.companyId} pose={state.pose} />
                   <strong>{shortName(company.name)}</strong>
                   <span className="race-athlete-caption">{state.caption}</span>
@@ -570,11 +596,6 @@ export function NegotiationRace({
               교섭 상세 <ArrowUpRight size={14} />
             </button>
           </div>
-          <p className="race-evidence">
-            {frame
-              ? `${frame.event.date} · ${frame.event.label} — ${frame.event.summary ?? ""}`
-              : shown?.evidence}
-          </p>
           {frame && (
             <div
               className="race-replay-progress"
@@ -588,24 +609,6 @@ export function NegotiationRace({
             </div>
           )}
         </div>
-        <details className="race-legend">
-          <summary>자세 읽는 법 · 연출 기준</summary>
-          <p>
-            달리기 = 본교섭 · 털썩/눈물 = 합의안 부결 · 터덜터덜 = 부결 후
-            재교섭 · 합의안을 꼭 안기 = 재잠정합의 · 만세 = 가결/체결 · 낮잠 =
-            체결 확인 후 30일 이상
-          </p>
-          <p>
-            기어가기(14일)·엎드려 울기(30일)는 실제 쟁의행위의 지속이 마지막
-            사건에서 확인된 구간에만 적용합니다. 오래된 기사나 투표 가결만으로
-            쟁의 지속을 추정하지 않습니다. ↶는 합의안 부결 이력입니다.
-          </p>
-        </details>
-        <p className="race-footnote">
-          위치는 확인된 교섭 단계, 자세는 확인된 사건의 의인화입니다.
-          거리·속도는 진행률이나 성과 순위가 아니며, 단계는 되돌아가거나 건너뛸
-          수 있습니다. CI는 기업 식별용입니다.
-        </p>
       </div>
     </section>
   );

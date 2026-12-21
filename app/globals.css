@@ -3305,12 +3305,7 @@ button:focus-visible,
   margin: 0 0 8px;
   line-height: 1.2;
 }
-.race-description {
-  font-size: 12px;
-  color: var(--muted);
-  margin: 0;
-  line-height: 1.7;
-}
+
 .race-motion-button,
 .race-inspector-actions button {
   display: inline-flex;
@@ -3349,11 +3344,7 @@ button:focus-visible,
   margin-left: auto;
   font-size: 11px;
 }
-.race-scroll-hint {
-  font-size: 11px;
-  color: #758579;
-  margin: 0 0 7px;
-}
+
 .race-stage-summary {
   display: flex;
   flex-wrap: wrap;
@@ -3417,6 +3408,7 @@ button:focus-visible,
   overflow: visible;
 }
 .race-athlete > strong {
+  z-index: 4;
   position: absolute;
   left: 50%;
   width: calc(200% - 6px);
@@ -3486,6 +3478,26 @@ button:focus-visible,
   color: #a16b49;
   font-size: 11px;
   font-weight: 750;
+}
+.race-athlete.is-finished .race-runner {
+  left: calc(var(--finish-left) + var(--finish-shift));
+  width: 36px;
+  pointer-events: none;
+}
+.race-athlete.is-selected {
+  z-index: 3;
+}
+.race-finish-ribbon {
+  position: absolute;
+  top: 61px;
+  left: -9px;
+  width: 28px;
+  height: 54px;
+  pointer-events: none;
+  z-index: 1;
+}
+.mobile-finish-marker {
+  display: none;
 }
 .race-inspector {
   position: relative;
@@ -3562,14 +3574,7 @@ button:focus-visible,
   opacity: 0.4;
   cursor: default;
 }
-.race-evidence {
-  width: 100%;
-  font-size: 11px;
-  color: #7a8276;
-  line-height: 1.6;
-  margin: 0;
-  overflow-wrap: anywhere;
-}
+
 .race-replay-progress {
   position: absolute;
   bottom: 0;
@@ -3585,26 +3590,7 @@ button:focus-visible,
   background: #84a277;
   transition: width 0.3s;
 }
-.race-legend {
-  font-size: 11px;
-  color: #77836f;
-  line-height: 1.8;
-  margin: 12px 2px 0;
-}
-.race-legend summary {
-  cursor: pointer;
-  font-weight: 700;
-  width: fit-content;
-}
-.race-legend p {
-  margin: 7px 0;
-}
-.race-footnote {
-  font-size: 11px;
-  color: #899182;
-  line-height: 1.7;
-  margin: 7px 2px 0;
-}
+
 .runner-body {
   transform-origin: 80px 140px;
   animation: race-bob 1.8s ease-in-out infinite;
@@ -3744,9 +3730,7 @@ button:focus-visible,
     font-size: 24px;
     max-width: 240px;
   }
-  .race-description {
-    font-size: 11px;
-  }
+
   .race-motion-button {
     font-size: 11px;
     padding: 7px;
@@ -3772,9 +3756,7 @@ button:focus-visible,
   .race-inspector-main > small {
     width: 100%;
   }
-  .race-footnote {
-    font-size: 11px;
-  }
+
   .negotiation-race {
     padding-top: 12px;
   }
@@ -3831,6 +3813,19 @@ button:focus-visible,
     transform: none;
     text-align: right;
   }
+  .race-athlete.is-finished .race-runner {
+    left: calc(var(--finish-mobile-left) + var(--finish-mobile-shift));
+    width: 30px;
+  }
+  .race-finish-ribbon {
+    top: 38px;
+    left: -8px;
+    width: 24px;
+    height: 48px;
+  }
+  .mobile-finish-marker {
+    display: block;
+  }
   .race-history-dot {
     top: 39px;
   }
@@ -3865,14 +3860,4 @@ button:focus-visible,
 }
 .race-track {
   isolation: isolate;
-}
-
-.race-playback-note {
-  font-size: 11px;
-  line-height: 1.6;
-  color: #9b6a3f;
-  background: #f9eddd;
-  border-radius: 6px;
-  padding: 7px 10px;
-  margin: 0 0 8px;
 }

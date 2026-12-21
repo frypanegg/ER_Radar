@@ -219,7 +219,8 @@ test("상단 레이스에 기업별 선수를 표시하고 단계 설명은 접�
   for (const code of ["U", "S0", "S1", "S2", "S3", "S4", "S5", "S6", "S7"]) {
     assert.match(html, new RegExp(`<dt>${code}`));
   }
-  assert.match(html, /거리·속도는 진행률이나 성과 순위가 아니며/);
+  assert.doesNotMatch(html, /전체 기업을 한눈에|자세 읽는 법|연출 기준|위치는 확인된 교섭 단계|race-footnote/);
+  assert.match(html, /race-finish-ribbon/);
   assert.doesNotMatch(html, /framework-section|id="framework"/);
 });
 
