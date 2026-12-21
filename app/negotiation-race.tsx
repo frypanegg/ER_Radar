@@ -195,6 +195,11 @@ function Runner({ companyId, pose }: { companyId: string; pose: RacePose }) {
     <svg
       viewBox="0 0 160 160"
       className={`race-runner pose-${pose}`}
+      style={
+        {
+          "--runner-head-offset": `${(-p.head[0] / 160) * 100}%`,
+        } as CSSProperties
+      }
       aria-hidden="true"
     >
       <defs>
@@ -500,27 +505,12 @@ export function NegotiationRace({
                 selected && replayStage ? replayStage : company.stage;
               const finished = stage === "S7";
               const finishIndex = index - firstFinished;
-              const mobileFinishIndex =
-                (index % 8) -
-                (Math.floor(index / 8) === Math.floor(firstFinished / 8)
-                  ? firstFinished % 8
-                  : 0);
               const finishMarker =
                 finished && (finishIndex === 0 || index % 8 === 0);
               return (
                 <button
                   key={company.companyId}
                   type="button"
-                  style={
-                    finished
-                      ? ({
-                          "--finish-left": `${50 - finishIndex * 100}%`,
-                          "--finish-shift": `${finishIndex * 9}px`,
-                          "--finish-mobile-left": `${50 - mobileFinishIndex * 100}%`,
-                          "--finish-mobile-shift": `${mobileFinishIndex * 9}px`,
-                        } as CSSProperties)
-                      : undefined
-                  }
                   className={`race-athlete ${finished ? "is-finished" : ""} ${selected ? "is-selected" : ""} ${stage === "S4" ? "in-adjustment" : ""} ${index % 2 === 0 ? "name-above" : "name-below"}`}
                   data-arrival-date={
                     stageArrivalDate(company, asOf) ?? undefined

@@ -3383,6 +3383,7 @@ button:focus-visible,
   padding: 0;
 }
 .race-athlete {
+  --race-anchor: 50%;
   position: relative;
   display: block;
   min-width: 0;
@@ -3396,11 +3397,11 @@ button:focus-visible,
 }
 .race-athlete .race-runner {
   position: absolute;
-  left: 50%;
+  left: var(--race-anchor);
   top: 72px;
   width: min(44px, 100%);
   height: 44px;
-  transform: translateX(-50%);
+  transform: translateX(var(--runner-head-offset));
 }
 .race-runner {
   display: block;
@@ -3410,7 +3411,7 @@ button:focus-visible,
 .race-athlete > strong {
   z-index: 4;
   position: absolute;
-  left: 50%;
+  left: var(--race-anchor);
   width: calc(200% - 6px);
   transform: translateX(-50%);
   font-size: 15px;
@@ -3432,23 +3433,20 @@ button:focus-visible,
 .race-name-part {
   display: inline-block;
 }
-.race-athlete:first-child > strong {
-  left: 0;
-  width: calc(160% - 4px);
-  transform: none;
-  text-align: center;
+.race-athlete:first-child {
+  --race-anchor: calc(80% - 2px);
 }
+.race-athlete:last-child {
+  --race-anchor: calc(20% + 2px);
+}
+.race-athlete:first-child > strong,
 .race-athlete:last-child > strong {
-  left: auto;
-  right: 0;
   width: calc(160% - 4px);
-  transform: none;
-  text-align: center;
 }
 .race-athlete:before {
   content: "";
   position: absolute;
-  left: 50%;
+  left: var(--race-anchor);
   width: 1px;
   background: #c4d2ba;
 }
@@ -3486,9 +3484,13 @@ button:focus-visible,
   font-weight: 750;
 }
 .race-athlete.is-finished .race-runner {
-  left: calc(var(--finish-left) + var(--finish-shift));
-  width: 36px;
+  top: 63px;
+  width: 54px;
+  height: 54px;
   pointer-events: none;
+}
+.race-athlete.is-finished.name-above:before {
+  height: 35px;
 }
 .race-athlete.is-selected {
   z-index: 3;
@@ -3806,23 +3808,31 @@ button:focus-visible,
     top: 89px;
     height: 10px;
   }
-  .race-athlete:nth-child(8n + 1) > strong {
-    left: 0;
-    right: auto;
-    width: calc(160% - 4px);
-    transform: none;
-    text-align: center;
+  .race-athlete:first-child,
+  .race-athlete:last-child {
+    --race-anchor: 50%;
   }
+  .race-athlete:first-child > strong,
+  .race-athlete:last-child > strong {
+    width: calc(200% - 6px);
+  }
+  .race-athlete:nth-child(8n + 1) {
+    --race-anchor: calc(80% - 2px);
+  }
+  .race-athlete:nth-child(8n) {
+    --race-anchor: calc(20% + 2px);
+  }
+  .race-athlete:nth-child(8n + 1) > strong,
   .race-athlete:nth-child(8n) > strong {
-    left: auto;
-    right: 0;
     width: calc(160% - 4px);
-    transform: none;
-    text-align: center;
   }
   .race-athlete.is-finished .race-runner {
-    left: calc(var(--finish-mobile-left) + var(--finish-mobile-shift));
-    width: 30px;
+    top: 44px;
+    width: min(44px, 100%);
+    height: 44px;
+  }
+  .race-athlete.is-finished.name-above:before {
+    height: 23px;
   }
   .race-finish-ribbon {
     top: 38px;
