@@ -153,6 +153,7 @@ jobs:
             mkdir -p tmp
             cp data/daily-update-audit.json tmp/blocked-audit.json 2>/dev/null || true
             cp public/data/news-candidates.json tmp/blocked-candidates.json 2>/dev/null || true
+            cp data/current-2026-fact-seed.json tmp/blocked-fact-seed.json 2>/dev/null || true
 
             git checkout -- \
               public/data/news-candidates.json \
@@ -184,7 +185,7 @@ jobs:
           bash scripts/push-daily-update.sh
 
       - name: 게시 실패 수집 자료 보존
-        if: always() && steps.guard.outputs.needed == 'true' && steps.commit.outcome == 'failure'
+        if: always() && steps.guard.outputs.needed == 'true' && (steps.verify.outcome != 'success' || steps.commit.outcome == 'failure')
         uses: actions/upload-artifact@v4
         with:
           name: unpublished-collection-${{ github.run_id }}
@@ -194,6 +195,9 @@ jobs:
             data/current-2026-fact-seed.json
             data/daily-update-audit.json
             data/automation-heartbeat.json
+            tmp/blocked-audit.json
+            tmp/blocked-candidates.json
+            tmp/blocked-fact-seed.json
 
       # 검증이 깨진 날에도 화면은 "n일 지연"만 보여 준다. 배포가 검증 성공에만 걸려
       # 있어서 그날의 실행 흔적이 공개 페이지에 닿지 못하기 때문이다. 사람 눈에는
