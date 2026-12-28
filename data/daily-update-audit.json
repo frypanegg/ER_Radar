@@ -2,6 +2,26 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "runAt": "2026-12-28T01:16:02.874Z",
+      "kstDate": "2026-12-28",
+      "ruleVersion": "1.2.0",
+      "batchKstDate": "2026-12-28",
+      "primarySource": "google",
+      "consideredArticles": 874,
+      "appliedCount": 0,
+      "skippedCount": 874,
+      "applied": [],
+      "skippedReasonCounts": {
+        "scope_excluded": 275,
+        "not_eligible_for_status_aggregation": 402,
+        "retain_main_state": 8,
+        "not_newer_than_recorded_event": 178,
+        "settled_record_already_verified": 3,
+        "settled_record_needs_equal_grade_evidence": 5,
+        "stage_downgrade_without_explicit_evidence": 3
+      }
+    },
+    {
       "runAt": "2026-12-23T21:38:36.342Z",
       "kstDate": "2026-12-24",
       "ruleVersion": "1.2.0",
@@ -1733,39 +1753,6 @@
         "not_newer_than_recorded_event": 177,
         "stage_downgrade_without_explicit_evidence": 3,
         "settled_record_needs_equal_grade_evidence": 4
-      }
-    },
-    {
-      "runAt": "2026-10-27T21:35:44.529Z",
-      "kstDate": "2026-10-28",
-      "ruleVersion": "1.2.0",
-      "batchKstDate": "2026-10-28",
-      "primarySource": "google",
-      "consideredArticles": 729,
-      "appliedCount": 1,
-      "skippedCount": 728,
-      "applied": [
-        {
-          "companyId": "hanwha-ocean",
-          "companyLegalName": "한화오션 주식회사",
-          "previousStage": "S3",
-          "previousEventDate": "2026-10-13",
-          "nextStage": "S6",
-          "nextEventDate": "2026-10-27",
-          "sourceUrl": "https://m-i.kr/news/articleView.html?idxno=2011052",
-          "sourceName": "매일일보",
-          "confidence": 0.8,
-          "eventsApplied": 1
-        }
-      ],
-      "skippedReasonCounts": {
-        "not_eligible_for_status_aggregation": 290,
-        "scope_excluded": 235,
-        "stage_unknown": 2,
-        "retain_main_state": 4,
-        "not_newer_than_recorded_event": 192,
-        "stage_downgrade_without_explicit_evidence": 3,
-        "settled_record_needs_equal_grade_evidence": 2
       }
     }
   ]
