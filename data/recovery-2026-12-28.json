@@ -1,0 +1,48 @@
+{
+  "recoveryDate": "2026-12-28",
+  "failedRunIds": [
+    52173215297,
+    52104971662,
+    52068410287,
+    52034997294,
+    52010335932,
+    51943677101,
+    51909604270,
+    51878848381,
+    51849681519,
+    51785258691,
+    51742780441,
+    51703768535,
+    51669022282
+  ],
+  "failedRunCount": 13,
+  "blockedCaseCount": 1,
+  "recovered": [
+    {
+      "companyId": "korail",
+      "bargainingYear": 2026,
+      "previousStage": "S5",
+      "stage": "S7",
+      "eventDate": "2026-12-24",
+      "verifiedSourceUrl": "https://www.etoday.co.kr/news/view/2665186",
+      "corroboratingSourceUrls": [
+        "https://www.news1.kr/local/daejeon-chungnam/6397941",
+        "https://www.korearailroad.kr/news/articleView.html?idxno=235248"
+      ],
+      "review": "후속 기사 발행일 12월 27일과 본문 체결일 12월 24일을 구분. 같은 사안의 13회 반복 차단을 중복 반영하지 않고 1건 복구."
+    }
+  ],
+  "failedChangeSources": [
+    "https://cctimes.kr/news/articleView.html?idxno=944223",
+    "https://etoday.co.kr/news/view/2665186",
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4127009"
+  ],
+  "fixes": [
+    "race-layout: 고정 회사명과 과거 기준일을 실제 자료의 진입일 정렬 규칙으로 교체",
+    "새 체결 기업 추가 회귀 검사",
+    "원문 검증 완료 체결일을 후속 제목 기사로 덮어쓰지 않도록 보호",
+    "검증 실패의 후보·감사·반영 직전 시드 아티팩트 보존",
+    "서버 렌더에서 수집 성공·검증 차단 상태 표시"
+  ],
+  "liveRevalidation": "pending"
+}

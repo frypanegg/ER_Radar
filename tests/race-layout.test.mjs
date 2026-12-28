@@ -64,17 +64,23 @@ test("단계 순서 우선, 날짜 미확인은 왼쪽, 미래 사건과 불일�
     "2026-04-01",
   );
 });
-test("실제 체결 기업은 포스코가 왼쪽, LG전자가 가장 오른쪽이며 사명은 보존한다", async () => {
+test("실제 체결 기업은 현재 자료의 진입일 순서로 정렬하며 사명은 보존한다", async () => {
   const data = JSON.parse(
     await readFile(
       new URL("../data/current-2026-fact-seed.json", import.meta.url),
     ),
   );
+  const dataAsOf = data.asOf;
+  assert.match(dataAsOf, /^\d{4}-\d{2}-\d{2}$/);
   const rows = data.records
     .filter((r) => r.stage === "S7")
-    .sort((a, b) => compareRaceRunners(a, b, asOf));
-  assert.equal(rows[0].companyId, "posco");
-  assert.equal(rows.at(-1).companyId, "lg-electronics");
+    .sort((a, b) => compareRaceRunners(a, b, dataAsOf));
+  const arrivals = rows.map((row) => stageArrivalDate(row, dataAsOf));
+  const knownDates = arrivals.filter((date) => date !== null);
+  assert.deepEqual(knownDates, [...knownDates].sort().reverse());
+  const firstKnown = arrivals.findIndex((date) => date !== null);
+  if (firstKnown !== -1)
+    assert.ok(arrivals.slice(firstKnown).every((date) => date !== null));
   for (const record of data.records) {
     const plain = record.companyLegalName
       .replace(/주식회사|\(주\)|㈜/g, "")
@@ -88,4 +94,19 @@ test("실제 체결 기업은 포스코가 왼쪽, LG전자가 가장 오른쪽�
     "서울",
     "교통공사",
   ]);
+});
+
+// 공개 데이터가 갱신돼도 예전 기업명·검사 기준일을 기대값으로 고정하지 않는다.
+test("기존 검사일 이후 새 체결 기업이 추가되어도 새 기준일로 정렬한다", () => {
+  const rows = [
+    item("old-finisher", "S7", [event("2026-04-01", "S7")]),
+    item("previous-latest", "S7", [event("2026-12-02", "S7")]),
+    item("new-finisher", "S7", [event("2026-12-24", "S7")]),
+  ];
+  assert.deepEqual(
+    rows
+      .sort((a, b) => compareRaceRunners(a, b, "2026-12-28"))
+      .map((row) => row.companyId),
+    ["new-finisher", "previous-latest", "old-finisher"],
+  );
 });

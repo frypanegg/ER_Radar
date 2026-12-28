@@ -1964,3 +1964,21 @@ test('launcher failure reports successful fallback collection and token recovery
   const deployment = buildReport({mode:'staleness',heartbeat,todayKstDate:'2026-11-17',freshnessProblems:[...health.problems,'공개 페이지 배포 지연']});
   assert.match(deployment.subject,/배포·자동화 점검/);
 });
+
+test("후속 체결 보도는 사람이 확인한 실제 체결일을 발행일로 덮지 않는다", async () => {
+  const {recordGateReason}=await import("../scripts/apply-daily-update.mjs");
+  const signed=seedRecord({stage:"S7",eventDate:"2026-12-24",factualStatus:"VERIFIED_SOURCE"});
+  const later=verifiedArticle({publishedAt:"2026-12-27T03:00:00Z"});
+  later.classification.statusCode="S7";
+  const ranks=new Map([["S5",50],["S7",70]]);
+  assert.equal(recordGateReason(signed,later,ranks),"settled_record_already_verified");
+  assert.equal(recordGateReason({...signed,factualStatus:"AUTO_COLLECTED_TITLE_BASIS"},later,ranks),null);
+});
+
+test("회귀 검증 실패로 되돌린 후보·반영 시드도 복구용 아티팩트에 보존한다", async () => {
+  const workflow=await readFile(new URL("../.github/workflows/daily-bargaining-update.yml",import.meta.url),"utf8");
+  const preservation=workflow.slice(workflow.indexOf("- name: 게시 실패 수집 자료 보존"),workflow.indexOf("- name: 되돌린 상태 재검증"));
+  assert.match(preservation,/steps\.verify\.outcome != 'success'/);
+  for(const file of ["blocked-audit.json","blocked-candidates.json","blocked-fact-seed.json"]) assert.ok(preservation.includes(file));
+  assert.match(workflow,/cp data\/current-2026-fact-seed\.json tmp\/blocked-fact-seed\.json/);
+});

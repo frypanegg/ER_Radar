@@ -117,6 +117,9 @@ test("화면이 마지막 수집 시각을 보여준다", async () => {
     "마지막 수집 KST 날짜가 화면에 있어야 한다",
   );
   assert.match(html, /collection-state/);
+  if (heartbeat.lastRunOutcome !== "success" && heartbeat.collectOutcome === "success" && heartbeat.verifyOutcome !== "success") {
+    assert.match(html,/수집됨 · 검증에 막혀 미반영/,"자바스크립트 실행 전에도 검증 실패를 밝혀야 한다");
+  }
 });
 
 test("기록 수정 요청은 검증 없이 공개 데이터를 바꾸지 못한다", async () => {

@@ -708,7 +708,11 @@ export default function Home() {
   );
   const collectionLag = useMemo(
     () =>
-      todayKstDate ? describeCollectionLag({ heartbeat: automationHeartbeat, todayKstDate, expectedKstDate: expectedKstDate ?? todayKstDate }) : null,
+      todayKstDate
+        ? describeCollectionLag({ heartbeat: automationHeartbeat, todayKstDate, expectedKstDate: expectedKstDate ?? todayKstDate })
+        : automationHeartbeat.lastRunOutcome !== "success" && lastCollectionKstDate
+          ? describeCollectionLag({ heartbeat: automationHeartbeat, todayKstDate: lastCollectionKstDate, expectedKstDate: lastCollectionKstDate })
+          : null,
     [todayKstDate, expectedKstDate],
   );
   // DB 공개 행이 도착하면 그것으로 갈아탄다. 서버 스냅샷은 시드이므로 하이드레이션이 어긋나지 않는다.

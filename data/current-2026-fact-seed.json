@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "추적 법인 2026년 교섭현황",
   "locale": "ko-KR",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "coverageYear": 2026,
   "publicationPolicy": {
     "primaryUnionScope": "원청 법인 직접고용 노조 교섭만 공개 데이터에 포함한다.",
@@ -596,19 +596,19 @@
       "coveredWorkerRelation": "DIRECT",
       "bargainingYear": 2026,
       "agreementType": "INTEGRATED",
-      "stage": "S5",
-      "eventDate": "2026-12-10",
-      "title": "철도 총파업 피했다...코레일 노사, 2026 임단협 잠정합의",
-      "factSummary": "한국철도일보 제목 기준 잠정합의 확인 · 원문 URL 검증 완료 · 본문 인용 없음",
+      "stage": "S7",
+      "eventDate": "2026-12-24",
+      "title": "코레일 노사, 2026 임단협 체결…임금 3.5% 인상 합의",
+      "factSummary": "한국철도공사와 전국철도노동조합이 12월 24일 서울사옥에서 2026년 임금·단체협약을 체결했다. 전년 총액 대비 임금 3.5% 인상과 승진제도·근무환경 개선을 합의했다.",
       "unionName": "전국철도노동조합",
       "directEmploymentEvidence": "노동조합 공식 게시물은 철도공사를 교섭 상대로 적시하고, 승진제도·임금 등 철도공사 소속 직원의 근로조건을 교섭 의제로 기술한다.",
-      "sourceUrl": "https://korearailroad.kr/news/articleView.html?idxno=228692",
-      "sourceName": "한국철도일보",
-      "sourceTier": "B",
-      "confidence": 0.8,
+      "sourceUrl": "https://www.etoday.co.kr/news/view/2665186",
+      "sourceName": "이투데이",
+      "sourceTier": "A",
+      "confidence": 0.98,
       "scopeClassification": "PRIMARY_DIRECT_UNION",
       "includeInPrimaryDashboard": true,
-      "annotation": "2026-12-11 자동 수집 반영 · 제목 기반 분류 · 사람 검증 전 단계",
+      "annotation": "2026-12-28 원문 본문 재검증 · 12월 25~28일 회귀 검사로 차단된 체결 사실 복구. 후속 기사 발행일 12월 27일과 실제 체결일 12월 24일을 구분.",
       "flowEvents": [
         {
           "date": "2026-07-14",
@@ -666,21 +666,35 @@
             "eventType": "stage_update",
             "sourceVerified": true
           }
+        },
+        {
+          "date": "2026-12-24",
+          "stage": "S7",
+          "label": "임금·단체협약 체결 확인",
+          "summary": "한국철도공사와 전국철도노동조합이 서울사옥에서 2026년 임금·단체협약을 체결했다. 체결일 12월 24일을 당일 본문과 후속 보도로 교차 확인했다.",
+          "sourceUrl": "https://www.etoday.co.kr/news/view/2665186"
         }
       ],
       "id": "korail:2026:INTEGRATED:2026-08-04",
-      "factualStatus": "AUTO_COLLECTED_TITLE_BASIS",
+      "factualStatus": "VERIFIED_SOURCE",
       "scopeRuleVersion": "1.1.0",
-      "originalUrl": "https://korearailroad.kr/news/articleView.html?idxno=228692",
+      "originalUrl": "https://www.etoday.co.kr/news/view/2665186",
       "agreementTypeEvidence": "한국철도공사 2026년 임금 및 단체협약 제1차 본교섭 2026년 임금 및 단체협약 제1차 본교섭이 8월 4일 서울본부에서 열렸다고 노동조합이 게시했다. 7월 14일 임금교섭을 시작으로 실무교섭이 각각 세 차례 진행됐다.",
       "stageEvidence": {
         "companyId": "korail",
-        "text": "철도 총파업 피했다...코레일 노사, 2026 임단협 잠정합의",
-        "topic": null,
-        "basis": "title_signals"
+        "text": "한국철도공사 노사가 24일 오전 서울사옥에서 2026년도 임금 및 단체협약을 체결했다는 본문 확인",
+        "basis": "publisher_body_subject_predicate",
+        "topic": "2026년 임금·단체협약 체결"
       },
       "autoUpdatedAt": "2026-12-10T21:30:22.672Z",
-      "sourcePublishedAt": "2026-12-10T01:33:42.000Z"
+      "sourcePublishedAt": "2026-12-24T06:01:00.000Z",
+      "verifiedAt": "2026-12-28",
+      "settlementTerms": [
+        {
+          "field": "임금 인상",
+          "value": "전년 총액 대비 3.5%"
+        }
+      ]
     },
     {
       "companyId": "kakao",

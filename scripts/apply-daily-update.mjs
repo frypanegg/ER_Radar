@@ -199,6 +199,10 @@ function recordGateReason(record, article, ranks) {
   if (!record) return "company_not_tracked";
   if (article.followUpTarget && (article.followUpTarget.recordId !== recordKey(record) || !belongsToBargainingYear({...article,articleBody:article.classification.stageEvidence?.text},record))) return "different_bargaining_cycle";
   const nextStage = article.classification.statusCode;
+  // 같은 교섭의 후속 보도 발행일로 사람이 확인한 체결일·근거를 덮지 않는다.
+  if (record.stage === "S7" && record.factualStatus === "VERIFIED_SOURCE" && nextStage === "S7") {
+    return "settled_record_already_verified";
+  }
   if (record.sourceUrl === article.originalUrl && record.stage === nextStage && record.sourcePublishedAt === article.publishedAt) return "not_newer_than_recorded_event";
   const sameDayCompletion = article.publishedAt.slice(0, 10) === record.eventDate &&
     ["S5", "S6"].includes(record.stage) && ["S6", "S7"].includes(nextStage) &&
@@ -260,7 +264,8 @@ function applyArticleToRecord(record, article, eventDate) {
   // 그 조건은 조합원이 거부한 안이다. 남겨 두면 화면이 거부된 안을 타결 조건으로 보여준다.
   // 2026-09-15 금호타이어(S5→S3)에서 회귀 검증이 이것을 잡았다.
   const settledStages = new Set(["S5", "S6", "S7"]);
-  const { settlementTerms, followUpStatus, ...rest } = record;
+  const { settlementTerms, ...rest } = record;
+  delete rest.followUpStatus;
   const keepsSettlementTerms = settledStages.has(nextStage) && settlementTerms !== undefined;
 
   return {
