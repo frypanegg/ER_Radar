@@ -44,5 +44,32 @@
     "검증 실패의 후보·감사·반영 직전 시드 아티팩트 보존",
     "서버 렌더에서 수집 성공·검증 차단 상태 표시"
   ],
-  "liveRevalidation": "pending"
+  "liveRevalidation": {
+    "status": "verified",
+    "checkedAt": "2026-12-28T01:16:45.481Z",
+    "collectionWorkflowRunId": "52198635326",
+    "collectionWorkflowUrl": "https://github.com/frypanegg/ER_Radar/actions/runs/52198635326",
+    "workflowConclusion": "success",
+    "testsPassed": 174,
+    "queries": {
+      "total": 157,
+      "successful": 157,
+      "failed": 0
+    },
+    "reviewedArticles": 874,
+    "additionalAutomaticUpdates": 0,
+    "dataAsOf": "2026-12-28",
+    "completedCompanies": 11,
+    "watchdogWorkflowRunId": "52201071516",
+    "watchdogConclusion": "success",
+    "deployedVersionId": "9d51cd57-6b36-4dd7-acc5-41be83b9e99c",
+    "browserChecks": [
+      "코레일 S7 및 실제 체결일 2026-12-24",
+      "이투데이 원문 연결·임금 3.5% 표시",
+      "수집 완료·기준일 2026-12-28",
+      "7개 화면 폭의 24개 기업명·CI 정렬",
+      "트랙과 대시보드 양방향 선택",
+      "경과 재생·필터 초기화·접근성 모션 설정"
+    ]
+  }
 }
